@@ -69,6 +69,13 @@ once more. Every formula then has its final size at load, shown or not, in
 renderer), a slide or tab is typeset again the first time it is shown.
 Lectures need no local workaround for this.
 
+The RevealJS speaker view (key S) sends only the slide and fragment to the
+main window. The footer also keeps tabs (`.panel-tabset`) in step: a tab
+clicked in the speaker view switches in the main window, and the other way
+round, through a `BroadcastChannel` shared by all windows of the same deck.
+This matters when a lecture is recorded from the main window while it is
+driven from the speaker view.
+
 Do not set `html-math-method: mathjax` in slide metadata: that string selects
 the MathJax 3 URL, while the RevealJS math plugin uses the MathJax 2 API and
 fails with `Cannot read properties of undefined (reading 'Config')`. Quarto's

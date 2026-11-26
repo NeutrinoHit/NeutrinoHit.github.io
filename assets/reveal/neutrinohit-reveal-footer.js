@@ -414,13 +414,40 @@
     }, 100);
   }
 
+  // The speaker view (key S) sends only the slide and fragment to the main
+  // window, so a tab clicked in its preview used to change the preview alone.
+  // Every window that shows the same deck (main window, speaker previews)
+  // reports a tab change and shows the same tab.
+  function syncTabsAcrossWindows() {
+    if (window.__neutrinohitTabSync || typeof BroadcastChannel !== "function") return;
+    window.__neutrinohitTabSync = true;
+    const selector = ".panel-tabset-tabby > li > a";
+    const deck = window.location.pathname;
+    const channel = new BroadcastChannel("neutrinohit-reveal-tabs");
+
+    document.addEventListener("tabby", (event) => {
+      const tab = event.detail && event.detail.tab;
+      const index = Array.prototype.indexOf.call(document.querySelectorAll(selector), tab);
+      if (index >= 0) channel.postMessage({ deck, index });
+    });
+
+    channel.addEventListener("message", (event) => {
+      const data = event.data || {};
+      if (data.deck !== deck) return;
+      const tab = document.querySelectorAll(selector)[data.index];
+      if (tab && tab.getAttribute("aria-selected") !== "true") tab.click();
+    });
+  }
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", () => {
       buildFooter();
       configureMathJax();
+      syncTabsAcrossWindows();
     }, { once: true });
   } else {
     buildFooter();
     configureMathJax();
+    syncTabsAcrossWindows();
   }
 })();
