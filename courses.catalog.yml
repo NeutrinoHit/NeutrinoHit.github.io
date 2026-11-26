@@ -592,7 +592,7 @@ courses:
   - {n: '11', title: Осцилляции нейтрино в веществе. Показатель преломления, slides: /neutrinophysics/introduction/ru/slides/11_matter_refraction.html, exercises: /neutrinophysics/introduction/ru/exercises/11_matter_refraction_exercises.html}
   - {n: '12', title: Осцилляции в веществе. Постоянная плотность, slides: /neutrinophysics/introduction/ru/slides/12_matter_constant_density.html, exercises: /neutrinophysics/introduction/ru/exercises/12_matter_constant_density_exercises.html}
   - n: '13'
-    title: Осцилляции в веществе. Резонанс и адиабатический MSW-эффект
+    title: Осцилляции нейтрино в веществе. Резонанс и адиабатический MSW-эффект
     slides: /neutrinophysics/introduction/ru/slides/13_matter_adiabatic_msw.html
     exercises: /neutrinophysics/introduction/ru/exercises/13_matter_adiabatic_msw_exercises.html
     extra:
