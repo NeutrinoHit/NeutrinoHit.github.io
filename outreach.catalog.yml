@@ -127,6 +127,11 @@ talks:
     title: {ru: Доклады, en: Talks}
     layout: stacked
     items:
+    - id: talk-lighthit-2026
+      title: {ru: 'LightHit: fast and accurate light transport for neutrino telescopes and beyond', en: 'LightHit: fast and accurate light transport for neutrino telescopes and beyond'}
+      note: {ru: '2026, доклад', en: '2026, talk'}
+      lang: en
+      links: [{kind: slides, href: /talks/lighthit-2026/talk.html}]
     - id: talk-neutrino-telescopes-2026
       title: {ru: 'Neutrino Telescopes: Principles, Results, and Prospects', en: 'Neutrino Telescopes: Principles, Results, and Prospects'}
       note: {ru: 2026 · пленарный доклад, en: 2026 · plenary talk}
