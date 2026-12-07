@@ -45,6 +45,15 @@ toc: false
         <li class="outreach-entry" id="neutrino-nucleus-coherence"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://github.com/NeutrinoHit/neutrino-nucleus-coherence" rel="noopener">neutrino-nucleus-coherence</a><span class="outreach-entry-note">the cross-section of neutrino–nucleus elastic scattering, a Jupyter notebook</span></span><span class="outreach-formats" aria-label="Formats"><a class="outreach-format is-code" href="https://github.com/NeutrinoHit/neutrino-nucleus-coherence" rel="noopener">Code</a></span></li>
       </ul>
     </div>
+    <div class="outreach-group" id="printer-3d">
+      <div class="outreach-group-head">
+        <span class="course-tile-status is-ready">Printable models</span>
+        <h2 class="outreach-group-name">3D printer</h2>
+      </div>
+      <ul class="outreach-entries is-stacked">
+        <li class="outreach-entry" id="drain-adapter-dn50"><span class="outreach-entry-main"><a class="outreach-entry-title" href="../assets/3d-printer/drain-adapter-dn50/?lang=en">Angled DN50 drain adapter</a><span class="outreach-entry-note">an adapter that drains a washing machine and a tumble dryer into a 50 mm sewer pipe: three versions with a 3D view, STL files; PETG, Bambu Lab P1S</span></span><span class="outreach-formats" aria-label="Formats"><a class="outreach-format is-page" href="../assets/3d-printer/drain-adapter-dn50/?lang=en">3D model</a><a class="outreach-format is-page" href="../assets/3d-printer/drain-adapter-dn50/models/drain-adapter-dn50-v3.stl">STL</a></span></li>
+      </ul>
+    </div>
     <div class="outreach-group" id="theses">
       <div class="outreach-group-head">
         <span class="course-tile-status is-ready">Qualification works</span>

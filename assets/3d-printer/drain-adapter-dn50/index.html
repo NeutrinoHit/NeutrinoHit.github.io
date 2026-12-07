@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eef1f4">
+  <meta name="description" content="Угловой адаптер DN50 для стиральной и сушильной машин, напечатанный на 3D-принтере: три варианта, трёхмерный просмотр и файлы STL.">
+  <title>Угловой адаптер DN50 — NeutrinoHit</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports": {"three": "../vendor/three.module.js"}}</script>
+</head>
+<body>
+  <div id="scene" aria-label="Трёхмерная модель адаптера"></div>
+  <header>
+    <a id="home" class="brand" href="/ru/research.html#printer-3d">NeutrinoHit</a>
+    <a id="lang" class="lang" href="?lang=en">EN</a>
+  </header>
+  <main class="panel">
+    <h1 id="title">Угловой адаптер DN50</h1>
+    <p id="lead" class="lead"></p>
+    <nav class="tabs" role="tablist" aria-label="Варианты">
+      <button role="tab" data-v="0">1</button>
+      <button role="tab" data-v="1">2</button>
+      <button role="tab" data-v="2">3</button>
+    </nav>
+    <p id="text" class="text"></p>
+    <label class="check"><input id="layers" type="checkbox" checked> <span id="layers-label"></span></label>
+    <div class="actions">
+      <a id="download" class="button" download></a>
+      <span id="hint" class="hint"></span>
+    </div>
+  </main>
+  <script type="module" src="app.mjs"></script>
+  <script src="../../analytics/cloudflare-web-analytics.js"></script>
+</body>
+</html>

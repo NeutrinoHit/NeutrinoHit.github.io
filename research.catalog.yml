@@ -75,6 +75,18 @@ research:
       title: neutrino-nucleus-coherence
       note: {ru: 'сечение упругого рассеяния нейтрино на ядре, ноутбук Jupyter', en: 'the cross-section of neutrino–nucleus elastic scattering, a Jupyter notebook'}
       links: [{kind: code, href: 'https://github.com/NeutrinoHit/neutrino-nucleus-coherence'}]
+  - id: printer-3d
+    kind: {ru: Модели для печати, en: Printable models}
+    title: {ru: 3D-принтер, en: 3D printer}
+    layout: stacked
+    items:
+    - id: drain-adapter-dn50
+      title: {ru: Угловой адаптер DN50, en: Angled DN50 drain adapter}
+      note: {ru: 'адаптер для слива стиральной и сушильной машин в канализационную трубу Ø50: три варианта с трёхмерным просмотром, файлы STL; PETG, Bambu Lab P1S',
+        en: 'an adapter that drains a washing machine and a tumble dryer into a 50 mm sewer pipe: three versions with a 3D view, STL files; PETG, Bambu Lab P1S'}
+      links:
+      - {kind: page, label: {ru: 3D-модель, en: 3D model}, href: /assets/3d-printer/drain-adapter-dn50/, href_en: '/assets/3d-printer/drain-adapter-dn50/?lang=en'}
+      - {kind: page, label: STL, href: /assets/3d-printer/drain-adapter-dn50/models/drain-adapter-dn50-v3.stl}
   - id: theses
     kind: {ru: Квалификационные работы, en: Qualification works}
     title: {ru: Диссертации, en: Theses}

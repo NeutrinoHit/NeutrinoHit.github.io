@@ -44,6 +44,15 @@ toc: false
         <li class="outreach-entry" id="neutrino-nucleus-coherence"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://github.com/NeutrinoHit/neutrino-nucleus-coherence" rel="noopener">neutrino-nucleus-coherence</a><span class="outreach-entry-note">сечение упругого рассеяния нейтрино на ядре, ноутбук Jupyter</span></span><span class="outreach-formats" aria-label="Форматы"><a class="outreach-format is-code" href="https://github.com/NeutrinoHit/neutrino-nucleus-coherence" rel="noopener">Код</a></span></li>
       </ul>
     </div>
+    <div class="outreach-group" id="printer-3d">
+      <div class="outreach-group-head">
+        <span class="course-tile-status is-ready">Модели для печати</span>
+        <h2 class="outreach-group-name">3D-принтер</h2>
+      </div>
+      <ul class="outreach-entries is-stacked">
+        <li class="outreach-entry" id="drain-adapter-dn50"><span class="outreach-entry-main"><a class="outreach-entry-title" href="../assets/3d-printer/drain-adapter-dn50/">Угловой адаптер DN50</a><span class="outreach-entry-note">адаптер для слива стиральной и сушильной машин в канализационную трубу Ø50: три варианта с трёхмерным просмотром, файлы STL; PETG, Bambu Lab P1S</span></span><span class="outreach-formats" aria-label="Форматы"><a class="outreach-format is-page" href="../assets/3d-printer/drain-adapter-dn50/">3D-модель</a><a class="outreach-format is-page" href="../assets/3d-printer/drain-adapter-dn50/models/drain-adapter-dn50-v3.stl">STL</a></span></li>
+      </ul>
+    </div>
     <div class="outreach-group" id="theses">
       <div class="outreach-group-head">
         <span class="course-tile-status is-ready">Квалификационные работы</span>
