@@ -19,13 +19,13 @@ toc: false
 
   <h2 id="stat" class="section-inline-title">Статистический анализ данных</h2>
   <nav class="course-tiles" aria-label="Статистический анализ данных">
-    <div class="course-tile" id="statistical-analysis"><span class="course-tile-status is-ready">Курс · видео</span><a class="course-tile-title" href="courses/statistical-analysis.html">Статистический анализ данных</a><span class="course-tile-text">От вероятности и правдоподобия до значимости и систематик.</span><span class="course-tile-meta">13 лекций · 7 видео</span></div>
+    <div class="course-tile" id="statistical-analysis"><span class="course-tile-status is-ready">Курс · видео</span><a class="course-tile-title" href="courses/statistical-analysis.html">Статистический анализ данных</a><span class="course-tile-text">От вероятности и правдоподобия до значимости и систематик.</span><span class="course-tile-meta">13 видео · 15 ч</span></div>
     <div class="course-tile" id="global-analysis"><span class="course-tile-status">Готовится · RU/EN</span><a class="course-tile-title" href="courses/global-analysis.html">Глобальный анализ данных в физике</a><span class="course-tile-text">Как разные данные уточняют параметры, снимают вырождения и проверяют общую физическую модель.</span></div>
   </nav>
 
   <h2 id="neutrino" class="section-inline-title">Физика нейтрино</h2>
   <nav class="course-tiles" aria-label="Физика нейтрино">
-    <div class="course-tile" id="neutrino-introduction"><span class="course-tile-status is-ready">Курс</span><a class="course-tile-title" href="courses/neutrino-introduction.html">Введение в физику нейтрино</a><span class="course-tile-text">Слабое взаимодействие, масса нейтрино, осцилляции в вакууме и веществе.</span><span class="course-tile-meta">15 лекций</span></div>
+    <div class="course-tile" id="neutrino-introduction"><span class="course-tile-status is-ready">Курс</span><a class="course-tile-title" href="courses/neutrino-introduction.html">Введение в физику нейтрино</a><span class="course-tile-text">Слабое взаимодействие, масса нейтрино, осцилляции в вакууме и веществе.</span><span class="course-tile-meta">15 лекций · 1 видео</span></div>
     <div class="course-tile" id="solar-neutrino-masterclass"><span class="course-tile-status is-ready">Мастер-класс · англ.</span><a class="course-tile-title" href="courses/solar-neutrino-masterclass.html">Солнечные нейтрино: мастер-класс</a><span class="course-tile-text">Потоки, скорости счёта и фит осцилляций по данным.</span><span class="course-tile-meta">3 лекции</span></div>
     <div class="course-tile" id="oscillations"><span class="course-tile-status">Планируется</span><a class="course-tile-title" href="courses/neutrino-oscillation-theory.html">Теория осцилляций нейтрино в КТП</a><span class="course-tile-text">Будущий специализированный курс по квантово-полевому описанию нейтринных осцилляций.</span></div>
   </nav>

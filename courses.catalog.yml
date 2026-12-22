@@ -488,13 +488,15 @@ courses:
     title: Метод Монте-Карло и псевдоэксперименты
     slides: /statistical-analysis-course/ru/slides/08_monte_carlo_method.html
     exercises: /statistical-analysis-course/ru/slides/exercises/08_monte_carlo_method_exercises.html
+    video: nf7ewcc-lRI
+    seconds: 5843
     extra:
     - {label: Ноутбук VEGAS, href: /statistical-analysis-course/ru/slides/notebooks/mc_vegas_notebook.html}
-  - {n: 09, title: Правдоподобие и оценки максимального правдоподобия, slides: /statistical-analysis-course/ru/slides/09_maximum_likelihood.html, exercises: /statistical-analysis-course/ru/slides/exercises/09_maximum_likelihood_exercises.html}
-  - {n: '10', title: 'Свойства оценок, профильное правдоподобие и примеры анализа данных', slides: /statistical-analysis-course/ru/slides/10_estimator_properties_profile_likelihood.html, exercises: /statistical-analysis-course/ru/slides/exercises/10_estimator_properties_profile_likelihood_exercises.html}
-  - {n: '11', title: Метод наименьших квадратов и линейная подгонка, slides: /statistical-analysis-course/ru/slides/11_least_squares_linear_fit.html, exercises: /statistical-analysis-course/ru/slides/exercises/11_least_squares_linear_fit_exercises.html}
-  - {n: '12', title: 'χ²-интервалы, систематики и практический рецепт МНК', slides: /statistical-analysis-course/ru/slides/12_least_squares_systematics.html, exercises: /statistical-analysis-course/ru/slides/exercises/12_least_squares_systematics_exercises.html}
-  - {n: '13', title: Качество согласия и статистическая значимость, slides: /statistical-analysis-course/ru/slides/13_goodness_of_fit_and_significance.html, exercises: /statistical-analysis-course/ru/slides/exercises/13_goodness_of_fit_and_significance_exercises.html}
+  - {n: 09, title: Правдоподобие и оценки максимального правдоподобия, slides: /statistical-analysis-course/ru/slides/09_maximum_likelihood.html, exercises: /statistical-analysis-course/ru/slides/exercises/09_maximum_likelihood_exercises.html, video: sRftGhlQwWI, seconds: 2366}
+  - {n: '10', title: 'Свойства оценок, профильное правдоподобие и примеры анализа данных', slides: /statistical-analysis-course/ru/slides/10_estimator_properties_profile_likelihood.html, exercises: /statistical-analysis-course/ru/slides/exercises/10_estimator_properties_profile_likelihood_exercises.html, video: RrUhNB1ca04, seconds: 6141}
+  - {n: '11', title: Метод наименьших квадратов и линейная подгонка, slides: /statistical-analysis-course/ru/slides/11_least_squares_linear_fit.html, exercises: /statistical-analysis-course/ru/slides/exercises/11_least_squares_linear_fit_exercises.html, video: Dv-h-9oWMSk, seconds: 3711}
+  - {n: '12', title: 'χ²-интервалы, систематики и практический рецепт МНК', slides: /statistical-analysis-course/ru/slides/12_least_squares_systematics.html, exercises: /statistical-analysis-course/ru/slides/exercises/12_least_squares_systematics_exercises.html, video: Pua9obFoxAU, seconds: 5824}
+  - {n: '13', title: Качество согласия и статистическая значимость, slides: /statistical-analysis-course/ru/slides/13_goodness_of_fit_and_significance.html, exercises: /statistical-analysis-course/ru/slides/exercises/13_goodness_of_fit_and_significance_exercises.html, video: MLAkz7IRPAA, seconds: 4634}
   lectures_en:
   - {n: '01', title: 'Motivation and course overview', slides: /statistical-analysis-course/en/slides/lecture-01-introduction.html, exercises: /statistical-analysis-course/en/slides/exercises/lecture-01-introduction-exercises.html}
   - {n: '02', title: 'Random variables, distributions and moments', slides: /statistical-analysis-course/en/slides/lecture-02-random-distributions.html, exercises: /statistical-analysis-course/en/slides/exercises/lecture-02-random-distributions-exercises.html}
@@ -525,14 +527,17 @@ courses:
   title: {ru: Введение в физику нейтрино, en: Introduction to Neutrino Physics}
   summary: {ru: 'Слабое взаимодействие, спин и масса нейтрино, прямые измерения массы, осцилляции в вакууме и веществе.', en: 'The weak interaction, neutrino spin and mass, direct mass measurements, oscillations in vacuum and matter.'}
   tile: {ru: 'Слабое взаимодействие, масса нейтрино, осцилляции в вакууме и веществе.', en: 'Weak interaction, neutrino mass, oscillations in vacuum and matter.'}
+  playlist: PLN9frDIWbEc4
   links:
   - {label: Все задачи, href: /neutrinophysics/introduction/ru/exercises/index.html}
   - {label: Интерактивные апплеты, href: /neutrinophysics/introduction/ru/applets/index.html}
+  - {label: Плейлист, href: 'https://www.youtube.com/playlist?list=PLN9frDIWbEc4', primary: true}
   links_en:
   - {label: Exercises, href: /neutrinophysics/introduction/en/exercises/index.html}
   - {label: Applets (Russian), href: /neutrinophysics/introduction/ru/applets/index.html}
+  - {label: Russian lecture videos, href: 'https://www.youtube.com/playlist?list=PLN9frDIWbEc4'}
   lectures:
-  - {n: '01', title: Нейтрино. Первое знакомство, slides: /neutrinophysics/introduction/ru/slides/01_neutrino_first_contact.html, exercises: /neutrinophysics/introduction/ru/exercises/01_neutrino_first_contact_exercises.html}
+  - {n: '01', title: Нейтрино. Первое знакомство, slides: /neutrinophysics/introduction/ru/slides/01_neutrino_first_contact.html, exercises: /neutrinophysics/introduction/ru/exercises/01_neutrino_first_contact_exercises.html, video: 4TQwshB0-40, seconds: 4872}
   - {n: '02', title: Слабое взаимодействие. Нарушение пространственной чётности, slides: /neutrinophysics/introduction/ru/slides/02_parity_violation.html, exercises: /neutrinophysics/introduction/ru/exercises/02_parity_violation_exercises.html}
   - n: '03'
     title: Спин нейтрино. Спиральность и поляризация

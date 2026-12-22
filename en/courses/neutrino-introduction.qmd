@@ -15,6 +15,7 @@ toc: false
     <div class="lecture-course-actions">
       <a href="../../neutrinophysics/introduction/en/exercises/index.html">Exercises</a>
       <a href="../../neutrinophysics/introduction/ru/applets/index.html">Applets (Russian)</a>
+      <a href="https://www.youtube.com/playlist?list=PLN9frDIWbEc4">Russian lecture videos</a>
     </div>
   </header>
   <h2 class="course-page-section">Contents</h2>
