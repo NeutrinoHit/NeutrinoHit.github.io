@@ -123,6 +123,27 @@
    "source": "album of the Baikal school 2026 (neutrinohit-map/albums)"
   },
   {
+   "id": "aurora",
+   "variant": "short-ru",
+   "version": 1,
+   "home": "media-mechanics",
+   "status": "prepared",
+   "sha256": "5916ec3b5da7612e4cc07c5f32ec2d2507de62268d5ed99c238762b74b515f8f",
+   "bytes": 35299278,
+   "duration_s": 80.4,
+   "width": 1080,
+   "height": 1920,
+   "video_codec": "h264",
+   "audio": true,
+   "footer": true,
+   "faststart": true,
+   "replaces": [],
+   "title": {
+    "ru": "Северное сияние: зелёное с красным",
+    "en": "Northern lights: green with red (Russian)"
+   }
+  },
+  {
    "id": "barkov",
    "variant": "web-star-jet-cloud",
    "version": 1,
