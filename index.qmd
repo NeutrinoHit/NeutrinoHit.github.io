@@ -44,6 +44,38 @@ include-in-header:
         </p>
     </div>
   </header>
+
+  <!-- digest: scripts/build_digest.py -->
+  <section class="digest">
+    <h2>Новое на сайте</h2>
+    <div class="digest-row">
+      <article class="digest-tile is-video">
+        <div class="digest-head"><span class="course-tile-status is-ready">Видео</span><a href="ru/videos.html">Все видео →</a></div>
+        <a class="video-cover" href="https://www.youtube.com/shorts/NIP1cv2pVxs" rel="noopener" aria-label="Северное сияние: зелёное с красным"><img src="assets/videos/aurora-short.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">1:21</span></a>
+        <h3 class="video-title"><a href="https://www.youtube.com/shorts/NIP1cv2pVxs" rel="noopener">Северное сияние: зелёное с красным</a></h3>
+        <p class="video-text">Почему внизу оно зелёное, а вверху красное? Светит ведь один и тот же атом!</p>
+      </article>
+      <article class="digest-tile is-lecture">
+        <div class="digest-head"><span class="course-tile-status is-ready">Лекция</span><a href="ru/education.html">Все курсы →</a></div>
+        <a class="video-cover" href="ru/courses/neutrino-introduction.html#lecture-01" aria-label="Нейтрино. Первое знакомство"><img src="assets/digest/neutrino-introduction-01.jpg" alt="" loading="lazy"></a>
+        <h3 class="video-title"><a href="ru/courses/neutrino-introduction.html#lecture-01">Нейтрино. Первое знакомство</a></h3>
+        <p class="video-text">Из чего состоит материя, что мы знаем о нейтрино и чего пока не знаем.</p>
+      </article>
+      <article class="digest-tile is-animation">
+        <div class="digest-head"><span class="course-tile-status is-ready">Анимация</span><a href="ru/animations.html">Все анимации →</a></div>
+        <a class="video-cover" href="ru/animations.html#animation-visual-stories-lightning" aria-label="Природа молнии"><img src="assets/animations/dvnanima/visual-stories-lightning-film.jpg" alt="" loading="lazy"></a>
+        <h3 class="video-title"><a href="ru/animations.html#animation-visual-stories-lightning">Природа молнии</a></h3>
+        <p class="video-text">Почему она ветвится и почему удар приходится в дерево?</p>
+      </article>
+      <article class="digest-tile is-talk">
+        <div class="digest-head"><span class="course-tile-status is-ready">Доклад</span><a href="ru/talks.html">Все доклады →</a></div>
+        <a class="video-cover" href="talks/lighthit-2026/talk.html" aria-label="LightHit: быстрый и точный расчёт света в нейтринных телескопах"><img src="assets/animations/dvnanima/neutrino-particles-telescope-events-numu-cc.jpg" alt="" loading="lazy"></a>
+        <h3 class="video-title"><a href="talks/lighthit-2026/talk.html">LightHit: быстрый и точный расчёт света в нейтринных телескопах</a><span class="outreach-lang">англ.</span></h3>
+        <p class="video-text">Сколько света придёт на каждый модуль телескопа?</p>
+      </article>
+    </div>
+  </section>
+  <!-- /digest -->
 </div>
 
 <script src="assets/inspire-stats.js"></script>

@@ -1,7 +1,6 @@
 ---
 title: "Outreach"
 aliases:
-  - cinema.html
   - interviews.html
 lang: en-US
 toc: false
@@ -65,26 +64,13 @@ toc: false
         <li class="outreach-entry" id="astrofest-neutrino-telescopes"><span class="outreach-entry-main"><a class="outreach-entry-title" href="../sciencepop/neutrino-telescope-astrofest-2026/NeutrinoTelescopes.pdf">Why do we need neutrino telescopes?</a></span><span class="outreach-formats" aria-label="Formats"><a class="outreach-format is-pdf" href="../sciencepop/neutrino-telescope-astrofest-2026/NeutrinoTelescopes.pdf">PDF</a></span></li>
       </ul>
     </div>
-    <div class="outreach-group" id="short-videos">
-      <div class="outreach-group-head">
-        <span class="course-tile-status is-ready">Videos</span>
-        <h2 class="outreach-group-name">Short Videos</h2>
-      </div>
-      <ul class="outreach-entries">
-        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/ybPLBzujONA" rel="noopener">The mystery of missing energy: almost a detective story of the neutrino discovery</a></span><span class="outreach-formats" aria-label="Formats"><a class="outreach-format is-video" href="https://youtu.be/ybPLBzujONA" rel="noopener">Video</a></span></li>
-        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/-wFPbyZacts" rel="noopener">Magic explained by physics: what was the 2025 Nobel Prize in Physics awarded for?</a></span><span class="outreach-formats" aria-label="Formats"><a class="outreach-format is-video" href="https://youtu.be/-wFPbyZacts" rel="noopener">Video</a></span></li>
-        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/WRAEhMhGPew" rel="noopener">How to increase voltage without a transformer?</a></span><span class="outreach-formats" aria-label="Formats"><a class="outreach-format is-video" href="https://youtu.be/WRAEhMhGPew" rel="noopener">Video</a></span></li>
-      </ul>
-    </div>
     <div class="outreach-group" id="films">
       <div class="outreach-group-head">
-        <span class="course-tile-status is-ready">Films</span>
-        <h2 class="outreach-group-name">Films</h2>
+        <span class="course-tile-status is-ready">Videos</span>
+        <h2 class="outreach-group-name">Films and shorts</h2>
+        <p class="outreach-group-text">Lightning, rainbows, northern lights, black holes, neutrinos: short films and one-minute videos.</p>
       </div>
-      <ul class="outreach-entries">
-        <li class="outreach-entry" id="universe-neutrino-telescope"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/x--KvzTlvL0" rel="noopener">The Universe in a Neutrino Telescope</a><span class="outreach-entry-note">film · written and directed by Dmitry Naumov</span></span><span class="outreach-formats" aria-label="Formats"><a class="outreach-format is-video" href="https://youtu.be/x--KvzTlvL0" rel="noopener">Video</a></span></li>
-        <li class="outreach-entry" id="nerpa-baikal"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/Qja-x8WjYiw" rel="noopener">The Nerpa and the Mystery of Baikal</a><span class="outreach-entry-note">animated film · script by Dmitry Naumov</span></span><span class="outreach-formats" aria-label="Formats"><a class="outreach-format is-video" href="https://youtu.be/Qja-x8WjYiw" rel="noopener">Video</a></span></li>
-      </ul>
+      <a class="outreach-all" href="../en/videos.html">All videos →</a>
     </div>
     <div class="outreach-group" id="interviews">
       <div class="outreach-group-head">

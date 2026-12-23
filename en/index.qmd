@@ -54,6 +54,38 @@ toc: false
       Russian-only materials are marked in the relevant catalogs.
     </p>
   </section>
+
+  <!-- digest: scripts/build_digest.py -->
+  <section class="digest">
+    <h2>New on the site</h2>
+    <div class="digest-row">
+      <article class="digest-tile is-video">
+        <div class="digest-head"><span class="course-tile-status is-ready">Video</span><a href="videos.html">All videos →</a></div>
+        <a class="video-cover" href="https://youtu.be/iPO4SZY_8cc" rel="noopener" aria-label="The nature of lightning"><img src="../assets/videos/lightning-en.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">9:19</span></a>
+        <h3 class="video-title"><a href="https://youtu.be/iPO4SZY_8cc" rel="noopener">The nature of lightning</a></h3>
+        <p class="video-text">Where does the charge of a cloud come from, and which way does lightning strike?</p>
+      </article>
+      <article class="digest-tile is-lecture">
+        <div class="digest-head"><span class="course-tile-status is-ready">Lecture</span><a href="education.html">All courses →</a></div>
+        <a class="video-cover" href="../neutrinophysics/oscillations-minicourse/en/slides/neutrino_oscillations.html" aria-label="Neutrino Oscillations: from Vacuum to the Earth’s Core"><img src="../assets/digest/neutrino-oscillations-zhuhai.jpg" alt="" loading="lazy"></a>
+        <h3 class="video-title"><a href="../neutrinophysics/oscillations-minicourse/en/slides/neutrino_oscillations.html">Neutrino Oscillations: from Vacuum to the Earth’s Core</a></h3>
+        <p class="video-text">Why is the vacuum a birefringent crystal for neutrinos?</p>
+      </article>
+      <article class="digest-tile is-animation">
+        <div class="digest-head"><span class="course-tile-status is-ready">Animation</span><a href="animations.html">All animations →</a></div>
+        <a class="video-cover" href="animations.html#animation-neutrino-particles-cherenkov-dipoles" aria-label="Cherenkov light: dipoles of the medium"><img src="../assets/animations/dvnanima/neutrino-particles-cherenkov-dipoles-film-en.jpg" alt="" loading="lazy"></a>
+        <h3 class="video-title"><a href="animations.html#animation-neutrino-particles-cherenkov-dipoles">Cherenkov light: dipoles of the medium</a></h3>
+        <p class="video-text">A fast electron in water gives light, a slow one does not. Why?</p>
+      </article>
+      <article class="digest-tile is-talk">
+        <div class="digest-head"><span class="course-tile-status is-ready">Talk</span><a href="talks.html">All talks →</a></div>
+        <a class="video-cover" href="../talks/lighthit-2026/talk.html" aria-label="LightHit: fast and accurate light transport for neutrino telescopes"><img src="../assets/animations/dvnanima/neutrino-particles-telescope-events-numu-cc.jpg" alt="" loading="lazy"></a>
+        <h3 class="video-title"><a href="../talks/lighthit-2026/talk.html">LightHit: fast and accurate light transport for neutrino telescopes</a></h3>
+        <p class="video-text">How much light reaches each module of a telescope?</p>
+      </article>
+    </div>
+  </section>
+  <!-- /digest -->
 </div>
 
 <script src="../assets/inspire-stats.js"></script>

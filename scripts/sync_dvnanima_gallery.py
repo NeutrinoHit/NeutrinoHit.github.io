@@ -18,6 +18,8 @@ from pathlib import Path
 from typing import Any
 
 from build_book_animations import KATEX  # same KaTeX as the QR pages; descriptions may contain $...$
+import yaml
+
 import media_registry  # films published in the media projects replace the local copies
 
 
@@ -314,6 +316,8 @@ TEXT = {
         "play": "Смотреть",
         "code": "Код",
         "size": "MP4",
+        "film": "Смотреть фильм",
+        "short": "Смотреть шортс",
     },
     "en": {
         "title": "Animations",
@@ -325,6 +329,8 @@ TEXT = {
         "play": "Play",
         "code": "Code",
         "size": "MP4",
+        "film": "Watch the film",
+        "short": "Watch the short",
     },
 }
 
@@ -378,6 +384,15 @@ def films_of(item: dict[str, Any]) -> list[dict[str, Any]]:
     return films
 
 
+def youtube_videos(path: Path = SITE_ROOT / "videos.catalog.yml") -> dict[str, dict[str, Any]]:
+    """The popular science video of a story ("section/item"); a film goes before a short."""
+    if not path.exists():
+        return {}
+    videos = yaml.safe_load(path.read_text(encoding="utf-8"))["videos"]
+    return {video["animation"]: video for video in sorted(videos, key=lambda v: v["kind"] == "film")
+            if video.get("animation")}
+
+
 def render_qmd(
     catalog: dict[str, Any],
     assets: dict[tuple[str, str, str], dict[str, str]],
@@ -386,6 +401,7 @@ def render_qmd(
 ) -> str:
     text = TEXT[lang]
     other = "en" if lang == "ru" else "ru"
+    youtube = youtube_videos()
 
     def tr(entry: dict[str, Any], key: str) -> str:
         return entry.get(f"{key}_{lang}") or entry[key] if lang != "ru" else entry[key]
@@ -430,6 +446,10 @@ def render_qmd(
         if item.get("source_url"):   # dvnanima is private: only an explicit public repository is linked
             chips.append(f'<a class="anim-chip is-code" href="{esc(item["source_url"])}" rel="noopener">'
                          f'{esc(text["code"])}</a>')
+        video = youtube.get(f'{section["id"]}/{item["id"]}')
+        if video:                    # the video made of this story for a broad audience
+            chips.append(f'<a class="anim-chip is-video" href="videos.html#{esc(video["id"])}">'
+                         f'{esc(text[video["kind"]])}</a>')
         anchor = f'animation-{section["id"]}-{item["id"]}'
         out = [
             f'      <article class="anim-card" id="{esc(anchor)}">',

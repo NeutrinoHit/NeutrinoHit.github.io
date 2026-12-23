@@ -43,6 +43,8 @@ website:
         text: Лекции и доклады
       - href: ru/materials.qmd
         text: Книги
+      - href: ru/videos.qmd
+        text: Видео
       - href: ru/animations.qmd
         text: Анимации
       - href: ru/interactives.qmd

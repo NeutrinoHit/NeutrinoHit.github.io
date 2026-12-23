@@ -1,0 +1,43 @@
+# "New on the site" on the home pages (index.qmd, ru|en/index.qmd), written by scripts/build_digest.py.
+# One tile of each kind, the newest one: video, lecture, animation, talk. The video comes from videos.catalog.yml by itself.
+# A new lecture, animation or talk is one new record here; old records may stay, the newest is shown.
+#
+# kind: lecture, animation or talk. added: the day it appeared on the site.
+# what it is, one of:
+#   course: <slug>/<number of the lecture> of courses.catalog.yml (opens the course page at this lecture)
+#   animation: <section>/<item> of animations.catalog.json (opens the gallery at this story)
+#   talk: <id> of outreach.catalog.yml (opens its slides)
+# The title is taken from there; title here only replaces a long one. text: one line for a newcomer.
+# lang: ru - not shown on the English page; en - marked as English on the Russian page.
+# cover: a 16:9 picture under assets/.
+title: {ru: Новое на сайте, en: New on the site}
+records:
+- kind: lecture
+  added: 2026-12-22
+  course: neutrino-introduction/01
+  text: {ru: 'Из чего состоит материя, что мы знаем о нейтрино и чего пока не знаем.'}
+  lang: ru
+  cover: digest/neutrino-introduction-01.jpg
+- kind: lecture
+  added: 2026-11-11
+  talk: lecture-oscillations-zhuhai-2026
+  text: {ru: 'Почему вакуум для нейтрино похож на кристалл с двойным лучепреломлением?', en: 'Why is the vacuum a birefringent crystal for neutrinos?'}
+  lang: en
+  cover: digest/neutrino-oscillations-zhuhai.jpg
+- kind: animation
+  added: 2026-11-24
+  animation: visual-stories/lightning
+  text: {ru: 'Почему она ветвится и почему удар приходится в дерево?', en: 'Why does it branch, and why does it strike a tree?'}
+  cover: {ru: animations/dvnanima/visual-stories-lightning-film.jpg, en: animations/dvnanima/visual-stories-lightning-film-en.jpg}
+- kind: animation
+  added: 2026-11-12
+  animation: neutrino-particles/cherenkov-dipoles
+  text: {ru: 'Быстрый электрон в воде светит, медленный нет. Почему?', en: 'A fast electron in water gives light, a slow one does not. Why?'}
+  cover: {ru: animations/dvnanima/neutrino-particles-cherenkov-dipoles-film.jpg, en: animations/dvnanima/neutrino-particles-cherenkov-dipoles-film-en.jpg}
+- kind: talk
+  added: 2026-11-30
+  talk: talk-lighthit-2026
+  title: {ru: 'LightHit: быстрый и точный расчёт света в нейтринных телескопах', en: 'LightHit: fast and accurate light transport for neutrino telescopes'}
+  text: {ru: 'Сколько света придёт на каждый модуль телескопа?', en: 'How much light reaches each module of a telescope?'}
+  lang: en
+  cover: animations/dvnanima/neutrino-particles-telescope-events-numu-cc.jpg

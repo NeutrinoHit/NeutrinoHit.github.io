@@ -65,11 +65,39 @@ python scripts/build_course_pages.py --check  # проверить, что ст�
 `https://neutrinohit.github.io/<lang>/courses/<курс>.html`; такие адреса
 зарегистрированы в `scripts/reveal_context_targets.json` с типом `course-page`.
 
+## Видео
+
+Научно-популярные видео канала YouTube — страница `ru|en/videos.qmd`; последнее видео
+попадает и в «Новое на сайте» на главных страницах. Источник один: `videos.catalog.yml`. Новое видео — это запись
+в каталоге и обложка `assets/videos/<id>.jpg` (фильм 640×360, шортс 432×768; у английской версии может быть
+своя `<id>-en.jpg`), затем
+
+```bash
+python scripts/build_video_page.py                       # страницы
+python scripts/build_digest.py                           # «Новое на сайте» на главных
+python scripts/sync_dvnanima_gallery.py --render-only    # кнопка «Смотреть фильм» у сюжета галереи (ключ animation)
+python scripts/build_video_page.py --check               # проверить, что страницы не устарели
+```
+
+Страница сама ставит новое видео первым. Старый адрес `cinema.html` ведёт на неё.
+
+## Новое на сайте
+
+Блок на главных страницах (`index.qmd`, `ru|en/index.qmd`): по одной последней плитке каждого вида —
+видео, лекция, анимация, доклад. Видео берётся из `videos.catalog.yml` само. Новая лекция, анимация или
+доклад — одна запись с датой в `digest.catalog.yml`: ссылка на запись своего каталога, одна строка текста и
+картинка 16:9. Старые записи можно не убирать. Затем
+
+```bash
+python scripts/build_digest.py            # записать главные страницы
+python scripts/build_digest.py --check    # проверить, что они не устарели
+```
+
 ## Научная коммуникация, лекции и доклады, наука, интерактивы, школа и фото
 
 Страницы-списки пишет `scripts/build_outreach_pages.py`, их не правят руками:
-`outreach.catalog.yml` → `ru|en/outreach.qmd` (с группами фильмов и интервью; `cinema.html` и `interviews.html`
-переадресуют туда) и `talks.qmd`;
+`outreach.catalog.yml` → `ru|en/outreach.qmd` (с группой интервью; `interviews.html`
+переадресует туда) и `talks.qmd`;
 `research.catalog.yml` → `ru|en/research.qmd` (публикации, эксперименты, моделирование, диссертации;
 старые адреса `modeling.html` и `theses.html` переадресуют сюда);
 `interactives.catalog.yml` → `ru|en/interactives.qmd`; `school.catalog.yml` → `ru|en/school.qmd`;

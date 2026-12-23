@@ -1,7 +1,6 @@
 ---
 title: "Научная коммуникация"
 aliases:
-  - cinema.html
   - interviews.html
 toc: false
 ---
@@ -64,26 +63,13 @@ toc: false
         <li class="outreach-entry" id="astrofest-neutrino-telescopes"><span class="outreach-entry-main"><a class="outreach-entry-title" href="../sciencepop/neutrino-telescope-astrofest-2026/NeutrinoTelescopes.pdf">Зачем нужны нейтринные телескопы?</a></span><span class="outreach-formats" aria-label="Форматы"><a class="outreach-format is-pdf" href="../sciencepop/neutrino-telescope-astrofest-2026/NeutrinoTelescopes.pdf">PDF</a></span></li>
       </ul>
     </div>
-    <div class="outreach-group" id="short-videos">
-      <div class="outreach-group-head">
-        <span class="course-tile-status is-ready">Видео</span>
-        <h2 class="outreach-group-name">Короткие видео</h2>
-      </div>
-      <ul class="outreach-entries">
-        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/ybPLBzujONA" rel="noopener">Тайна пропавшей энергии. Почти детективная история открытия нейтрино</a></span><span class="outreach-formats" aria-label="Форматы"><a class="outreach-format is-video" href="https://youtu.be/ybPLBzujONA" rel="noopener">Видео</a></span></li>
-        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/-wFPbyZacts" rel="noopener">Магия, которую объяснила физика! За что дали Нобелевскую премию 2025 года по физике?</a></span><span class="outreach-formats" aria-label="Форматы"><a class="outreach-format is-video" href="https://youtu.be/-wFPbyZacts" rel="noopener">Видео</a></span></li>
-        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/WRAEhMhGPew" rel="noopener">Как увеличить напряжение без трансформатора?</a></span><span class="outreach-formats" aria-label="Форматы"><a class="outreach-format is-video" href="https://youtu.be/WRAEhMhGPew" rel="noopener">Видео</a></span></li>
-      </ul>
-    </div>
     <div class="outreach-group" id="films">
       <div class="outreach-group-head">
-        <span class="course-tile-status is-ready">Кино</span>
-        <h2 class="outreach-group-name">Фильмы</h2>
+        <span class="course-tile-status is-ready">Видео</span>
+        <h2 class="outreach-group-name">Фильмы и шортсы</h2>
+        <p class="outreach-group-text">Молния, радуга, северное сияние, чёрные дыры, нейтрино: короткие фильмы и ролики на минуту.</p>
       </div>
-      <ul class="outreach-entries">
-        <li class="outreach-entry" id="universe-neutrino-telescope"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/x--KvzTlvL0" rel="noopener">Вселенная в нейтринном телескопе</a><span class="outreach-entry-note">фильм · сценарий и режиссура: Дмитрий Наумов</span></span><span class="outreach-formats" aria-label="Форматы"><a class="outreach-format is-video" href="https://youtu.be/x--KvzTlvL0" rel="noopener">Видео</a></span></li>
-        <li class="outreach-entry" id="nerpa-baikal"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/Qja-x8WjYiw" rel="noopener">Нерпа и тайна Байкала</a><span class="outreach-entry-note">мультфильм · сценарий: Дмитрий Наумов</span></span><span class="outreach-formats" aria-label="Форматы"><a class="outreach-format is-video" href="https://youtu.be/Qja-x8WjYiw" rel="noopener">Видео</a></span></li>
-      </ul>
+      <a class="outreach-all" href="../ru/videos.html">Все видео →</a>
     </div>
     <div class="outreach-group" id="interviews">
       <div class="outreach-group-head">

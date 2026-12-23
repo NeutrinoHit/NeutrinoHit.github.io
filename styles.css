@@ -3600,3 +3600,234 @@ code.outreach-entry-install {
 .qft-faq-up {
   font-size: 0.86rem;
 }
+
+/* Popular science videos (scripts/build_video_page.py): films 16:9, shorts 9:16; the frame opens YouTube */
+.video-cover {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #0b1016;
+  box-shadow: 0 8px 24px rgba(43, 67, 91, 0.18);
+}
+
+.video-cover.is-film {
+  aspect-ratio: 16 / 9;
+}
+
+.video-cover.is-short {
+  aspect-ratio: 9 / 16;
+}
+
+.video-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.video-cover:hover img {
+  transform: scale(1.03);
+}
+
+.video-cover:hover .anim-play {
+  background: #1f6f78;
+}
+
+.video-time {
+  position: absolute;
+  right: 0.4rem;
+  bottom: 0.4rem;
+  padding: 0 0.35rem;
+  border-radius: 4px;
+  background: rgba(10, 20, 28, 0.78);
+  color: #ffffff;
+  font-size: 0.76rem;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.video-title {
+  margin: 0.3rem 0 0;
+  padding: 0;
+  border: 0;
+  color: #25313a;
+  font-size: 1rem;
+  font-weight: 740;
+  line-height: 1.3;
+}
+
+.video-title a {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+
+.video-title a:hover {
+  color: #1f6f78;
+}
+
+.video-title .outreach-lang {
+  margin-left: 0.4rem;
+}
+
+/* The heading anchor of Quarto would take a line of its own under a long title */
+.video-title .anchorjs-link {
+  display: none;
+}
+
+.video-text {
+  margin: 0;
+  color: #53616f;
+  font-size: 0.88rem;
+  line-height: 1.42;
+}
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 0;
+  scroll-margin-top: 7rem;
+}
+
+.video-card:target .video-cover {
+  outline: 3px solid #1f6f78;
+  outline-offset: 2px;
+}
+
+.video-grid {
+  display: grid;
+  gap: 1.3rem 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.video-grid.is-film {
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+}
+
+.video-grid.is-short {
+  grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+}
+
+.video-new {
+  display: grid;
+  align-items: center;
+  gap: 1rem 1.6rem;
+  margin: 0.4rem 0 1.4rem;
+  padding: 1rem;
+  border: 1px solid rgba(43, 67, 91, 0.14);
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.video-new.is-film {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+}
+
+.video-new.is-short {
+  grid-template-columns: 14rem minmax(0, 1fr);
+}
+
+.video-new .video-title {
+  font-size: 1.55rem;
+}
+
+.video-new .video-text {
+  margin: 0.5rem 0 0.7rem;
+  font-size: 1.05rem;
+}
+
+/* Home page: the newest video, lecture, animation and talk */
+.digest {
+  padding: 1.1rem 0 0.4rem;
+  border-top: 1px solid rgba(43, 67, 91, 0.17);
+}
+
+.digest > h2 {
+  margin: 0 0 0.8rem;
+  padding: 0;
+  border: 0;
+  color: #25313a;
+  font-size: 1.25rem;
+  font-weight: 760;
+}
+
+.digest-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.3rem 1.1rem;
+}
+
+.digest-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.digest-head a {
+  color: #1f6f78;
+  font-size: 0.88rem;
+  font-weight: 680;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* one height for all covers: a vertical one shows its middle */
+.digest-tile .video-cover {
+  aspect-ratio: 16 / 9;
+}
+
+.digest-tile .video-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 42%;
+}
+
+.digest-tile .anim-play {
+  transform: scale(0.72);
+}
+
+.digest-tile .video-title {
+  margin: 0.55rem 0 0.25rem;
+}
+
+@media (max-width: 1000px) {
+  .digest-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .digest-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .video-grid.is-short {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .video-new.is-film {
+    grid-template-columns: 1fr;
+  }
+
+  .video-new.is-short {
+    grid-template-columns: 8rem minmax(0, 1fr);
+    gap: 0.9rem;
+    padding: 0.7rem;
+  }
+
+  .video-new .video-title {
+    font-size: 1.15rem;
+  }
+
+  .video-new .video-text {
+    font-size: 0.92rem;
+  }
+}

@@ -5,7 +5,7 @@
     { key: 'education', ruText: 'Курсы лекций', enText: 'Lecture Courses', ruHref: '/ru/education.html', enHref: '/en/education.html' },
     { key: 'outreach', ruText: 'Научная коммуникация', enText: 'Outreach', ruHref: '/ru/outreach.html', enHref: '/en/outreach.html' },
     { key: 'materials', ruText: 'Книги', enText: 'Books', ruHref: '/ru/materials.html', enHref: '/en/materials.html' },
-    { key: 'cinema', ruText: 'Кино', enText: 'Films', ruHref: '/ru/outreach.html#films', enHref: '/en/outreach.html#films' },
+    { key: 'cinema', ruText: 'Кино', enText: 'Films', ruHref: '/ru/videos.html', enHref: '/en/videos.html' },
     { key: 'interviews', ruText: 'Интервью и подкасты', enText: 'Interviews and Podcasts', ruHref: '/ru/outreach.html#interviews', enHref: '/en/outreach.html#interviews' },
     { key: 'photos', ruText: 'Фото', enText: 'Photos', ruHref: '/ru/photos.html', enHref: '/en/photos.html' },
     { key: 'school', ruText: 'Школа', enText: 'School', ruHref: '/ru/school.html', enHref: '/en/school.html' },
@@ -14,6 +14,7 @@
     { key: 'theses', ruText: 'Диссертации', enText: 'Theses', ruHref: '/ru/research.html#theses', enHref: '/en/research.html#theses' },
     { key: 'talks', ruText: 'Лекции и доклады', enText: 'Lectures and Talks', ruHref: '/ru/talks.html', enHref: '/en/talks.html' },
     { key: 'sciencepop', ruText: 'Научно-популярные лекции', enText: 'Popular Science', ruHref: '/ru/outreach.html', enHref: '/en/outreach.html' },
+    { key: 'videos', ruText: 'Видео', enText: 'Videos', ruHref: '/ru/videos.html', enHref: '/en/videos.html' },
     { key: 'animations', ruText: 'Анимации', enText: 'Animations', ruHref: '/ru/animations.html', enHref: '/en/animations.html' },
     { key: 'interactives', ruText: 'Интерактивы', enText: 'Interactives', ruHref: '/ru/interactives.html', enHref: '/en/interactives.html' },
   ];

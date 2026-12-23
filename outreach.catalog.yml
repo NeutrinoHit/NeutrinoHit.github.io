@@ -1,13 +1,13 @@
 # Outreach (with films, interviews and podcasts as its groups) and lectures and talks.
 # scripts/build_outreach_pages.py writes ru|en/outreach.qmd and ru|en/talks.qmd from this file.
-# The old pages cinema.html and interviews.html redirect to the outreach page.
+# The old page interviews.html redirects to the outreach page, cinema.html to the video page.
 # Paths starting with "/" are site paths on neutrinohit.github.io; a key ending in "_en" overrides its key on English pages.
 # Link kinds: slides, pdf, video, applet, game, text, audio. The first link of an entry is its main material:
 # the title opens it. An entry or a link with lang: en is in English (marked on the Russian page);
 # on the English page the rest is in Russian, which the lead says once.
 outreach:
   title: {ru: Научная коммуникация, en: Outreach}
-  aliases: [cinema.html, interviews.html]
+  aliases: [interviews.html]
   lead: {ru: 'Публичные лекции, мини-курсы, видео, фильмы и интервью о современной физике для широкой аудитории. Название открывает материал, рядом — другие форматы.',
     en: 'Public lectures, mini-courses, videos, films and interviews on modern physics for a broad audience. A title opens the material; the other formats are next to it. The materials are in Russian.'}
   # The groups with "from_pages: true" are filled from the front matter of ru/interviews/*.qmd
@@ -80,28 +80,15 @@ outreach:
     - id: astrofest-neutrino-telescopes
       title: {ru: 'Зачем нужны нейтринные телескопы?', en: 'Why do we need neutrino telescopes?'}
       links: [{kind: pdf, href: /sciencepop/neutrino-telescope-astrofest-2026/NeutrinoTelescopes.pdf}]
-  - id: short-videos
-    kind: {ru: Видео, en: Videos}
-    title: {ru: Короткие видео, en: Short Videos}
-    items:
-    - title: {ru: 'Тайна пропавшей энергии. Почти детективная история открытия нейтрино', en: 'The mystery of missing energy: almost a detective story of the neutrino discovery'}
-      links: [{kind: video, href: 'https://youtu.be/ybPLBzujONA'}]
-    - title: {ru: 'Магия, которую объяснила физика! За что дали Нобелевскую премию 2025 года по физике?', en: 'Magic explained by physics: what was the 2025 Nobel Prize in Physics awarded for?'}
-      links: [{kind: video, href: 'https://youtu.be/-wFPbyZacts'}]
-    - title: {ru: 'Как увеличить напряжение без трансформатора?', en: 'How to increase voltage without a transformer?'}
-      links: [{kind: video, href: 'https://youtu.be/WRAEhMhGPew'}]
+  # The videos themselves are in videos.catalog.yml (scripts/build_video_page.py -> ru|en/videos.qmd).
   - id: films
-    kind: {ru: Кино, en: Films}
-    title: {ru: Фильмы, en: Films}
-    items:
-    - id: universe-neutrino-telescope
-      title: {ru: Вселенная в нейтринном телескопе, en: The Universe in a Neutrino Telescope}
-      note: {ru: 'фильм · сценарий и режиссура: Дмитрий Наумов', en: 'film · written and directed by Dmitry Naumov'}
-      links: [{kind: video, href: 'https://youtu.be/x--KvzTlvL0'}]
-    - id: nerpa-baikal
-      title: {ru: Нерпа и тайна Байкала, en: The Nerpa and the Mystery of Baikal}
-      note: {ru: 'мультфильм · сценарий: Дмитрий Наумов', en: 'animated film · script by Dmitry Naumov'}
-      links: [{kind: video, href: 'https://youtu.be/Qja-x8WjYiw'}]
+    kind: {ru: Видео, en: Videos}
+    title: {ru: Фильмы и шортсы, en: Films and shorts}
+    summary: {ru: 'Молния, радуга, северное сияние, чёрные дыры, нейтрино: короткие фильмы и ролики на минуту.', en: 'Lightning, rainbows, northern lights, black holes, neutrinos: short films and one-minute videos.'}
+    all:
+      label: {ru: Все видео, en: All videos}
+      href: /ru/videos.html
+      href_en: /en/videos.html
   - id: interviews
     kind: {ru: Интервью, en: Interviews}
     title: {ru: Интервью и статьи, en: Interviews and articles}
