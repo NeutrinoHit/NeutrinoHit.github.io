@@ -30,7 +30,7 @@ include-in-header:
         <a href="https://teach-in.ru/lecturer/naumov-dv">Teach-in</a>
       </nav>
       <nav class="profile-links profile-links-social" aria-label="Социальные сети">
-        <a href="https://www.youtube.com/@dmitrynaumov6099/">YouTube</a>
+        <a href="https://www.youtube.com/@NeutrinoHit/">YouTube</a>
         <a href="https://t.me/NeutrinoHit">Telegram</a>
         <a href="https://www.facebook.com/dmitry.naumov.52">Facebook</a>
         <a href="https://www.instagram.com/dmitryvnaumov_dlnp/">Instagram</a>

@@ -22,7 +22,7 @@
       : "CommonHTML",
     logoUrl: new URL("dvnlogo.png", assetBaseUrl).href,
     telegramUrl: "https://t.me/NeutrinoHit",
-    youtubeUrl: "https://www.youtube.com/@dmitrynaumov6099/"
+    youtubeUrl: "https://www.youtube.com/@NeutrinoHit/"
   };
 
   function injectStyles() {

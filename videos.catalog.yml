@@ -12,7 +12,7 @@ title: {ru: Видео, en: Videos}
 lead:
   ru: 'Короткие фильмы и шортсы о том, как устроен мир: молния, радуга, чёрные дыры, нейтрино. Кадр открывает видео на YouTube.'
   en: 'Short films and vertical videos on how the world works: lightning, rainbows, black holes, neutrinos. A frame opens the video on YouTube.'
-channel: https://www.youtube.com/@dmitrynaumov6099
+channel: https://www.youtube.com/@NeutrinoHit
 videos:
 - id: aurora-short
   kind: short

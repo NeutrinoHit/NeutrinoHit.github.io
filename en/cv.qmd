@@ -19,7 +19,7 @@ format:
 Deputy Director, [DLNP JINR](https://dlnp.jinr.ru/)  
 Head, JINR Neutrino Program
 
-[NeutrinoHit](index.html) · [JINR](https://naumov.jinr.ru/) · [Papers](https://inspirehep.net/authors/1048243?ui-citation-summary=true) · [Teach-in](https://teach-in.ru/lecturer/naumov-dv) · [YouTube](https://www.youtube.com/@dmitrynaumov6099/) · [Telegram](https://t.me/NeutrinoHit)
+[NeutrinoHit](index.html) · [JINR](https://naumov.jinr.ru/) · [Papers](https://inspirehep.net/authors/1048243?ui-citation-summary=true) · [Teach-in](https://teach-in.ru/lecturer/naumov-dv) · [YouTube](https://www.youtube.com/@NeutrinoHit/) · [Telegram](https://t.me/NeutrinoHit)
 
 *Updated: November 2026.*
 

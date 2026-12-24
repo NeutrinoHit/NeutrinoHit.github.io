@@ -19,7 +19,7 @@ format:
 Заместитель директора [ЛЯП ОИЯИ](https://dlnp.jinr.ru/)  
 Руководитель Нейтринной программы ОИЯИ
 
-[NeutrinoHit](index.html) · [ОИЯИ](https://naumov.jinr.ru/) · [Papers](https://inspirehep.net/authors/1048243?ui-citation-summary=true) · [Teach-in](https://teach-in.ru/lecturer/naumov-dv) · [YouTube](https://www.youtube.com/@dmitrynaumov6099/) · [Telegram](https://t.me/NeutrinoHit)
+[NeutrinoHit](index.html) · [ОИЯИ](https://naumov.jinr.ru/) · [Papers](https://inspirehep.net/authors/1048243?ui-citation-summary=true) · [Teach-in](https://teach-in.ru/lecturer/naumov-dv) · [YouTube](https://www.youtube.com/@NeutrinoHit/) · [Telegram](https://t.me/NeutrinoHit)
 
 *Обновлено: ноябрь 2026 г.*
 

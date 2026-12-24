@@ -171,6 +171,6 @@ toc: false
       </article>
     </div>
   </section>
-  <p class="outreach-more"><a href="https://www.youtube.com/@dmitrynaumov6099" rel="noopener">Все видео и лекции — на канале YouTube</a></p>
+  <p class="outreach-more"><a href="https://www.youtube.com/@NeutrinoHit" rel="noopener">Все видео и лекции — на канале YouTube</a></p>
 </div>
 ```
