@@ -53,7 +53,7 @@ T = {
     "ru": {
         "kinds": {"slides": "Слайды", "pdf": "PDF", "video": "Видео", "applet": "Апплет",
                   "game": "Игра", "text": "Читать", "audio": "Аудио", "pypi": "PyPI",
-                  "docs": "Документация", "code": "Код", "site": "Сайт", "page": "Страница"},
+                  "docs": "Документация", "reports": "Отчёты", "code": "Код", "site": "Сайт", "page": "Страница"},
         "lang_mark": {"en": "англ."},
         "formats": "Форматы",
         "install": "Установка",
@@ -69,7 +69,7 @@ T = {
     "en": {
         "kinds": {"slides": "Slides", "pdf": "PDF", "video": "Video", "applet": "Applet",
                   "game": "Game", "text": "Read", "audio": "Audio", "pypi": "PyPI",
-                  "docs": "Documentation", "code": "Code", "site": "Website", "page": "Page"},
+                  "docs": "Documentation", "reports": "Reports", "code": "Code", "site": "Website", "page": "Page"},
         "lang_mark": {"en": "EN"},
         "formats": "Formats",
         "install": "Install",

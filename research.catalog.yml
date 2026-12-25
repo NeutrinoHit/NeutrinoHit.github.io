@@ -58,6 +58,7 @@ research:
       links:
       - {kind: pypi, href: 'https://pypi.org/project/lighthit/'}
       - {kind: docs, href: 'https://neutrinohit.github.io/LightHit/'}
+      - {kind: reports, href: 'https://neutrinohit.github.io/LightHit/reports/'}
       - {kind: code, href: 'https://github.com/NeutrinoHit/LightHit'}
     - id: lighthit-g4
       title: lighthit-g4
