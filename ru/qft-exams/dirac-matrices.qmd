@@ -9,24 +9,82 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#autumn">Осень</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Осень · проект 8 из 20</span>
+    <span class="course-tile-status is-ready">Осень · проект 10 из 30</span>
     <h1>\(\gamma\) матрицы Дирака</h1>
     <p class="course-toc-meta">Тема: Релятивистская квантовая механика</p>
   </header>
 ```
 
 ::: {.qft-exam-body}
+Алгебра $\gamma$ матриц кажется чистой математикой. Однако именно следы от их произведений решают, под какими углами разлетаются мюоны в реакции $e^+e^-\to\mu^+\mu^-$. Можно ли по измеренному угловому распределению узнать, какая матрица стоит в вершине?
+
+Используем соглашения книги: $\gamma^5=i\gamma^0\gamma^1\gamma^2\gamma^3$, $\varepsilon^{0123}=+1$, $\sigma^{\mu\nu}=\frac{i}{2}[\gamma^\mu,\gamma^\nu]$.
+
+## Теоретическая часть {#теоретическая-часть .unnumbered}
+
 1.  Покажите, что коммутатор $[\sigma_{\mu\nu},\sigma_{\alpha\beta}]$ может быть записан через матрицы $\sigma_{\mu\nu}$. Найдите коэффициенты этого разложения.
 
 2.  Вычислите след $$\operatorname{Tr}\left(\gamma_\mu\gamma_\nu\gamma_\rho\gamma_\sigma\gamma_\alpha\gamma_\beta\gamma_5\right).$$
 
 3.  Вычислите: $$\sigma_{\mu\nu}\sigma^{\mu\nu}, \quad \sigma_{\mu\nu}\gamma^5\sigma^{\mu\nu}, \quad \sigma_{\mu\nu}\gamma^\alpha\sigma^{\mu\nu}.$$
 
+4.  Пусть взаимодействие электронов и мюонов имеет вид $(\bar{\mu}\,\Gamma\mu)(\bar{e}\,\Gamma e)$, где $\Gamma$ --- одна из структур $1$, $\gamma^5$, $\gamma^\mu$, $\gamma^\mu\gamma^5$, $\sigma^{\mu\nu}$. Пренебрегая массами, вычислите следы и найдите зависимость сечения $e^+e^-\to\mu^+\mu^-$ от угла $\theta$ между $e^-$ и $\mu^-$ для каждой $\Gamma$. Какие структуры неразличимы по этой зависимости?
+
+5.  Для суммы $(\bar{\mu}\gamma^\mu\mu)(\bar{e}\gamma_\mu e)+r\,(\bar{\mu}\gamma^\mu\gamma^5\mu)(\bar{e}\gamma_\mu\gamma^5e)$ покажите, что $$\frac{d\sigma}{d\cos\theta}\propto(1+r^2)(1+\cos^2\theta)+4r\cos\theta .$$ Какой из вычисленных выше следов даёт последнее слагаемое? Как связана с $r$ асимметрия вперёд--назад $A_{FB}$?
+
+## Расчёт {#расчёт .unnumbered}
+
+1.  Постройте $\gamma$ матрицы в представлениях Дирака, Вейля и Майораны и в случайном базисе $S\gamma^\mu S^{-1}$. Проверьте на компьютере все ответы теоретической части для всех значений индексов. Какие из них зависят от представления? Сколько из $4^6$ компонент следа отличны от нуля?
+
+2.  Постройте $\gamma$ матрицы в $d=2,6,8,10$ измерениях из тензорных произведений матриц Паули. Найдите $\sigma_{\mu\nu}\sigma^{\mu\nu}$ и $\sigma_{\mu\nu}\gamma^\alpha\sigma^{\mu\nu}$ как функции $d$. Чем выделены четыре измерения?
+
+3.  (\*) Получите таблицу коэффициентов тождества Фирца, раскладывая произведения по базису из $16$ матриц. Чему равен квадрат этой таблицы и почему? Какая комбинация структур переходит в себя?
+
+## Сравнение с экспериментом {#сравнение-с-экспериментом .unnumbered}
+
+Установка TASSO на коллайдере PETRA измерила угловое распределение мюонов [\[1\]](#ref-1). В таблице приведено $s\,d\sigma/d\Omega$ в нб ГэВ$^2$/ср после радиационных поправок, погрешности статистические. Ширина интервала по $\cos\theta$ равна 0.2.
+
+::: center
+    $\cos\theta$  $\sqrt{s}=35.0$ ГэВ   $\sqrt{s}=43.6$ ГэВ
+  -------------- --------------------- ---------------------
+          $-0.7$     $7.59\pm0.46$         $8.45\pm0.96$
+          $-0.5$     $6.68\pm0.39$         $8.32\pm0.84$
+          $-0.3$     $5.73\pm0.30$         $6.28\pm0.64$
+          $-0.1$     $5.60\pm0.30$         $3.71\pm0.49$
+          $+0.1$     $5.19\pm0.29$         $4.16\pm0.51$
+          $+0.3$     $5.18\pm0.28$         $4.91\pm0.55$
+          $+0.5$     $4.91\pm0.33$         $4.83\pm0.61$
+          $+0.7$     $6.06\pm0.39$         $5.66\pm0.76$
+:::
+
+1.  Опишите данные каждой из пяти структур с одной свободной нормировкой. Какие исключены и с каким $\chi^2$? Сравните нормировку для $\Gamma=\gamma^\mu$ с предсказанием квантовой электродинамики $\frac{\alpha^2}{4}(1+\cos^2\theta)$.
+
+2.  Добавьте $r$. Найдите $r$, $A_{FB}$ и их погрешности при двух энергиях.
+
+3.  Аксиальный вклад даёт обмен $Z$-бозоном. При $s\ll m_Z^2$ и малой векторной константе $Z$ $$r=-\frac{G_F\,s}{8\sqrt2\,\pi\alpha}\,\frac{1}{1-s/m_Z^2}.$$ Получите из ваших $r$ константу Ферми и сравните с измеренной по распаду мюона $1.166\cdot10^{-5}$ ГэВ$^{-2}$ [\[2\]](#ref-2).
+
+4.  (\*) В той же базе данных есть распределение при $\sqrt{s}=34.5$ ГэВ (HEPData, запись ins261668, таблица 2). Найдите по нему $A_{FB}$ и сравните с опубликованным значением $-9.1\pm2.3\,\%$ (таблица 7 той же записи). Что вы скажете о таблице 2?
+
+## Вопросы на понимание {#вопросы-на-понимание .unnumbered}
+
+1.  Почему след произведения $\gamma^5$ с двумя $\gamma$ матрицами равен нулю?
+
+2.  Энергию $\sqrt{s}$ увеличили вдвое. Во сколько раз изменится $A_{FB}$, пока $s\ll m_Z^2$?
+
+3.  Можно ли отличить $\Gamma=\gamma^\mu$ от $\Gamma=\gamma^\mu\gamma^5$ в этой реакции?
+
+4.  Почему в распределение входит произведение двух следов с $\gamma^5$, а один такой след вклада не даёт?
+
+## Литература
+
+[1]{#ref-1} Braunschweig, W. et al., *A Measurement of Muon Pair Production in $e^+e^-$ Annihilation at Centre of Mass Energies $35.0\le\sqrt{s}\le46.8$ GeV*, Zeitschrift für Physik C **40** 163–170 (1988) <https://www.hepdata.net/record/ins261668>\
+[2]{#ref-2} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>
+
 :::
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-ru.pdf">Осень: все проекты, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="tremor.html"><span>← Предыдущий</span>Релятивистский тремор и давление</a><a class="qft-exam-next" href="stern-gerlach.html"><span>Следующий →</span>Эксперимент Штерна-Герлаха</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="tremor.html"><span>← Предыдущий</span>Релятивистский тремор и давление</a><a class="qft-exam-next" href="supercritical-atom.html"><span>Следующий →</span>Атом с \(Z&gt;137\)</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← Все проекты</a></p>
 </article>
 ```

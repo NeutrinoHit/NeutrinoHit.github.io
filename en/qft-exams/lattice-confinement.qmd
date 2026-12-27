@@ -1,0 +1,103 @@
+---
+pagetitle: "Confinement on a laptop — Examination projects"
+lang: en-US
+description: "Confinement on a laptop: examination projects — spring."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Spring · project 22 of 30</span>
+    <h1>Confinement on a laptop</h1>
+  </header>
+```
+
+::: {.qft-exam-body}
+Nobody has seen a free quark. The explanation sounds simple: the potential between a quark and an antiquark grows linearly, like the energy of a stretched string. So far nobody has managed to derive this from the equations of QCD on paper. A computer, however, sees the string at once if space-time is replaced by a lattice and the functional integral by a sum over random configurations of the field. Let us consider two theories where this can be done in minutes: the simplest gauge group $Z_2$ and the group $SU(2)$.
+
+The field lives on the links of the lattice: $U_\mu(x)=\pm1$ for $Z_2$ or a $2\times2$ matrix for $SU(2)$. The action is built of plaquettes, the products $U_P$ of the four links around a square: $$Z=\sum_{\{U\}}\exp\Bigl(\beta\sum_P\tfrac{1}{N}\mathrm{Re}\operatorname{Tr}\left(U_P\right)\Bigr).$$ **What the area law is.** The Wilson loop $W(R,T)$ is the mean product of the links around a rectangle $R\times T$. The rectangle tells a simple story: a pair of static charges is created at a distance $R$, lives for a time $T$ and disappears. In ordinary time a state with energy $V(R)$ acquires the phase $e^{-iV(R)T}$. In Euclidean time the phase turns into decay, and therefore for $T\gg R$ $$W(R,T)\simeq C(R)\,e^{-V(R)T}.$$ The force between the charges is encoded in the way the loop falls as its size grows.
+
+Let the force vanish quickly with distance. Then $V(R)$ tends to a constant, the energy of two separate charges, and a large loop falls as $e^{-\mu(R+T)}$. The exponent is set by the length of the boundary: this is the perimeter law. Now let the charges be connected by a string with energy $\sigma$ per unit length. Then $V(R)=\sigma R$, the exponent is proportional to the area, $W\sim e^{-\sigma RT}$, and the charges cannot be separated to infinity. This is the area law. The coefficient $\sigma$ is called the string tension.
+
+The group $Z_2$ shows where the area comes from. Multiply all the plaquettes that tile the rectangle. Every inner link enters the product twice, and its sign cancels. What remains are the links of the boundary, that is, the loop. If the field is so disordered that the plaquettes are almost independent, the mean of the product equals the product of the means: each of the $RT$ plaquettes multiplies the answer by the same number, smaller than one. It is the disorder of the field that confines the charges. In an almost ordered field perturbations are rare and small. The loop is changed only by those that lie at its very boundary, and the perimeter law results.
+
+A calculation contains both contributions. The area is separated from the perimeter by the Creutz ratios [\[1\]](#ref-1) $$\chi(R,R)=-\ln\frac{W(R,R)\,W(R-1,R-1)}{W(R,R-1)\,W(R-1,R)} .$$
+
+## Theory {#theory .unnumbered}
+
+1.  Show that in the continuum limit the action turns into $-\frac14F^2$ continued to Euclidean time. What is $\beta$ for $SU(2)$? Why does the lattice not break the gauge symmetry?
+
+2.  Derive the relation between $W(R,T)$ at $T\gg R$ and the potential of static charges [\[2\]](#ref-2). Which law, that of the area or that of the perimeter, follows from Coulomb's law in three-dimensional space? Show that $\chi(R,R)$ isolates $\sigma$ and does not depend on $\mu$.
+
+3.  Solve $Z_2$ exactly in two dimensions. Show that on an infinite plane $W=(\tanh\beta)^{RT}$. How does a torus change the answer? Is there a phase transition here?
+
+4.  Find $\sigma$ at leading order in small $\beta$ for $Z_2$ and for $SU(2)$ in any dimension. Does this prove confinement in nature?
+
+5.  (\*) Show that $Z_2$ in three dimensions is dual to the Ising model with the constant $\tilde\beta=-\frac12\ln\tanh\beta$ [\[3\]](#ref-3). Express the mean plaquette in terms of the energy of the Ising model. Find $\beta_c$ if for the Ising model $K_c=0.221654626(5)$ [\[4\]](#ref-4).
+
+## Calculation {#calculation .unnumbered}
+
+1.  Write a heat bath for $Z_2$ in $d$ dimensions. Compare loops up to $4\times4$ in two dimensions at $\beta=1$ with the exact answer.
+
+2.  **Honest errors.** Plot the autocorrelation function of the plaquette and find the correlation time. Compare the naive error of the mean with the error from binning or from the jackknife method. Why can the error of $\chi(R,R)$ not be obtained by adding the errors of the four loops?
+
+3.  **$Z_2$ in three dimensions.** On a $16^3$ lattice plot the mean plaquette from $\beta=0.3$ to $1$, starting from an ordered and from a random configuration. Find the transition from the fluctuations of the plaquette at $L=8,16,24$. Compare with $\beta_c$ from duality.
+
+4.  Measure the loops on both sides of the transition, at $\beta=0.731$ and $\beta=0.9$. Where does the area law hold, and where the perimeter law? Plot $\chi(R,R)$ up to $R=6$--$8$.
+
+5.  (\*) **$SU(2)$ in four dimensions.** Write a heat bath or a Metropolis algorithm. Check it at $\beta\le1.5$ against the strong-coupling expansion and in two dimensions, where $W=(I_2(\beta)/I_1(\beta))^{RT}$. Measure the plaquette on an $8^4$ lattice and $\chi(R,R)$ on $12^4$ at $\beta=2.2,\,2.3,\,2.4$.
+
+A Python program with the numba compiler takes a few minutes. Start with a small lattice and low statistics.
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **Nature.** A rotating relativistic string gives $M^2=2\pi\sigma J$. Show this. Take from [\[5\]](#ref-5) the masses of $\rho(770)$, $a_2(1320)$, $\rho_3(1690)$, $a_4(1970)$ with spins $1,2,3,4$ and find $\sigma$ in GeV$^2$, in GeV/fm and in tonnes of force. Repeat with $f_2(1270)$ and $f_4(2050)$.
+
+2.  **Published calculations.** For $Z_2$ in three dimensions $\sigma a^2=0.04402$ at $\beta=0.73107$ and $0.01894$ at $\beta=0.74603$ [\[6\]](#ref-6), [\[7\]](#ref-7). For $SU(2)$ [\[8\]](#ref-8)
+
+    ::: center
+      ------------------ ----------------- ----------------- -----------------
+      $\beta$                  $2.2$             $2.3$             $2.4$
+      $\sqrt\sigma\,a$    $0.469\pm0.010$   $0.369\pm0.003$   $0.266\pm0.002$
+      ------------------ ----------------- ----------------- -----------------
+    :::
+
+    and the mean plaquette is $1-\langle P\rangle=0.39746$ at $\beta=2.2986$ and $0.34564$ at $\beta=2.5115$. From which side does $\chi(R,R)$ approach these numbers, and why?
+
+3.  (\*) Oscillations of the string add the term $-\pi(d-2)/24R$ to the potential. Take it into account in $\chi(R,R)$. Does the agreement improve at small $R$? At large $R$?
+
+4.  Set $\sqrt\sigma$ equal to the value from the mesons. What is the lattice spacing in femtometers at $\beta=2.2,\,2.3,\,2.4$? Does a proton fit into your box?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Why is the mean of a single link zero for any $\beta$?
+
+2.  Strong coupling gives the area law for the group $U(1)$ as well. Why, then, are electrons not confined?
+
+3.  What happens to the string in real QCD if it is stretched further?
+
+4.  Why can one not take $\beta=10$ and get the continuum limit at once?
+
+5.  A large loop is measured much worse than a small one. By what factor must the statistics be increased to advance by one cell?
+
+## References
+
+[1]{#ref-1} Creutz, M., *Monte Carlo study of quantized SU(2) gauge theory*, Physical Review D **21** 2308–2315 (1980) <https://doi.org/10.1103/PhysRevD.21.2308>\
+[2]{#ref-2} Wilson, K. G., *Confinement of quarks*, Physical Review D **10** 2445–2459 (1974) <https://doi.org/10.1103/PhysRevD.10.2445>\
+[3]{#ref-3} Wegner, F. J., *Duality in Generalized Ising Models and Phase Transitions without Local Order Parameters*, Journal of Mathematical Physics **12** 2259–2272 (1971) <https://doi.org/10.1063/1.1665530>\
+[4]{#ref-4} Ferrenberg, A. M., Xu, J., Landau, D. P., *Pushing the limits of Monte Carlo simulations for the three-dimensional Ising model*, Physical Review E **97** 043301 (2018) <https://arxiv.org/abs/1806.03558>\
+[5]{#ref-5} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[6]{#ref-6} Caselle, M., Hasenbusch, M., Panero, M., *String effects in the 3d gauge Ising model*, Journal of High Energy Physics **2003** 057 (2003) <https://arxiv.org/abs/hep-lat/0211012>\
+[7]{#ref-7} Caselle, M., Hasenbusch, M., Panero, M., *High precision Monte Carlo simulations of interfaces in the three-dimensional Ising model: A comparison with the Nambu-Goto effective string model*, Journal of High Energy Physics **2006** 084 (2006) <https://arxiv.org/abs/hep-lat/0601023>\
+[8]{#ref-8} Fingberg, J., Heller, U., Karsch, F., *Scaling and asymptotic scaling in the SU(2) gauge theory*, Nuclear Physics B **392** 493–517 (1993) <https://arxiv.org/abs/hep-lat/9208012>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="higgs-diphoton.html"><span>← Previous</span>What the \(H\to\gamma\gamma\) loop sees</a><a class="qft-exam-next" href="gamma-horizon.html"><span>Next →</span>The horizon of the gamma-ray Universe</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#spring">← All projects</a></p>
+</article>
+```

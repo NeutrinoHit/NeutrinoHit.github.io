@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#spring">Весна</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Весна · проект 8 из 18</span>
+    <span class="course-tile-status is-ready">Весна · проект 8 из 30</span>
     <h1>Нейтральные каоны</h1>
   </header>
 ```
@@ -60,14 +60,18 @@ toc: false
 
 - Эффективность регистрации $\pi^+\pi^-$ в распадах $K_S$, $K_L$,
 
-- Вклад фоновых событий.
+- Вклад фоновых событий,
+
+- Полное число распавшихся $K_S$ и $K_L$: в установке за время набора данных распалось 18 100 $K_S$ и 36 600 $K_L$ (по всем каналам).
 
   Распад                  Число событий   Эффективность (%)   Фон (%)
   ---------------------- --------------- ------------------- ---------
   $K_S \to \pi^+\pi^-$       12 000              95              1
   $K_L \to \pi^+\pi^-$         72                90             10
 
-  : Экспериментальные данные
+  : Псевдоданные
+
+В таблице стоят числа событий, а $|\varepsilon|^2$ равно отношению парциальных ширин. Как перейти от одних к другим? Времена жизни $\tau_S$ и $\tau_L$ даны выше.
 
 ## Систематические неопределённости {#систематические-неопределённости .unnumbered}
 

@@ -1,0 +1,72 @@
+---
+pagetitle: "A fermion on a kink — Examination projects"
+lang: en-US
+description: "A fermion on a kink: examination projects — autumn."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Autumn · project 21 of 30</span>
+    <h1>A fermion on a kink</h1>
+    <p class="course-toc-meta">Topic: Solitons</p>
+  </header>
+```
+
+::: {.qft-exam-body}
+The mass of a fermion is proportional to a scalar field, as in the Standard Model. Let this field be negative on the left and positive on the right. Somewhere in between the mass passes through zero. A state with zero energy appears there, and no change of the shape of the wall can remove it. A half-integer charge, the conductivity of polyacetylene, the edge of a chain of cold atoms: all of these are one and the same problem.
+
+Take the field of the wall in the form of a kink $\phi_K(x)=\tanh x$. It connects two minima of the potential $U=\frac12(1-\phi^2)^2$; the motion of such kinks is studied in the project "Collisions of kinks". We use dimensionless units, $\hbar=c=1$.
+
+## Theory {#theory .unnumbered}
+
+1.  Check that $\phi_K$ solves the equation $\phi''=dU/d\phi$. Why can such a wall not be removed by a continuous change of the field?
+
+2.  The mass of the fermion changes together with the field: $$\hat H=\begin{pmatrix}0&\partial_x+W\\-\partial_x+W&0\end{pmatrix},\qquad W(x)=g\,\phi_K(x)=g\tanh x .$$ Show that $\hat H$ is the Dirac Hamiltonian with the mass $W(x)$. Why do the levels come in pairs $\pm E$?
+
+3.  Find the solution with $E=0$ [\[1\]](#ref-1). Why does it exist for any shape of the wall if $W$ changes sign? What happens if $W$ has the same sign on the left and on the right?
+
+4.  (\*) Find the other bound levels on the wall $g\tanh x$. How many are there for a given $g$?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Find the levels of $\hat H$ numerically for $g=1$, $2.5$ and $3.2$. How does one avoid the spurious solutions that appear when the first derivative is replaced by a symmetric difference?
+
+2.  Replace $\tanh x$ by a step and by any other function that changes sign. What happens to the level $E=0$?
+
+3.  Place an antikink at a distance $L$ from the kink: $$W(x)=g\left[\tanh\left(x+\tfrac L2\right)-\tanh\left(x-\tfrac L2\right)-1\right].$$ How do the energies of the two lowest levels depend on $L$? Explain the exponent.
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  Polyacetylene is a chain of alternating short and long bonds. The boundary between the two alternations is a kink. Solve the problem of Su, Schrieffer and Heeger [\[2\]](#ref-2): $t_0=2.5$ eV, $K=21$ eV/Å$^2$, a gap of $1.4$ eV; adjust the coupling of the electrons to the lattice so as to reproduce the gap. Find the energy of the soliton, its width and the level in the gap. Compare with the numbers in the paper.
+
+2.  Compute the charge associated with the soliton when the level is empty, singly occupied and doubly occupied. Why does the neutral soliton have spin $1/2$ while the charged one is spinless? What charge would result for electrons with a single spin projection?
+
+3.  (\*) The state at the boundary was observed with cold $^{87}$Rb atoms in a chain of 21 sites [\[3\]](#ref-3). For the ratios $\Delta/t=0.36$ and $0.40$ compute the wave function of this state and check the three signatures named in the paper: decay into the bulk, empty odd sites, and a change of sign between neighboring even sites. What happens if one prepares a state with the same populations ($65\%$ and $35\%$ on sites 0 and 2) but with the wrong relative phase?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  The mass of the fermion far from the wall is doubled. What happens to the width of the zero mode? To its energy?
+
+2.  The wall is compressed by a factor of ten. Does the level $E=0$ change?
+
+3.  Why can the level with $E=0$ not move on its own?
+
+4.  The charge of the electron is indivisible. Where, then, does a half come from?
+
+## References
+
+[1]{#ref-1} Jackiw, R., Rebbi, C., *Solitons with fermion number 1/2*, Physical Review D **13** 3398–3409 (1976) <https://doi.org/10.1103/PhysRevD.13.3398>\
+[2]{#ref-2} Su, W. P., Schrieffer, J. R., Heeger, A. J., *Soliton excitations in polyacetylene*, Physical Review B **22** 2099–2111 (1980) <https://doi.org/10.1103/PhysRevB.22.2099>\
+[3]{#ref-3} Meier, E. J., An, F. A., Gadway, B., *Observation of the topological soliton state in the Su–Schrieffer–Heeger model*, Nature Communications **7** 13986 (2016) <https://arxiv.org/abs/1607.02811>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="kink-collisions.html"><span>← Previous</span>Collisions of kinks</a><a class="qft-exam-next" href="casimir.html"><span>Next →</span>The Casimir effect</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
+</article>
+```

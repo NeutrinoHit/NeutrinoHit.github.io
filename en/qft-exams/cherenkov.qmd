@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Spring · project 13 of 18</span>
+    <span class="course-tile-status is-ready">Spring · project 13 of 30</span>
     <h1>Vavilov–Cherenkov radiation</h1>
   </header>
 ```
@@ -19,7 +19,7 @@ An electron moves in a homogeneous, transparent, nonmagnetic medium with refract
 
 - Show that the squared matrix element, summed over the spins of the final electron and averaged over the spins of the initial electron, is $$|\mathcal{M}|^2 =  4\pi \alpha \left( 4\left(\boldsymbol{p}\cdot \boldsymbol{\varepsilon}_\lambda(\boldsymbol{k})\right)^2 - k^2 \right).$$
 
-This expression shows that the photon is polarized in the scattering plane spanned by the vectors $\boldsymbol{p}$ and $\boldsymbol{k}$.
+This expression shows that for $\omega_k\ll E$ the photon is almost completely polarized in the scattering plane spanned by the vectors $\boldsymbol{p}$ and $\boldsymbol{k}$. For polarization perpendicular to the plane only the small term $-k^2=\omega_k^2(n^2-1)$ remains.
 
 - Show that the spectral and angular distribution of the radiation is $$\frac{d^2\Gamma}{d\omega\, d\Omega_\gamma} = \frac{|\mathcal{M}|^2}{32\pi^2 v E^2}\, \delta\left( \cos\theta - \frac{1}{vn} - \frac{\omega(n^2 - 1)}{2v n E} \right),$$ which shows that the polar emission angle of the photon (the $z$ axis is along the momentum $\boldsymbol{p}$ of the initial electron) is fixed by the energies of the initial electron and the final photon: $$\cos\theta \equiv \cos\theta_0 = \frac{1}{vn} + \frac{\omega(n^2 - 1)}{2vnE}.$$
 

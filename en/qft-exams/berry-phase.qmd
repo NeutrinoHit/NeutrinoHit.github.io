@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 18 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 28 of 30</span>
     <h1>The Berry phase</h1>
     <p class="course-toc-meta">Topic: Geometric effects</p>
   </header>
@@ -127,7 +127,7 @@ Thus the geometric phase is determined solely by the geometry of the path in par
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="tachyon.html"><span>← Previous</span>The tachyon</a><a class="qft-exam-next" href="landau-levels.html"><span>Next →</span>Landau levels: from nonrelativistic particles to graphene</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="relativistic-train.html"><span>← Previous</span>What a relativistic train looks like</a><a class="qft-exam-next" href="landau-levels.html"><span>Next →</span>Landau levels: from nonrelativistic particles to graphene</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
 </article>
 ```

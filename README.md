@@ -131,7 +131,8 @@ python scripts/build_outreach_pages.py --check  # проверить, что с�
 (темы и порядок) и `projects/<Name>.tex`, весна — `chapters/Exams2.tex` (проект — `\section`), английские —
 те же файлы в `TheBook/en/`. Страницы не правят руками; `make site` скрипт не запускает (ему нужны исходники книги).
 PDF семестров `assets/qft-exams/qft-exams-<season>-<lang>.pdf` собираются LuaLaTeX по ключу `--pdf`;
-файл псевдоданных к проекту «Нейтральные каоны» — `assets/qft-exams/kaon-asymmetry-pseudodata.txt`.
+данные и псевдоданные к проектам лежат в `assets/qft-exams/` (список — `FILES` в скрипте). Новый проект:
+осенью — строка в `AUTUMN_SLUGS`, весной — slug в конце `SPRING_SLUGS` в порядке `\section`.
 
 ```bash
 python scripts/build_qft_exams.py          # записать страницы

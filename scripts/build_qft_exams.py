@@ -10,7 +10,7 @@ Outputs (committed; make site does not run this script, it needs the book source
   ru|en/qft-exams.qmd             the list: autumn and spring, a row per project
   ru|en/qft-exams/<slug>.qmd      a page per project (MathJax formulas, references, neighbours)
   assets/qft-exams/qft-exams-<season>-<lang>.pdf   with --pdf (LuaLaTeX, every project on its own page)
-The file of pseudo-data of the neutral kaon project (assets/qft-exams/kaon-asymmetry-pseudodata.txt) is a static asset.
+The files of data and pseudo-data of the projects (FILES below, in assets/qft-exams) are static assets.
 
 Usage:
   python scripts/build_qft_exams.py           # write the pages
@@ -27,6 +27,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import unicodedata
 from pathlib import Path
 
 SITE_ROOT = Path(__file__).resolve().parents[1]
@@ -43,17 +44,32 @@ AUTUMN_SLUGS = {
     "U1symmetry": "dirac-symmetries", "SigmaModel": "sigma-model", "ChiralAnomaly": "chiral-anomaly",
     "Casimir": "casimir", "CasimirDinamic": "dynamical-casimir", "Diffraction": "diffraction", "Tachyon": "tachyon",
     "BerryPhase": "berry-phase", "LandauLevels": "landau-levels", "AharonovBohm": "aharonov-bohm",
+    "VacuumNoise": "vacuum-noise", "AtomInDimensions": "atom-in-d-dimensions",
+    "SupercriticalAtom": "supercritical-atom", "VolkovElectron": "volkov-electron", "SchwingerPairs": "schwinger-pairs",
+    "PionScattering": "pion-scattering", "KinkCollisions": "kink-collisions", "KinkFermion": "kink-fermion",
+    "RelativisticTrain": "relativistic-train", "Attraction": "attraction",
 }
 SPRING_SLUGS = [
     "varying-masses", "z-pole", "solar-neutrinos", "relic-neutrinos", "reactor-antineutrinos", "neutral-pion",
     "glashow-resonance", "neutral-kaons", "higgs-decay", "neutrino-dose", "vacuum-birefringence", "orthopositronium",
     "cherenkov", "cosmological-constant", "functional-integral", "grand-unification", "unstable-particles",
-    "polarizing-glasses",
+    "polarizing-glasses", "proton-radius", "build-your-sm", "higgs-diphoton", "lattice-confinement", "gamma-horizon",
+    "cevns", "muon-decay-parity", "higgs-vortex", "w-transverse-mass", "vacuum-stability", "lpm", "two-photon",
 ]
 # extra downloads of a project page: slug -> [(file in assets/qft-exams, label)]
 FILES = {
     "neutral-kaons": [("kaon-asymmetry-pseudodata.txt",
                        {"ru": "Псевдоданные: асимметрия распада (TXT)", "en": "Pseudo-data: decay asymmetry (TXT)"})],
+    "schwinger-pairs": [("schwinger-pairs-data.zip",
+                         {"ru": "Данные: проводимость графена (ZIP)", "en": "Data: conductance of graphene (ZIP)"})],
+    "gamma-horizon": [("gamma-horizon-data.zip",
+                       {"ru": "Данные: фоновый свет, блазары, GRB 221009A (ZIP)",
+                        "en": "Data: background light, blazars, GRB 221009A (ZIP)"})],
+    "cevns": [("cevns-csi-counts.csv", {"ru": "Данные COHERENT (CSV)", "en": "COHERENT data (CSV)"})],
+    "muon-decay-parity": [("muon-decay-parity-pseudodata.zip",
+                           {"ru": "Псевдоданные: распады мюонов (ZIP)", "en": "Pseudo-data: muon decays (ZIP)"})],
+    "w-transverse-mass": [("w-transverse-mass-data.zip",
+                           {"ru": "Данные и псевдоданные: W и Z (ZIP)", "en": "Data and pseudo-data: W and Z (ZIP)"})],
 }
 
 T = {
@@ -256,17 +272,30 @@ def parse_bib(path: Path) -> dict[str, dict[str, str]]:
     return entries
 
 
+ACCENTS = {'"': "\u0308", "'": "\u0301", "`": "\u0300", "^": "\u0302", "~": "\u0303"}
+
+
 def tex_to_text(value: str) -> str:
+    value = re.sub(r"\\([\"'`^~])\s*\{?\\?([A-Za-z])\}?",
+                   lambda m: unicodedata.normalize("NFC", m.group(2) + ACCENTS[m.group(1)]), value)
     value = re.sub(r"\\(?:textit|emph|textbf)\{([^{}]*)\}", r"\1", value)
     value = value.replace("~", " ").replace("\\&", "&").replace("--", "–")
-    value = re.sub(r"[{}]", "", value)
+    # braces group the arguments of TeX commands inside formulas and are dropped elsewhere
+    value = "$".join(part if i % 2 else re.sub(r"[{}]", "", part) for i, part in enumerate(value.split("$")))
     return re.sub(r"\s+", " ", value).strip()
+
+
+def author_line(entry: dict[str, str], clean) -> str:
+    """The first three authors; "and others" of BibTeX and longer lists end with et al."""
+    names = [clean(a) for a in entry.get("author", "").split(" and ") if a.strip()]
+    known = [a for a in names if not a.startswith("others")]
+    group = "".join(a[len("others"):] for a in names if a.startswith("others"))      # "others (CDF Collaboration)"
+    return ", ".join(known[:3]) + (" et al." if len(known) > 3 or len(known) < len(names) else "") + group
 
 
 def format_ref(entry: dict[str, str]) -> str:
     """One line of the list of references (Markdown)."""
-    authors = [tex_to_text(a) for a in entry.get("author", "").split(" and ") if a.strip()]
-    names = ", ".join(authors[:3]) + (" et al." if len(authors) > 3 else "")
+    names = author_line(entry, tex_to_text)
     title = tex_to_text(entry.get("title", ""))
     bits = [b for b in (names, f"*{title}*" if title else "") if b]
     journal = tex_to_text(entry.get("journal", ""))
@@ -417,7 +446,8 @@ def tex_inline(text: str) -> str:
     return re.sub(r"\\\((.*?)\\\)", r"$\1$", text).replace("~", " ").replace("--", "–")
 
 
-GREEK = {"pi": "π", "gamma": "γ", "sigma": "σ", "nu": "ν", "mu": "μ", "phi": "φ", "lambda": "λ", "theta": "θ"}
+GREEK = {"pi": "π", "gamma": "γ", "sigma": "σ", "nu": "ν", "mu": "μ", "phi": "φ", "lambda": "λ", "theta": "θ",
+         "to": "→"}
 
 
 def plain(text: str) -> str:
@@ -435,7 +465,7 @@ MATHJAX = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"
 def html_inline(text: str) -> str:
     """A title in HTML: math as \\( ... \\) for MathJax."""
     text = tex_inline(text)
-    return re.sub(r"\$([^$]*)\$", lambda m: f"\\({e(m.group(1))}\\)", e(text).replace("$", "$"))
+    return re.sub(r"\$([^$]*)\$", lambda m: f"\\({m.group(1)}\\)", e(text))
 
 
 def list_page(lang: str, seasons: dict[str, list[dict]]) -> str:
@@ -559,7 +589,7 @@ def pdf_source(lang: str, season: str, items: list[dict], bib: dict) -> str:
                     refs.append(k.strip())
         src += f"\\section{{{item['title']}}}\n{body}\n"
     if refs:
-        src += "\n\\clearpage\n\\begin{thebibliography}{99}\n"
+        src += "\n\\clearpage\n\\begin{thebibliography}{999}\n"
         for key in refs:
             src += f"\\bibitem{{{key}}} {bib_latex(bib[key])}\n"
         src += "\\end{thebibliography}\n"
@@ -572,10 +602,8 @@ def latex_escape(text: str) -> str:
 
 
 def bib_latex(entry: dict[str, str]) -> str:
-    authors = [a.strip() for a in entry.get("author", "").split(" and ") if a.strip()]
-    parts = []
-    if authors:
-        parts.append(", ".join(authors[:3]) + (" et al." if len(authors) > 3 else ""))
+    authors = author_line(entry, str.strip)
+    parts = [authors] if authors else []
     if entry.get("title"):
         parts.append("\\textit{" + entry["title"] + "}")
     if entry.get("journal"):

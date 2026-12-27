@@ -9,24 +9,82 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 8 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 10 of 30</span>
     <h1>The Dirac \(\gamma\) matrices</h1>
     <p class="course-toc-meta">Topic: Relativistic quantum mechanics</p>
   </header>
 ```
 
 ::: {.qft-exam-body}
+The algebra of the $\gamma$ matrices looks like pure mathematics. Yet it is the traces of their products that decide at which angles the muons fly apart in the reaction $e^+e^-\to\mu^+\mu^-$. Can one learn from a measured angular distribution which matrix stands in the vertex?
+
+We use the conventions of the book: $\gamma^5=i\gamma^0\gamma^1\gamma^2\gamma^3$, $\varepsilon^{0123}=+1$, $\sigma^{\mu\nu}=\frac{i}{2}[\gamma^\mu,\gamma^\nu]$.
+
+## Theory {#theory .unnumbered}
+
 1.  Show that the commutator $[\sigma_{\mu\nu},\sigma_{\alpha\beta}]$ can be written in terms of the matrices $\sigma_{\mu\nu}$. Find the coefficients of this expansion.
 
 2.  Compute the trace $$\operatorname{Tr}\left(\gamma_\mu\gamma_\nu\gamma_\rho\gamma_\sigma\gamma_\alpha\gamma_\beta\gamma_5\right).$$
 
 3.  Compute $$\sigma_{\mu\nu}\sigma^{\mu\nu}, \quad \sigma_{\mu\nu}\gamma^5\sigma^{\mu\nu}, \quad \sigma_{\mu\nu}\gamma^\alpha\sigma^{\mu\nu}.$$
 
+4.  Let the interaction of electrons and muons have the form $(\bar{\mu}\,\Gamma\mu)(\bar{e}\,\Gamma e)$, where $\Gamma$ is one of the structures $1$, $\gamma^5$, $\gamma^\mu$, $\gamma^\mu\gamma^5$, $\sigma^{\mu\nu}$. Neglecting the masses, compute the traces and find how the $e^+e^-\to\mu^+\mu^-$ cross section depends on the angle $\theta$ between the $e^-$ and the $\mu^-$ for each $\Gamma$. Which structures cannot be told apart by this dependence?
+
+5.  For the sum $(\bar{\mu}\gamma^\mu\mu)(\bar{e}\gamma_\mu e)+r\,(\bar{\mu}\gamma^\mu\gamma^5\mu)(\bar{e}\gamma_\mu\gamma^5e)$ show that $$\frac{d\sigma}{d\cos\theta}\propto(1+r^2)(1+\cos^2\theta)+4r\cos\theta .$$ Which of the traces computed above gives the last term? How is the forward--backward asymmetry $A_{FB}$ related to $r$?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Construct the $\gamma$ matrices in the Dirac, Weyl and Majorana representations and in a random basis $S\gamma^\mu S^{-1}$. Check on a computer all the answers of the theoretical part for all values of the indices. Which of them depend on the representation? How many of the $4^6$ components of the trace are nonzero?
+
+2.  Construct the $\gamma$ matrices in $d=2,6,8,10$ dimensions from tensor products of the Pauli matrices. Find $\sigma_{\mu\nu}\sigma^{\mu\nu}$ and $\sigma_{\mu\nu}\gamma^\alpha\sigma^{\mu\nu}$ as functions of $d$. What is special about four dimensions?
+
+3.  (\*) Obtain the table of coefficients of the Fierz identity by expanding the products in the basis of $16$ matrices. What is the square of this table, and why? Which combination of structures transforms into itself?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+The TASSO detector at the PETRA collider measured the angular distribution of muons [\[1\]](#ref-1). The table gives $s\,d\sigma/d\Omega$ in nb GeV$^2$/sr after radiative corrections, with statistical errors. The bin width in $\cos\theta$ is 0.2.
+
+::: center
+    $\cos\theta$  $\sqrt{s}=35.0$ GeV   $\sqrt{s}=43.6$ GeV
+  -------------- --------------------- ---------------------
+          $-0.7$     $7.59\pm0.46$         $8.45\pm0.96$
+          $-0.5$     $6.68\pm0.39$         $8.32\pm0.84$
+          $-0.3$     $5.73\pm0.30$         $6.28\pm0.64$
+          $-0.1$     $5.60\pm0.30$         $3.71\pm0.49$
+          $+0.1$     $5.19\pm0.29$         $4.16\pm0.51$
+          $+0.3$     $5.18\pm0.28$         $4.91\pm0.55$
+          $+0.5$     $4.91\pm0.33$         $4.83\pm0.61$
+          $+0.7$     $6.06\pm0.39$         $5.66\pm0.76$
+:::
+
+1.  Describe the data by each of the five structures with one free normalization. Which are excluded, and with what $\chi^2$? Compare the normalization for $\Gamma=\gamma^\mu$ with the prediction of quantum electrodynamics $\frac{\alpha^2}{4}(1+\cos^2\theta)$.
+
+2.  Add $r$. Find $r$, $A_{FB}$ and their errors at the two energies.
+
+3.  The axial contribution comes from the exchange of a $Z$ boson. For $s\ll m_Z^2$ and a small vector coupling of the $Z$ $$r=-\frac{G_F\,s}{8\sqrt2\,\pi\alpha}\,\frac{1}{1-s/m_Z^2}.$$ Obtain the Fermi constant from your values of $r$ and compare it with the one measured in muon decay, $1.166\cdot10^{-5}$ GeV$^{-2}$ [\[2\]](#ref-2).
+
+4.  (\*) The same database contains the distribution at $\sqrt{s}=34.5$ GeV (HEPData, record ins261668, Table 2). Find $A_{FB}$ from it and compare with the published value $-9.1\pm2.3\,\%$ (Table 7 of the same record). What can you say about Table 2?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Why is the trace of the product of $\gamma^5$ with two $\gamma$ matrices zero?
+
+2.  The energy $\sqrt{s}$ is doubled. By what factor does $A_{FB}$ change while $s\ll m_Z^2$?
+
+3.  Can $\Gamma=\gamma^\mu$ be distinguished from $\Gamma=\gamma^\mu\gamma^5$ in this reaction?
+
+4.  Why does the distribution contain a product of two traces with $\gamma^5$, while a single such trace does not contribute?
+
+## References
+
+[1]{#ref-1} Braunschweig, W. et al., *A Measurement of Muon Pair Production in $e^+e^-$ Annihilation at Centre of Mass Energies $35.0\le\sqrt{s}\le46.8$ GeV*, Zeitschrift für Physik C **40** 163–170 (1988) <https://www.hepdata.net/record/ins261668>\
+[2]{#ref-2} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>
+
 :::
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="tremor.html"><span>← Previous</span>Relativistic tremor and pressure</a><a class="qft-exam-next" href="stern-gerlach.html"><span>Next →</span>The Stern–Gerlach experiment</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="tremor.html"><span>← Previous</span>Relativistic tremor and pressure</a><a class="qft-exam-next" href="supercritical-atom.html"><span>Next →</span>An atom with \(Z&gt;137\)</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
 </article>
 ```

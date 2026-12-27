@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#autumn">Осень</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Осень · проект 1 из 20</span>
+    <span class="course-tile-status is-ready">Осень · проект 1 из 30</span>
     <h1>Гармонический квантовый осциллятор</h1>
     <p class="course-toc-meta">Тема: Квантование и нормальные моды</p>
   </header>
@@ -18,11 +18,11 @@ toc: false
 ::: {.qft-exam-body}
 **Цель:** Изучить спектр энергий и динамику одномерной цепочки квантовых гармонических осцилляторов, включая анализ симметрий и визуализацию эволюции системы.
 
-1.  **Гамильтониан системы:** Рассмотрите одномерную цепочку из $N$ идентичных атомов с расстоянием между соседними атомами $a$. Гамильтониан системы: $$\widehat{H} = \sum_{i=1}^N \frac{\widehat{P}_i^2}{2m} + \frac{k}{2} \sum_{i=1}^N (\widehat{X}_{i+1} - \widehat{X}_i)^2,$$ где:
+1.  **Гамильтониан системы:** Рассмотрите одномерную цепочку из $N$ идентичных атомов с расстоянием между соседними атомами $a$. Гамильтониан системы: $$\widehat{H} = \sum_{i=1}^N \frac{\widehat{P}_i^2}{2m} + \frac{\kappa}{2} \sum_{i=1}^N (\widehat{X}_{i+1} - \widehat{X}_i)^2,$$ где:
 
     - $m$ --- масса атома,
 
-    - $k = m\omega^2$ --- жёсткость связи между соседними атомами,
+    - $\kappa = m\omega^2$ --- жёсткость связи между соседними атомами,
 
     - $\widehat{P}_i$ и $\widehat{X}_i$ --- операторы импульса и координаты (отклонения от положения равновесия) $i$-го атома.
 
@@ -51,7 +51,7 @@ toc: false
 
         - Один атом смещён: $X_i(0) \neq 0$, остальные $X_n(0) = 0$.
 
-        - Два атома смещены: $X_i(0) \neq 0$, $X_k(0) \neq 0$, остальные $X_n(0) = 0$.
+        - Два атома смещены: $X_i(0) \neq 0$, $X_j(0) \neq 0$, остальные $X_n(0) = 0$.
 
 5.  **Симметрии и сохраняющиеся заряды:**
 
@@ -65,7 +65,7 @@ toc: false
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-ru.pdf">Осень: все проекты, PDF</a></div>
-  <nav class="qft-exam-nav"><span></span><a class="qft-exam-next" href="hydrogen-atom.html"><span>Следующий →</span>Атом водорода</a></nav>
+  <nav class="qft-exam-nav"><span></span><a class="qft-exam-next" href="vacuum-noise.html"><span>Следующий →</span>Шум вакуума</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← Все проекты</a></p>
 </article>
 ```

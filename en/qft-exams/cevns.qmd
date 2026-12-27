@@ -1,0 +1,88 @@
+---
+pagetitle: "A neutrino pushes the whole nucleus — Examination projects"
+lang: en-US
+description: "A neutrino pushes the whole nucleus: examination projects — spring."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Spring · project 24 of 30</span>
+    <h1>A neutrino pushes the whole nucleus</h1>
+  </header>
+```
+
+::: {.qft-exam-body}
+A neutrino with an energy of 30 MeV flies through billions of kilometers of lead without noticing anybody. But if its wavelength is larger than the nucleus, it interacts with all the nucleons at once: the amplitudes add up, and the cross section grows as the square of the number of neutrons. Freedman predicted this in 1974 [\[1\]](#ref-1), but it was seen only in 2017. The detector could be held in one's hands: 14.6 kg. Why did it take 43 years? How well does the prediction of the Standard Model agree with experiment, and what can be measured by pushing nuclei?
+
+We use units $\hbar=c=1$. The energy of the neutrino is $E$, the mass of the nucleus $M$, and the kinetic recoil energy of the nucleus $T$.
+
+## Theory {#theory .unnumbered}
+
+1.  **When the nucleus responds as a whole.** Compare $1/q$ with the radius of the nucleus. Up to what neutrino energies can scattering on cesium be considered coherent? And on argon?
+
+2.  **Kinematics.** Find the momentum transfer $q$ in terms of $T$ and the maximum recoil energy $T_{\max}(E)$. Compute it for $E=30$ MeV and the nuclei Ar, Ge, I, Cs. Explain why these events could not be seen for so long.
+
+3.  **The weak charge.** Write the exchange of a $Z$ boson at $q^2\ll m_Z^2$. Add up the vector couplings of the $u$ and $d$ quarks in the proton and the neutron and show that a nucleus with $Z$ protons and $N$ neutrons has the weak charge $$Q_W=N-(1-4\sin^2\theta_W)Z .$$ Why does the neutrino hardly see the protons? Why does the axial current not grow with the size of the nucleus?
+
+4.  **Cross section.** Treat the nucleus as a particle of spin 0 with an amplitude proportional to $(p+p')_\mu$. Obtain $$\frac{d\sigma}{dT}=\frac{G_F^2M}{4\pi}\,Q_W^2\left(1-\frac{T}{E}-\frac{MT}{2E^2}\right)F^2(q) .$$ Check that for $F=1$ and $E\ll M$ the total cross section is $G_F^2Q_W^2E^2/4\pi$. Why does the nucleus not fly forward with the maximum energy when the neutrino bounces back? Remember helicity.
+
+5.  **Form factor.** Use the Klein--Nystrand form [\[2\]](#ref-2) $$F(q)=\frac{3\left(\sin qR-qR\cos qR\right)}{(qR)^3}\,\frac{1}{1+a^2q^2},\qquad R=1.2\,A^{1/3}~\text{fm},\quad a=0.7~\text{fm}.$$ Find the root-mean-square radius of a nucleus with this form factor. By what factor does $F^2$ reduce the cross section for $E=30$ MeV?
+
+## Calculation {#calculation .unnumbered}
+
+1.  **The source.** At the SNS accelerator protons produce $\pi^+$, which stop and decay: first $\pi^+\to\mu^+\nu_\mu$, then $\mu^+\to e^+\nu_e\bar\nu_\mu$. Find the energy of the $\nu_\mu$. Obtain the spectra of $\nu_e$ and $\bar\nu_\mu$ from the matrix element of muon decay.
+
+2.  **Growth as $N^2$.** Average the cross section over the spectra of the three neutrinos for Ar, Ge, I, Cs. Plot it as a function of $N$ with and without the form factor.
+
+3.  **The number of events.** During data taking $3.198\cdot10^{23}$ protons hit the target, each gave $0.0848$ neutrinos of each kind, and a CsI detector with a mass of 14.6 kg stood at 19.3 m. Plot the recoil spectrum $dN/dT$ and find the total number of scatterings.
+
+4.  **What the detector sees.** Only a small part of the recoil energy gives light: $$E_{ee}=0.0554628\,T+4.30681\,T^2-111.707\,T^3+840.384\,T^4 \quad(\text{MeV}),$$ and one keV of this energy gives 13.35 photoelectrons. An event with $x$ photoelectrons is selected with the probability $$\varepsilon(x)=\max\left(0,\ \frac{1.32045}{1+e^{-0.285979\,(x-10.8646)}}-0.333322\right),\qquad x<60 .$$ These formulas are taken from the supplement to [\[3\]](#ref-3). How many events remain? About 14 % more are lost because of the selection in time.
+
+5.  (\*) Take into account the spread of the number of photoelectrons: the distribution of $x$ and its parameters are given in the same supplement. How much does the answer change?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **CsI.** The COHERENT collaboration found $306\pm20$ events with $341\pm11\pm42$ expected, and a cross section of $(165^{+30}_{-25})\cdot10^{-40}$ cm$^2$ with a prediction of $(189\pm6)\cdot10^{-40}$ cm$^2$ [\[3\]](#ref-3). Compare with your numbers. Which error dominates?
+
+2.  **The data.** The file `csi_counts.csv` contains a histogram of the published events in the number of photoelectrons and time: the window with the beam, the window without the beam, and the expected neutrons. Subtract the background. What number of events do you get, and with what error? Why is a fit in time and energy more accurate? Find in the time plot the neutrinos from pions and from muons.
+
+3.  **The weak angle.** Convert the ratio of experiment to calculation into $\sin^2\theta_W$ at $q\sim50$ MeV. Compare with $0.23857$. What percentage accuracy in the number of events is needed to measure the angle with an error of $0.001$?
+
+4.  **Other nuclei.** For argon $(2.2\pm0.7)\cdot10^{-39}$ cm$^2$ was measured [\[4\]](#ref-4). Do the data confirm the growth as $N^2$?
+
+5.  (\*) **A reactor.** The CONUS+ experiment saw $395\pm106$ events on germanium with $347\pm59$ expected [\[5\]](#ref-5). The threshold is 160 eV of ionization. Convert it into recoil energy with the Lindhard model with $k=0.162$. Which reactor antineutrinos can give such a signal? In what way is this experiment better than the accelerator one?
+
+6.  (\*) **The neutron radius.** Fix $\sin^2\theta_W$, consider the proton distribution known, and find the radius $R_n$ of the neutron distribution from the data. Compare with [\[6\]](#ref-6). How does the uncertainty of the neutrino flux enter the answer?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Why do the amplitudes add up although we can measure the recoil of the nucleus? What changes if the nucleus is excited by the collision?
+
+2.  A heavy nucleus is favorable for the cross section and unfavorable for the recoil energy. Which one should be chosen?
+
+3.  Does this cross section depend on the flavor of the neutrino? What, then, will such a detector see in the flux from the Sun?
+
+4.  Why can the form factor be neglected at $E=5$ MeV?
+
+5.  Why does this process get in the way of dark matter searches?
+
+## References
+
+[1]{#ref-1} Freedman, D. Z., *Coherent effects of a weak neutral current*, Physical Review D **9** 1389–1392 (1974) <https://doi.org/10.1103/PhysRevD.9.1389>\
+[2]{#ref-2} Barbeau, P. S., Efremenko, Yu., Scholberg, K., *COHERENT at the Spallation Neutron Source*, arXiv:2111.07033 (2021) <https://arxiv.org/abs/2111.07033>\
+[3]{#ref-3} Akimov, D., An, P., Awe, C. et al., *Measurement of the Coherent Elastic Neutrino-Nucleus Scattering Cross Section on CsI by COHERENT*, Physical Review Letters **129** 081801 (2022) <https://arxiv.org/abs/2110.07730>\
+[4]{#ref-4} Akimov, D., Albert, J. B., An, P. et al., *First Measurement of Coherent Elastic Neutrino-Nucleus Scattering on Argon*, Physical Review Letters **126** 012002 (2021) <https://arxiv.org/abs/2003.10630>\
+[5]{#ref-5} Ackermann, N., Bonet, H., Bonhomme, A. et al., *Direct observation of coherent elastic antineutrino-nucleus scattering*, Nature **643** 1229–1233 (2025) <https://arxiv.org/abs/2501.05206>\
+[6]{#ref-6} Cadeddu, M., Giunti, C., Li, Y. F. et al., *Average CsI Neutron Density Distribution from COHERENT Data*, Physical Review Letters **120** 072501 (2018) <https://arxiv.org/abs/1710.02730>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a class="lecture-action-primary" href="../../assets/qft-exams/cevns-csi-counts.csv" download>COHERENT data (CSV)</a><a href="../../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="gamma-horizon.html"><span>← Previous</span>The horizon of the gamma-ray Universe</a><a class="qft-exam-next" href="muon-decay-parity.html"><span>Next →</span>Measure parity violation</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#spring">← All projects</a></p>
+</article>
+```

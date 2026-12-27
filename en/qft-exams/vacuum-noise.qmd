@@ -1,0 +1,89 @@
+---
+pagetitle: "The noise of the vacuum — Examination projects"
+lang: en-US
+description: "The noise of the vacuum: examination projects — autumn."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Autumn · project 2 of 30</span>
+    <h1>The noise of the vacuum</h1>
+    <p class="course-toc-meta">Topic: Quantization and normal modes</p>
+  </header>
+```
+
+::: {.qft-exam-body}
+An ordinary resistor makes noise. Nyquist explained this noise by thermal motion [\[1\]](#ref-1): the colder the resistor, the quieter it is. Callen and Welton derived the quantum formula [\[2\]](#ref-2), and it contains a term that does not vanish at zero temperature. In the chapter on the necessity of the vacuum field you saw that without such noise the commutator $[x,p]=i$ is destroyed. In this project you will simulate a particle pushed by the vacuum and analyze the experiment of 1981 in which zero-point oscillations were seen in the noise of a resistor [\[3\]](#ref-3). What exactly did this experiment prove?
+
+We assume that the problems "Noise in a resistor" and "Fluctuations and the commutator" from the book have been solved.
+
+## Theory {#theory .unnumbered}
+
+1.  **The Callen--Welton formula.** Repeat Nyquist's derivation with the mean energy of a mode of a quantum oscillator including $\hbar\omega/2$. Obtain the spectral density of the voltage $$S_V(\nu)=4R\left[\frac{h\nu}{2}+\frac{h\nu}{e^{h\nu/k_BT}-1}\right]=2Rh\nu\coth\frac{h\nu}{2k_BT}.$$ Check the Nyquist limit and find the first correction to it. At what frequency does the zero-point term equal the Planck term? Compute it for $300$, $4.2$ and $1.4$ K.
+
+2.  **An oscillator with friction.** Consider the equation $$\ddot x+\Gamma\dot x+\omega_0^2x=\frac{\xi(t)}{m},\qquad S_\xi(\omega)=m\Gamma\hbar\omega\coth\frac{\hbar\omega}{2k_BT},$$ where $\langle\xi^2\rangle=\int S_\xi\,d\omega/2\pi$. Write $\langle x^2\rangle$ and $\langle p^2\rangle$ as integrals over frequency. Compute $\langle x^2\rangle$ at $T=0$ and check the limit $\Gamma\to0$. What do you get in this limit if the zero-point term is dropped?
+
+3.  **The logarithm.** Show that $\langle p^2\rangle$ at $T=0$ grows as $(m\hbar\Gamma/\pi)\ln\omega_c$, where $\omega_c$ is the cutoff frequency of the spectrum. Why does $\langle x^2\rangle$ converge? What sets $\omega_c$ in a real resistor?
+
+4.  **The commutator.** Let the friction be produced by many oscillators of a heat bath coupled linearly to $x$. Explain why $[x,p]=i\hbar$ is preserved exactly, while the share contributed by the initial $x(0)$ and $p(0)$ decays as $e^{-\Gamma t}$. Express $[x,p]$ in terms of the imaginary part of the susceptibility $\chi(\omega)$. Does it depend on temperature?
+
+5.  (\*) Quantum noise is not symmetric: $S(-\omega)\neq S(\omega)$. One part corresponds to absorption of energy by the bath, the other to emission. Express them in terms of the mean number of quanta $n$. Which combination does a photodetector measure, and which is given by the Callen--Welton formula?
+
+## Calculation {#calculation .unnumbered}
+
+Set $\hbar=m=\omega_0=k_B=1$, $\Gamma=0.1$.
+
+1.  Generate a random force $\xi(t)$ with a given spectrum: choose random amplitudes in frequency space and apply a fast Fourier transform. Check the spectrum of the resulting series.
+
+2.  Solve the equation of motion and find $\langle x^2\rangle$ and $\langle p^2\rangle$ for three spectra: classical, Planck and full. Compare with the integrals at $T=0.05,\ 0.5,\ 5$. Check the uncertainty relation. Which spectrum violates it?
+
+3.  Change the cutoff: $\omega_c=10,\ 30,\ 100$. Check the logarithm.
+
+4.  Replace the random force by a bath of $N\sim10^3$ oscillators with $\omega_k$ from zero to $\omega_c$. Choose the coupling constants so as to obtain the friction $\Gamma$. Diagonalize the quadratic form, compute $[x(t),p(t)]$ and separate the contributions of the oscillator itself and of the bath. Compare $\langle x^2\rangle$ in the ground state with the result of the simulation. What happens at $t>2\pi/\Delta\omega$?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+A Josephson junction under a voltage $V$ generates oscillations with the frequency $\nu_J=2eV/h$. The junction is nonlinear, so the noise of the resistor near $\nu_J$ is transferred to a low frequency, where it is easy to measure. For a junction without resonances at a current $I$ above the critical current $I_0$ [\[4\]](#ref-4) $$\frac{S_V(0)}{R_D^2}=\frac{4k_BT}{R}+\frac{2eV}{R}\left(\frac{I_0}{I}\right)^2\coth\frac{eV}{k_BT},\qquad R_D=\frac{dV}{dI}.$$
+
+1.  The published parameters of the junction are $T=1.4$ K, $I_0=1.53$ mA, $R=0.092$ $\Omega$. Find $\nu_J$ at $V=40$, $120$ and $200$ $\mu$V. From what voltage on is the zero-point term larger than the Planck term?
+
+2.  Compute the noise with and without the zero-point term. Is the accuracy of the experiment, $5\,\%$, sufficient to distinguish them?
+
+3.  The dissipated power heats the resistor by $1.7$ K per microwatt. Compare the extra noise due to heating with the contribution of the zero-point term at $120$ and $200$ $\mu$V. How can this extra noise be removed?
+
+4.  (\*) Solve the equation of the junction $\dot\delta=i-\sin\delta+i_N(\tau)$ numerically with a random current $i_N$ and check the formula for $S_V(0)$. Here $i=I/I_0$, $\tau=2eI_0Rt/\hbar$.
+
+5.  Discuss what the experiment proved. Is it true that it measured the energy of the vacuum? Compare the arguments of [\[5\]](#ref-5), [\[6\]](#ref-6).
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Can a battery be charged by the zero-point noise of a cold resistor?
+
+2.  A lamp is heated to $3000$ K, and for green light the zero-point term is much larger than the Planck term. Why do we not see the zero-point light?
+
+3.  Add a constant to the Hamiltonian of the bath. Does the noise change?
+
+4.  Does a random force given by ordinary numbers reproduce the commutator $[x,p]$?
+
+5.  What does the logarithm in $\langle p^2\rangle$ have in common with the divergences of quantum field theory?
+
+## References
+
+[1]{#ref-1} Nyquist, Harry, *Thermal Agitation of Electric Charge in Conductors*, Physical Review **32** 110–113 (1928) <https://doi.org/10.1103/PhysRev.32.110>\
+[2]{#ref-2} Callen, H. B., Welton, T. A., *Irreversibility and generalized noise*, Physical Review **83** 34–40 (1951) <https://doi.org/10.1103/PhysRev.83.34>\
+[3]{#ref-3} Koch, R. H., Van Harlingen, D. J., Clarke, J., *Observation of Zero-Point Fluctuations in a Resistively Shunted Josephson Tunnel Junction*, Physical Review Letters **47** 1216–1219 (1981) <https://www.osti.gov/biblio/1136482>\
+[4]{#ref-4} Koch, R. H., Van Harlingen, D. J., Clarke, J., *Quantum noise in Josephson junctions and SQUIDs*, Lawrence Berkeley Laboratory report LBL-12616 (1981) <https://escholarship.org/uc/item/2qv185hx>\
+[5]{#ref-5} Jetzer, Ph., Straumann, N., *Josephson junctions and dark energy*, arXiv:astro-ph/0604522 (2006) <https://arxiv.org/abs/astro-ph/0604522>\
+[6]{#ref-6} Kish, L. B., Niklasson, G. A., Granqvist, C. G., *Zero-point term and quantum effects in the Johnson noise of resistors: a critical appraisal*, Journal of Statistical Mechanics **2016** 054006 (2016) <https://arxiv.org/abs/1504.08229>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="harmonic-chain.html"><span>← Previous</span>The quantum harmonic oscillator</a><a class="qft-exam-next" href="hydrogen-atom.html"><span>Next →</span>The hydrogen atom</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
+</article>
+```

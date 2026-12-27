@@ -1,0 +1,88 @@
+---
+pagetitle: "Is our vacuum stable? — Examination projects"
+lang: en-US
+description: "Is our vacuum stable?: examination projects — spring."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Spring · project 28 of 30</span>
+    <h1>Is our vacuum stable?</h1>
+  </header>
+```
+
+::: {.qft-exam-body}
+The Higgs field sits at the minimum of its potential, and its mean value $v\simeq246$ GeV gives masses to all the others. But what happens to the potential far from the minimum, at fields $h\gg v$? The self-coupling $\lambda$ runs with the scale, as the electric charge does. If it becomes negative, the potential turns down, and somewhere far away there is a vacuum deeper than ours. Then we live in a false vacuum, and sooner or later it will decay.
+
+We will follow the running of the couplings of the Standard Model from the mass of the top quark to the Planck scale, find out whether $\lambda$ changes sign, and estimate the lifetime of our vacuum. The potential is written as in [\[1\]](#ref-1): $V=-\frac{m^2}{2}|\phi|^2+\lambda|\phi|^4$. In the book the self-interaction is written as $\frac{\lambda^2}{2}|\phi|^4$, that is, $\lambda_\text{book}^2=2\lambda$. We use units $\hbar=c=1$ and denote $t=\ln\mu$.
+
+## Theory {#theory .unnumbered}
+
+1.  **The start.** Express $\lambda$ and the Yukawa coupling of the top quark $y_t$ (the mass is $m_t=y_tv/\sqrt2$) in terms of $m_H$, $m_t$ and $v$. Find them numerically.
+
+2.  **The gauge couplings.** At one loop $$16\pi^2\frac{dg_i}{dt}=b_ig_i^3,\qquad b_1=\frac{41}{10},\quad b_2=-\frac{19}{6},\quad b_3=-7,\qquad g_1^2=\frac53g'^2 .$$ Solve these equations analytically. Show that the contribution of six quarks to $b_3$ follows from the QED $\beta$ function of the book if $Q_f^2$ is replaced by a suitable color factor. What is the sign of the remaining part, and where does it come from?
+
+3.  **The top quark and the Higgs field.** The other equations have the form $$\begin{aligned}
+    16\pi^2\frac{dy_t}{dt}&=y_t\left[\frac92y_t^2-8g_3^2-\frac94g_2^2-\frac{17}{20}g_1^2\right],\\
+    16\pi^2\frac{d\lambda}{dt}&=24\lambda^2+12\lambda y_t^2-6y_t^4-\lambda\left(9g_2^2+\frac95g_1^2\right)+\frac98g_2^4+\frac{27}{200}g_1^4+\frac{9}{20}g_1^2g_2^2 .
+    \end{aligned}$$ Draw one diagram for each of the terms $24\lambda^2$, $-6y_t^4$ and $\frac98g_2^4$. Why is the contribution of the top quark negative? Why can $\lambda$ pass through zero, while $g_i$ and $y_t$ cannot?
+
+4.  (\*) Obtain the equation for $\lambda$ from the effective potential. For $h\gg v$ the one-loop correction contains $\frac{1}{64\pi^2}\sum_i n_iM_i^4(h)\ln\frac{M_i^2(h)}{\mu^2}$, where $M_i\propto h$, $n_W=6$, $n_Z=3$, $n_t=-12$. Add the Higgs boson and the Goldstone modes and require that the potential not depend on $\mu$. Take the anomalous dimension of the field from [\[1\]](#ref-1), Appendix C.
+
+5.  **The bounce.** For $h\gg v$ the mass term is small, and $V\simeq\lambda(\mu\!\sim\!h)\,h^4/4$. Go over to imaginary time, as in the problem on the instanton, and show that for constant $\lambda<0$ the function $$h(r)=\sqrt{\frac{8}{|\lambda|}}\,\frac{R}{r^2+R^2},\qquad r^2=\tau^2+\boldsymbol{x}^2,$$ solves the equation of motion for any $R$. Compute the Euclidean action: $$S=\frac{8\pi^2}{3|\lambda|}.$$ Why does $S$ not depend on $R$? What selects the size of the bubble in the real theory?
+
+6.  **The probability.** Over the history of the Universe the vacuum decays with the probability [\[1\]](#ref-1) $$p_0\simeq0.15\,\frac{\Lambda_B^4}{H_0^4}\,e^{-S(\Lambda_B)},$$ where $\Lambda_B=1/R$ gives the maximum. Explain each factor. What must $|\lambda|$ be for the decay to become likely?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Take the values of all the couplings at $\mu=m_t$ from [\[1\]](#ref-1), Eqs. (55), (57)--(60), and integrate the equations up to $M_\text{Pl}=1.22\cdot10^{19}$ GeV. Check $g_i$ against the analytic solution.
+
+2.  Find the scale $\Lambda$ at which $\lambda(\Lambda)=0$, the smallest value of $\lambda$ and its scale. What would happen to $\lambda$ without the top quark?
+
+3.  Substitute the modern $m_t$, $m_H$, $\alpha_s(m_Z)$ with their errors [\[2\]](#ref-2). Which of the three quantities matters most for the answer?
+
+4.  Now start with the tree-level $\lambda$ and $y_t$ of the first item of the theory. How much does the answer change?
+
+5.  Draw two lines in the $(m_H,m_t)$ plane: $\min\lambda=0$ (the boundary of stability) and $p_0=1$ (the vacuum would not have survived until today). Consider only $\mu<M_\text{Pl}$. Mark the measured masses. In which of the three regions do we live?
+
+6.  Find $S$, $p_0$ and the time $\tau=(\Lambda_B^4e^{-S})^{-1/4}$. Compare $\tau$ with the age of the Universe.
+
+7.  (\*) Add the two-loop terms from [\[1\]](#ref-1), Appendix B. Repeat items 2, 5 and 6.
+
+8.  (\*) **Tunneling where everything can be checked.** For a particle of unit mass in the potential $\frac{\lambda^2}{4}(x^2-v^2)^2$ find numerically the splitting of the two lowest levels and compare it with the formula $\Delta E=2\omega\sqrt{6S/\pi}\,e^{-S}$, where $\omega$ is the frequency of small oscillations at the bottom of the well and $S$ is the action of the instanton from the book. For which $S$ is the formula accurate to $10\%$?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  A warning: one loop gives a scale $\Lambda$ about two orders of magnitude lower than the published one and shifts the boundary of stability by several GeV. Compare with [\[1\]](#ref-1) (three loops) the values of all the couplings at $M_\text{Pl}$, Eqs. (61), the scale $\Lambda$ and the boundary of stability (66). Which quantity is the most sensitive, and why? Which conclusions survive the transition from one loop to three?
+
+2.  A full calculation of the lifetime gave $\tau=10^{161}$ years with an enormous spread [\[3\]](#ref-3). Explain why an error of less than $1\%$ in $m_t$ turns into hundreds of orders of magnitude.
+
+3.  How many standard deviations is $m_t$ away from the boundary of stability? What exactly is measured at a collider when one speaks of the mass of the top quark, and how does this change your answer?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Cosmic rays reach an energy of $10^{20}$ eV. What is the energy of their collision with a proton in the center-of-mass frame? Could such a collision have started the decay of the vacuum?
+
+2.  Why does a correction of a few percent to $y_t(m_t)$ change the scale $\Lambda$ by orders of magnitude?
+
+3.  How would the answer be changed by a new scalar coupled to the Higgs field? And by a new heavy fermion?
+
+4.  The vacuum has decayed at one point. Will we learn about it in advance?
+
+## References
+
+[1]{#ref-1} Buttazzo, D., Degrassi, G., Giardino, P. P. et al., *Investigating the near-criticality of the Higgs boson*, Journal of High Energy Physics **12** 089 (2013) <https://arxiv.org/abs/1307.3536>\
+[2]{#ref-2} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[3]{#ref-3} Andreassen, A., Frost, W., Schwartz, M. D., *Scale Invariant Instantons and the Complete Lifetime of the Standard Model*, Physical Review D **97** 056006 (2018) <https://arxiv.org/abs/1707.08124>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="w-transverse-mass.html"><span>← Previous</span>Find the \(W\)</a><a class="qft-exam-next" href="lpm.html"><span>Next →</span>The Landau–Pomeranchuk–Migdal effect</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#spring">← All projects</a></p>
+</article>
+```

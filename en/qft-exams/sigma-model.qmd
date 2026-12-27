@@ -9,13 +9,15 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 12 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 17 of 30</span>
     <h1>Symmetries of the \(\sigma\) model</h1>
     <p class="course-toc-meta">Topic: Symmetries and Noether&#x27;s theorem</p>
   </header>
 ```
 
 ::: {.qft-exam-body}
+The interaction of pions with nucleons is very strong: the coupling constant is larger than ten. The pion itself is seven times lighter than the nucleon. Both facts are explained by one symmetry. We study it in the model of Gell-Mann and Lévy [\[1\]](#ref-1) and compare it with measurements. The scattering of pions by one another is the subject of a separate project.
+
 **The Lagrangian of the $\sigma$ model:** $$\begin{aligned}
 \mathcal{L} &= \frac{1}{2} \big[ (\partial_\mu \sigma)(\partial^\mu \sigma) + (\partial_\mu \boldsymbol{\pi}) \cdot (\partial^\mu \boldsymbol{\pi}) \big]
 + i \overline{\Psi} \cancel{\partial} \Psi
@@ -25,19 +27,62 @@ toc: false
 
 - $\sigma(x)$ is a scalar field,
 
-- $\boldsymbol{\pi}(x)$ is a three-component scalar field,
+- $\boldsymbol{\pi}(x)$ is a three-component pseudoscalar field,
 
 - $\Psi(x)$ is a doublet of fermion fields,
 
 - $\boldsymbol{\tau}$ are the Pauli matrices.
 
-**Symmetry:** Prove that the Lagrangian $\mathcal{L}$ has the following symmetry: $$\sigma(x) \to \sigma(x),$$ $$\boldsymbol{\pi}(x) \to \boldsymbol{\pi}(x) - \boldsymbol{\alpha} \times \boldsymbol{\pi}(x),$$ $$\Psi(x) \to \Psi(x) + i \frac{\boldsymbol{\alpha} \cdot \boldsymbol{\tau}}{2} \Psi(x),$$ where $\boldsymbol{\alpha}$ is a 3-vector of infinitesimal parameters of the transformation. Find the corresponding Noether current.
+## Theory {#theory .unnumbered}
+
+1.  **Symmetry.** Prove that the Lagrangian $\mathcal{L}$ has the following symmetry: $$\sigma(x) \to \sigma(x),\qquad
+    \boldsymbol{\pi}(x) \to \boldsymbol{\pi}(x) - \boldsymbol{\alpha} \times \boldsymbol{\pi}(x),\qquad
+    \Psi(x) \to \Psi(x) + i \frac{\boldsymbol{\alpha} \cdot \boldsymbol{\tau}}{2} \Psi(x),$$ where $\boldsymbol{\alpha}$ is a 3-vector of infinitesimal parameters of the transformation. Find the corresponding Noether current.
+
+2.  **The second symmetry.** Now let $\Psi\to\Psi+i\frac{\boldsymbol{\beta}\cdot\boldsymbol{\tau}}{2}\gamma_5\Psi$. How must $\sigma$ and $\boldsymbol{\pi}$ transform for $\mathcal{L}$ to remain unchanged? Find the current $\boldsymbol{j}^\mu_5$. Why does the symmetry forbid the term $M\overline\Psi\Psi$?
+
+3.  **The choice of the vacuum.** Let $m^2<0$. Find the minimum of the potential $|\langle\sigma\rangle|=f$ and the masses of $\sigma$, $\boldsymbol{\pi}$ and the nucleon. Which sign of $\langle\sigma\rangle$ corresponds to a positive nucleon mass? How many massless particles are there, and why this many?
+
+4.  **The pion mass.** Add to the potential a small term linear in $\sigma$ with coefficient $c$. Show that $m_\pi^2=c/f$ and $\partial_\mu\boldsymbol{j}_5^\mu\propto f\,m_\pi^2\,\boldsymbol{\pi}$. How is the constant $f$ related to the decay $\pi\to\mu\nu$?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Check both symmetries numerically on random fields. What breaks down if only the mesons are rotated?
+
+2.  Find the mass spectrum as the eigenvalues of the matrix of second derivatives of the potential at its minimum, without $c$ and with $c$. Take $m_\sigma=500$ MeV. Vary $c$ and check $m_\pi^2\propto c$. How accurate is this law?
+
+3.  Plot the potential as a function of $\sigma$ and $\pi_3$ for $m^2>0$, for $m^2<0$ and for $c\ne0$. Where in the picture is the pion, and where is the $\sigma$?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+Take $f=130.2/\sqrt2$ MeV, $m_\pi=139.57$ MeV, the mean nucleon mass $938.92$ MeV and the axial constant of the neutron $g_A=1.2753\pm0.0013$ [\[2\]](#ref-2).
+
+1.  **Pion decay.** Compute the lifetime for $\pi^+\to\mu^+\nu_\mu$ with this $f$ and compare it with the measured one [\[2\]](#ref-2). The value of $f$ comes from a lattice calculation. Why is this important for the comparison?
+
+2.  **The pion and the nucleon.** The pion--nucleon coupling constant extracted from nucleon scattering is $g^2/4\pi=13.98\pm0.08$ [\[3\]](#ref-3). Compare it with the prediction of the $\sigma$ model. Then check the Goldberger--Treiman relation $g=g_AM/f$ [\[4\]](#ref-4). What is $g_A$ in the $\sigma$ model at lowest order?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  The quark masses are doubled. How do $m_\pi$ and the nucleon mass change in the model?
+
+2.  Why does the nucleon not lose its mass if $M\overline\Psi\Psi$ is forbidden?
+
+3.  How many massless particles would there be if the field had five components instead of three pions?
+
+4.  What happened to the three massless scalars in the Standard Model, where the potential is the same?
+
+## References
+
+[1]{#ref-1} Gell-Mann, M., Lévy, M., *The axial vector current in beta decay*, Il Nuovo Cimento **16** 705–726 (1960) <https://doi.org/10.1007/BF02859738>\
+[2]{#ref-2} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[3]{#ref-3} Navarro Pérez, R., Amaro, J. E., Ruiz Arriola, E., *Precise determination of charge-dependent pion-nucleon-nucleon coupling constants*, Physical Review C **95** 064001 (2017) <https://arxiv.org/abs/1606.00592>\
+[4]{#ref-4} Goldberger, M. L., Treiman, S. B., *Decay of the Pi Meson*, Physical Review **110** 1178–1184 (1958) <https://doi.org/10.1103/PhysRev.110.1178>
 
 :::
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="dirac-symmetries.html"><span>← Previous</span>Symmetries of the Dirac equation</a><a class="qft-exam-next" href="chiral-anomaly.html"><span>Next →</span>Spectral flow and the chiral anomaly in 1+1</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="dirac-symmetries.html"><span>← Previous</span>Symmetries of the Dirac equation</a><a class="qft-exam-next" href="pion-scattering.html"><span>Next →</span>Pion scattering</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
 </article>
 ```

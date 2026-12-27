@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 15 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 23 of 30</span>
     <h1>The dynamical Casimir effect</h1>
     <p class="course-toc-meta">Topic: Vacuum effects and boundaries</p>
   </header>
@@ -22,11 +22,17 @@ toc: false
 
 2.  Find the instantaneous modes of the field and their frequencies $\omega_n(t)$.
 
-3.  Show that under the resonance condition $$\omega \approx 2\omega_n$$ the number of quanta grows exponentially.
+3.  Consider a single mode and forget its coupling to the others. Show that under the resonance condition $$\omega \approx 2\omega_n$$ the number of quanta in it grows exponentially.
 
-4.  Compute numerically the radiated energy as a function of time.
+4.  The moving wall couples the modes to one another. For $\epsilon\ll1$ the frequencies $\omega_n\simeq\pi n/L_0$ are equidistant, and the excitation moves up the spectrum. Let $\omega=2\omega_1$. How do the number of quanta in the first mode, the total number of quanta and the energy grow with time now? Which of them grows exponentially [\[1\]](#ref-1)?
 
-5.  Discuss the physics: where the energy of the created quanta comes from (the work of the external force that moves the boundary) and why energy is conserved.
+5.  Solve the equations for the coupled modes numerically. Find the number of quanta and the radiated energy as functions of time. How does the answer depend on the number of modes included?
+
+6.  Discuss the physics: where the energy of the created quanta comes from (the work of the external force that moves the boundary) and why energy is conserved.
+
+## References
+
+[1]{#ref-1} Dodonov, V. V., *Current status of the Dynamical Casimir Effect*, Physica Scripta **82** 038105 (2010) <https://arxiv.org/abs/1004.3301>
 
 :::
 

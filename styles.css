@@ -3486,6 +3486,10 @@ code.outreach-entry-install {
   border: 0;
 }
 
+.qft-exam-body a {
+  overflow-wrap: anywhere;
+}
+
 .qft-exam-body li + li {
   margin-top: 0.35rem;
 }

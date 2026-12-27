@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 4 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 5 of 30</span>
     <h1>Resonances and quasi-bound states</h1>
     <p class="course-toc-meta">Topic: Bound states and spectra</p>
   </header>
@@ -44,7 +44,7 @@ toc: false
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="pionium.html"><span>← Previous</span>The \(\pi^+\pi^-\) atom</a><a class="qft-exam-next" href="klein-paradox.html"><span>Next →</span>The Klein paradox</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="pionium.html"><span>← Previous</span>The \(\pi^+\pi^-\) atom</a><a class="qft-exam-next" href="atom-in-d-dimensions.html"><span>Next →</span>An atom in another dimension</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
 </article>
 ```

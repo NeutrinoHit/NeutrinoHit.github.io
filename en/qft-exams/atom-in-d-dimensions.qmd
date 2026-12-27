@@ -1,0 +1,88 @@
+---
+pagetitle: "An atom in another dimension — Examination projects"
+lang: en-US
+description: "An atom in another dimension: examination projects — autumn."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Autumn · project 6 of 30</span>
+    <h1>An atom in another dimension</h1>
+    <p class="course-toc-meta">Topic: Bound states and spectra</p>
+  </header>
+```
+
+::: {.qft-exam-body}
+Coulomb's law $1/r^2$ follows from the three-dimensionality of space. What would the hydrogen atom be like if space had one, two or four dimensions? Would it exist at all? P. Ehrenfest asked this question in 1917, before the Schrödinger equation [\[1\]](#ref-1). In this project you will compute the spectrum of the atom in $D$ dimensions, find the dimension in which the theory loses its predictive power, and compare the calculation with two systems where potentials from other dimensions really exist.
+
+We use units $\hbar=c=1$. The number of spatial dimensions is denoted by $D$, the reduced mass by $m$, and the charges are $+e$ and $-e$. Gauss's law $\boldsymbol{\nabla}\cdot\boldsymbol{E}=\rho$ is the same for all $D$.
+
+## Theory {#theory .unnumbered}
+
+1.  **Coulomb's law.** Derive the area of the unit sphere $\Omega_D=2\pi^{D/2}/\Gamma(D/2)$ and find the attractive force between the charges at a distance $r$. Obtain the potential energy $V(r)$ for $D=1,2,3,4$ and for arbitrary $D\geq 3$. Where can one set $V(\infty)=0$, and where not? What is the dimension of $e^2$ for each $D$?
+
+2.  **Orbits.** Consider a circular orbit in the field of the force $F\propto 1/r^{D-1}$. Change the velocity slightly. For which $D$ is the orbit stable? Find the angle between two successive maxima of $r$. Why are the orbits closed for $D=3$?
+
+3.  **Radial equation.** Write the Laplacian in $D$ dimensions for the function $R(r)\,Y_l$. Substitute $R=r^{(1-D)/2}u(r)$ and show that $$-\frac{u''}{2m}+\left[\frac{\left(l+\frac{D-2}{2}\right)^2-\frac14}{2mr^2}+V(r)\right]u=Eu.$$ For which $D$ and $l$ is the centrifugal term negative?
+
+4.  **One dimension.** Solve the Schrödinger equation with the potential $V=F|x|$ in terms of Airy functions. How much energy is needed to ionize such an atom? Compare with the confinement of quarks.
+
+5.  **Two dimensions.** Show, without computing the spectrum, that for $V=g\ln(r/r_0)$ the spacings between the levels do not depend on the mass of the particle and the mean kinetic energy is the same in all states. What is it equal to?
+
+6.  **Four dimensions.** The potential and the centrifugal term now depend on $r$ in the same way: $V=-g/r^2$. Find the value of $2mg$ above which the solution with $l=0$ oscillates infinitely many times near zero. Is there a length scale in the problem from which the ground-state energy could be built?
+
+7.  (\*) Let the fourth dimension be curled up into a circle of radius $R$. At distances $r\gg R$ the usual Coulomb law holds. For which $R$ does the hydrogen atom begin to fall to the center? Express the answer in terms of the Bohr radius.
+
+## Calculation {#calculation .unnumbered}
+
+1.  Write a program that finds the energy levels of the radial equation for any $D$ and $l$. The variable $x=\ln r$ is convenient: check what form the equation takes in it for $D=4$.
+
+2.  Test the program at $D=3$: the energies must agree with $-m\alpha^2/2n^2$. To what accuracy? How does the error depend on the step?
+
+3.  Compute the first five levels at $D=1$ and compare them with the zeros of the Airy function and of its derivative. Compute the levels at $D=2$ and check both statements about the logarithmic potential.
+
+4.  At $D=4$ take the coupling above the critical value and place an impenetrable wall at $r=r_0$. Decrease $r_0$ by factors of 10, 100 and 1000. What happens to the energy of the lowest state? Replace the wall by a flat bottom $V(r<r_0)=-g/r_0^2$. Which predictions change, and which survive? Find the ratio of the energies of neighboring levels.
+
+5.  Integrate the classical orbits for $D=2,3,4$ with the velocity changed by $\pm1\,\%$.
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **Excitons in a two-dimensional layer.** An electron and a hole in a layer one molecule thick move in a plane. Their attraction is described by the Rytova--Keldysh potential $$V(r)=-\frac{e^2}{8\varepsilon_0 r_0}\left[H_0\!\left(\frac{\kappa r}{r_0}\right)-Y_0\!\left(\frac{\kappa r}{r_0}\right)\right];$$ here the formula is in SI units, $H_0$ is the Struve function, $Y_0$ is the Bessel function of the second kind, $r_0$ is the screening length in the layer, and $\kappa$ is the dielectric constant of the surroundings. Study the limits $r\ll r_0$ and $r\gg r_0$. In which of them is the field two-dimensional?
+
+    Take the masses, $\kappa$ and $r_0$ for five materials from Table I of [\[2\]](#ref-2) and compute the binding energies of the excitons. Compare them with the sequence of measured levels. For WS$_2$ compare the ratio of the $1s:2s:3s$ energies with experiment and with purely Coulomb potentials in two and three dimensions. Which part of this comparison is independent of the fit made in the paper?
+
+2.  **Fall to the center in cold atoms.** Three identical bosons with a very large scattering length move along the hyperradius $R$ in the potential $-(s_0^2+1/4)/2mR^2$, where $s_0$ is the root of the equation [\[3\]](#ref-3) $$s_0\cosh\frac{\pi s_0}{2}=\frac{8}{\sqrt3}\sinh\frac{\pi s_0}{6}.$$ This is the problem of the fall to the center. To which coupling $2mg$ at $D=4$ does it correspond? Find the ratio of the sizes of neighboring states and compare it with the measurement for cesium atoms [\[4\]](#ref-4). What plays the role of the cutoff $r_0$ in nature?
+
+3.  (\*) Solve the problem with $V=g\ln r$ in three dimensions and compare with quarkonia: take the masses of $J/\psi$, $\psi(2S)$, $\Upsilon(1S)$, $\Upsilon(2S)$ from the Particle Data Group [\[5\]](#ref-5). What would the Coulomb potential give?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Why does the uncertainty principle not save the atom from falling in four dimensions, while in three it does?
+
+2.  At $D=4$ and a coupling slightly below critical, the atom with the pure potential $-g/r^2$ has no bound state at all. Why is there no intermediate case with a single level?
+
+3.  The energy of one level at $D=4$ has been measured. Which other quantities can now be predicted? What does this resemble in the theory of renormalization?
+
+4.  In one-dimensional quantum electrodynamics charges cannot be separated far. What happens when the energy of the field exceeds $2m$?
+
+5.  Why does a layer of atoms in our world remain three-dimensional as far as the electric field is concerned?
+
+## References
+
+[1]{#ref-1} Ehrenfest, P., *In what way does it become manifest in the fundamental laws of physics that space has three dimensions?*, Proceedings of the Royal Netherlands Academy of Arts and Sciences **20 I** 200–209 (1918) <https://dwc.knaw.nl/DL/publications/PU00012213.pdf>\
+[2]{#ref-2} Goryca, M., Li, J., Stier, A. V. et al., *Revealing exciton masses and dielectric properties of monolayer semiconductors with high magnetic fields*, Nature Communications **10** 4172 (2019) <https://arxiv.org/abs/1904.03238>\
+[3]{#ref-3} Braaten, E., Hammer, H.-W., *Universality in few-body systems with large scattering length*, Physics Reports **428** 259–390 (2006) <https://arxiv.org/abs/cond-mat/0410417>\
+[4]{#ref-4} Huang, B., Sidorenkov, L. A., Grimm, R. et al., *Observation of the Second Triatomic Resonance in Efimov's Scenario*, Physical Review Letters **112** 190401 (2014) <https://arxiv.org/abs/1402.6161>\
+[5]{#ref-5} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="resonances.html"><span>← Previous</span>Resonances and quasi-bound states</a><a class="qft-exam-next" href="klein-paradox.html"><span>Next →</span>The Klein paradox</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
+</article>
+```

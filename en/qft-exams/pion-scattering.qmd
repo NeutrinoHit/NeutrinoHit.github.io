@@ -1,0 +1,79 @@
+---
+pagetitle: "Pion scattering — Examination projects"
+lang: en-US
+description: "Pion scattering: examination projects — autumn."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Autumn · project 18 of 30</span>
+    <h1>Pion scattering</h1>
+    <p class="course-toc-meta">Topic: Symmetries and Noether&#x27;s theorem</p>
+  </header>
+```
+
+::: {.qft-exam-body}
+Pions interact strongly, and the self-coupling in the $\sigma$ model is larger than ten. Yet slow pions hardly notice each other. The reason is symmetry: the pion is a Goldstone boson. In 1966 Weinberg computed the pion scattering lengths relying on symmetry alone [\[1\]](#ref-1). We will check his answer and find out whether scattering can reveal the $\sigma$ particle.
+
+Consider the meson part of the $\sigma$ model: $$\mathcal{L}=\frac12\left[(\partial_\mu\sigma)^2+(\partial_\mu\boldsymbol{\pi})^2\right]-\frac{m^2}{2}\left(\sigma^2+\boldsymbol{\pi}^2\right)-\frac\lambda4\left(\sigma^2+\boldsymbol{\pi}^2\right)^2+c\,\sigma,\qquad m^2<0 .$$ The term $c\,\sigma$ is small and gives the pion its mass. The vacuum expectation value of the field $\langle\sigma\rangle=f$ equals the pion decay constant. We use units $\hbar=c=1$; the coefficient $c$ in the Lagrangian is not the speed of light.
+
+## Theory {#theory .unnumbered}
+
+1.  **Spectrum.** Substitute $\sigma=f+s$. Show that $m_\pi^2=c/f$, $m_\sigma^2=m_\pi^2+2\lambda f^2$, and write down the vertices $s\,\boldsymbol{\pi}^2$ and $\boldsymbol{\pi}^4$.
+
+2.  **Amplitude.** Add the contact interaction and the exchange of $\sigma$. Show that the amplitude of the process $\pi^a\pi^b\to\pi^c\pi^d$ equals $\delta^{ab}\delta^{cd}A(s)+\delta^{ac}\delta^{bd}A(t)+\delta^{ad}\delta^{bc}A(u)$, where $$A(s)=\frac{s-m_\pi^2}{f^2}\,\frac{m_\sigma^2-m_\pi^2}{m_\sigma^2-s}.$$ Why do two large quantities nearly cancel? At what energy is $A(s)=0$?
+
+3.  **Isospin.** Decompose the amplitude according to the total isospin of the two pions: $$T_0=3A(s)+A(t)+A(u),\qquad T_1=A(t)-A(u),\qquad T_2=A(t)+A(u).$$
+
+4.  **Scattering lengths.** At threshold $a_Im_\pi=T_I/32\pi$. Obtain Weinberg's result for $m_\sigma\to\infty$: $$a_0m_\pi=\frac{7m_\pi^2}{32\pi f^2},\qquad a_2m_\pi=-\frac{m_\pi^2}{16\pi f^2}.$$ In which state do the pions attract? Why does the answer not depend on $\lambda$?
+
+5.  **Width of the $\sigma$.** Compute $\Gamma(\sigma\to\pi\pi)$ at lowest order. Do not forget that the pions are identical.
+
+## Calculation {#calculation .unnumbered}
+
+Take $f=130.2/\sqrt2$ MeV and $m_\pi=139.57$ MeV [\[2\]](#ref-2).
+
+1.  Compute $a_0$ and $a_2$ for $m_\sigma=400,\,500,\,700,\,1000$ MeV and in Weinberg's limit. Which of the two lengths feels the $\sigma$?
+
+2.  Plot the width $\Gamma(\sigma\to\pi\pi)$ as a function of $m_\sigma$. At what mass does it become comparable with $m_\sigma$?
+
+3.  Find the $S$-wave amplitude $t_0^0(s)$ for $m_\sigma\to\infty$. At what energy is the unitarity condition $|\mathrm{Re}\,t_0^0|\le\frac12$ violated? What does this mean for the theory?
+
+4.  (\*) Restore unitarity: $t(s)=\left[1/t_0^0(s)-i\sqrt{1-4m_\pi^2/s}\right]^{-1}$. Does $t(s)$ have a pole on the second sheet of the complex $s$ plane? Where is it?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  Compare the scattering lengths with the NA48/2 result obtained from kaon decays [\[3\]](#ref-3): $$a_0m_\pi=0.2210\pm0.0047\pm0.0040,\qquad a_2m_\pi=-0.0429\pm0.0044\pm0.0028 .$$ What is described well, and what is not? In which direction does the $\sigma$ act?
+
+2.  The lifetime of the pionic atom gives $|a_0-a_2|m_\pi=0.253\pm0.011$ [\[4\]](#ref-4). Do the two experiments agree with each other?
+
+3.  Find the $m_\sigma$ for which $a_0$ coincides with the measured value. Compare the mass and the width with the pole of the $f_0(500)$: $\sqrt{s}=(400\dots550)-i(200\dots350)$ MeV [\[2\]](#ref-2). Can this coincidence be trusted?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Why do pions of zero energy not interact at $m_\pi=0$, although $\lambda$ is large?
+
+2.  The quark masses are doubled. How does $a_0m_\pi$ change?
+
+3.  Why does the experiment obtain the scattering lengths from the decay $K\to\pi\pi e\nu$ rather than by colliding pions?
+
+4.  The Standard Model has the same potential. What corresponds there to the violation of unitarity as $m_\sigma\to\infty$?
+
+## References
+
+[1]{#ref-1} Weinberg, S., *Pion Scattering Lengths*, Physical Review Letters **17** 616–621 (1966) <https://doi.org/10.1103/PhysRevLett.17.616>\
+[2]{#ref-2} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[3]{#ref-3} Batley, J. R. et al., *Precise tests of low energy QCD from $K_{e4}$ decay properties*, European Physical Journal C **70** 635–657 (2010) <https://doi.org/10.1140/epjc/s10052-010-1480-6>\
+[4]{#ref-4} Adeva, B. et al., *Determination of $\pi\pi$ scattering lengths from measurement of $\pi^+\pi^-$ atom lifetime*, Physics Letters B **704** 24–29 (2011) <https://arxiv.org/abs/1109.0569>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="sigma-model.html"><span>← Previous</span>Symmetries of the \(\sigma\) model</a><a class="qft-exam-next" href="chiral-anomaly.html"><span>Next →</span>Spectral flow and the chiral anomaly in 1+1</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
+</article>
+```

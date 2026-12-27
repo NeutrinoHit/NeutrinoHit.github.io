@@ -1,0 +1,84 @@
+---
+pagetitle: "Build your own Standard Model — Examination projects"
+lang: en-US
+description: "Build your own Standard Model: examination projects — spring."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Spring · project 20 of 30</span>
+    <h1>Build your own Standard Model</h1>
+  </header>
+```
+
+::: {.qft-exam-body}
+The charge of the proton equals the charge of the positron to an accuracy of $10^{-21}$ [\[1\]](#ref-1). The proton is made of quarks; no parts have been found inside the electron. The classical Lagrangian allows any charges. Why is the atom neutral? The answer comes from quantum theory: for almost any other choice of charges the gauge symmetry is destroyed by an anomaly. Let us act as model builders. We will change the number of colors, add a right-handed neutrino or a new force, and see which worlds survive and how they would differ in experiment.
+
+We use the normalization $Q=T_3+Y/2$. One generation consists of the left-handed doublets $Q_L$, $L_L$ and the right-handed singlets $u_R$, $d_R$, $e_R$. The number of colors $N_c$ is arbitrary for now.
+
+## Theory {#theory .unnumbered}
+
+1.  **The conditions.** For one generation with unknown hypercharges $Y_Q,Y_L,Y_u,Y_d,Y_e$ write down the conditions for the cancellation of the anomalies $[SU(N_c)]^3$, $[SU(N_c)]^2U(1)$, $[SU(2)]^2U(1)$, $[U(1)]^3$ and the mixed gravitational anomaly. Which triples of currents give zero at once? What does the Witten anomaly [\[2\]](#ref-2) require of the number $N_c$ for one generation, and what for three?
+
+2.  **The solution.** Solve these equations without assuming anything about the masses of the fermions. How many solutions are there up to a common factor? Which of them is our world? What fixes the common factor?
+
+3.  (\*) Forget the gravitational condition. Introduce $a=Y_L+(Y_u-Y_d)/2$, $b=Y_L-(Y_u-Y_d)/2$ and show that for rational hypercharges the set of solutions remains the same. Which famous theorem guarantees this [\[3\]](#ref-3)?
+
+4.  **A different number of colors.** Find the charges of $u$ and $d$ as functions of $N_c$. How many quarks make up a baryon, and what are the charges of the proton and the neutron? Is the hydrogen atom neutral? What are the "quarks" at $N_c=1$?
+
+5.  **A right-handed neutrino.** Add $\nu_R$ with an arbitrary hypercharge. Show that a family of solutions $Y+x(B-L)$ appears. Denote the charge of the neutrino by $\varepsilon$. What are the charges of the electron, the proton and the neutron now? Which atoms remain neutral? What changes if the neutrino has a Majorana mass?
+
+6.  (\*) **A new force.** Let a new group $U(1)'$ act on three generations with the charge $X=bB-x_eL_e-x_\mu L_\mu-x_\tau L_\tau$. Write down all the conditions, including those mixed with hypercharge. Prove that without right-handed neutrinos only $L_e-L_\mu$, $L_\mu-L_\tau$ and $L_e-L_\tau$ are allowed. Which right-handed neutrinos are needed for $B-L$?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Write a function that returns all the anomaly coefficients for a list of fields (representations, chirality, hypercharge). Test it on the Standard Model. Then spoil the model: remove the quarks, remove the $t$ quark, add one higgsino doublet, change $N_c$ while keeping the charges of the quarks. Which conditions are violated?
+
+2.  Go through all integer hypercharges of the five fields from $-12$ to $12$ for $N_c=2,3,4,5$. Are there solutions that you have missed on paper? Repeat with $\nu_R$ and check that there are no families other than the one found.
+
+3.  Consider a single group $U(1)$ with $n$ left-handed fermions of integer charges $q_i$. Call a set chiral if it contains no zeros and no pairs $(q,-q)$. Prove that for $n=3$ and $n=4$ there are no chiral sets without anomalies. Hint: $q_4=-(q_1+q_2+q_3)$. Find by exhaustive search the smallest sets for $n=5$ and compare them with Table 1 of [\[4\]](#ref-4).
+
+4.  (\*) Go through the charges $X$ of the last item of the theory. Find all triples of integer charges of $\nu_R$ up to $20$ with which $B-L$ can be gauged.
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **Neutrality.** Experiments give [\[1\]](#ref-1): $|q_p+q_e|<10^{-21}e$ and $q_n=(-0.2\pm0.8)\cdot10^{-21}e$. What limit on $\varepsilon$ follows? Compare with the direct limit on the charge of the neutrino from the scattering of solar neutrinos, $1.5\cdot10^{-13}e$ [\[1\]](#ref-1). For what charge of the hydrogen atom would the electric repulsion of two hydrogen clouds equal their gravitational attraction?
+
+2.  **Are colors seen in the decay of the $\pi^0$?** The width of $\pi^0\to\gamma\gamma$ is proportional to $[N_c(Q_u^2-Q_d^2)]^2$. Substitute the charges you found for arbitrary $N_c$. What do you get? Compare with the conclusions of [\[5\]](#ref-5). Is the phrase "the width of the $\pi^0$ proves that there are three colors" correct? Under which additional condition is it?
+
+3.  **Where colors are seen.** Compute $$R=\frac{\sigma(e^+e^-\to\text{hadrons})}{\sigma(e^+e^-\to\mu^+\mu^-)}$$ for the $u,d,s$ quarks at $N_c=1,3,5$. The KEDR experiment obtained $R_{uds}=2.204\pm0.014\pm0.026$ at energies from $3.08$ to $3.72$ GeV [\[6\]](#ref-6). Include the QCD correction $$1+\frac{\alpha_s}{\pi}+1.640\left(\frac{\alpha_s}{\pi}\right)^2-10.28\left(\frac{\alpha_s}{\pi}\right)^3 .$$ Can the correction save $N_c=1$ or $N_c=5$?
+
+4.  (\*) In the Standard Model with three generations and without $\nu_R$ one can add $\varepsilon(L_e-L_\mu)$ to the hypercharge, and no anomalies arise. Which observed phenomenon shows that nature has not done this?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  What is wrong with a theory with an anomaly of a gauge current if the anomaly of the axial current in the decay of the $\pi^0$ does no harm?
+
+2.  Why does a massive fermion whose left and right components have the same charge contribute nothing to the conditions?
+
+3.  The $b$ quark was discovered in 1977. Why were physicists sure that the $t$ quark exists as well?
+
+4.  Why do supersymmetric models need two Higgs doublets?
+
+5.  A proton in the loop instead of quarks gives the same width of the $\pi^0$. Is this a coincidence?
+
+## References
+
+[1]{#ref-1} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[2]{#ref-2} Witten, Edward, *An SU(2) Anomaly*, Physics Letters B **117** 324–328 (1982) <https://doi.org/10.1016/0370-2693(82)90728-6>\
+[3]{#ref-3} Lohitsiri, N., Tong, D., *Hypercharge Quantisation and Fermat's Last Theorem*, SciPost Physics **8** 009 (2020) <https://arxiv.org/abs/1907.00514>\
+[4]{#ref-4} Batra, P., Dobrescu, B. A., Spivak, D., *Anomaly-Free Sets of Fermions*, Journal of Mathematical Physics **47** 082301 (2006) <https://arxiv.org/abs/hep-ph/0510181>\
+[5]{#ref-5} Bär, O., Wiese, U.-J., *Can one see the number of colors?*, Nuclear Physics B **609** 225–246 (2001) <https://arxiv.org/abs/hep-ph/0105258>\
+[6]{#ref-6} Anashin, V. V., Anchugov, O. V., Aulchenko, V. M. et al., *Precise measurement of $R_{uds}$ and $R$ between 1.84 and 3.72 GeV at the KEDR detector*, Physics Letters B **788** 42–51 (2019) <https://arxiv.org/abs/1805.06235>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="proton-radius.html"><span>← Previous</span>The proton radius from muonic hydrogen</a><a class="qft-exam-next" href="higgs-diphoton.html"><span>Next →</span>What the \(H\to\gamma\gamma\) loop sees</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#spring">← All projects</a></p>
+</article>
+```

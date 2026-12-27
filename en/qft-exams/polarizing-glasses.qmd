@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Spring · project 18 of 18</span>
+    <span class="course-tile-status is-ready">Spring · project 18 of 30</span>
     <h1>Polarizing glasses and QED</h1>
   </header>
 ```
@@ -45,7 +45,7 @@ Polarizing glasses transmit light of only one linear polarization. They are usef
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="unstable-particles.html"><span>← Previous</span>Widths of unstable particles</a><span></span></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="unstable-particles.html"><span>← Previous</span>Widths of unstable particles</a><a class="qft-exam-next" href="proton-radius.html"><span>Next →</span>The proton radius from muonic hydrogen</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#spring">← All projects</a></p>
 </article>
 ```

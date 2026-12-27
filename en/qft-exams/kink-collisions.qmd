@@ -1,0 +1,71 @@
+---
+pagetitle: "Collisions of kinks — Examination projects"
+lang: en-US
+description: "Collisions of kinks: examination projects — autumn."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Autumn · project 20 of 30</span>
+    <h1>Collisions of kinks</h1>
+    <p class="course-toc-meta">Topic: Solitons</p>
+  </header>
+```
+
+::: {.qft-exam-body}
+In the project "The tachyon" a chain of pendulums leads to a nonlinear field equation. It has a solution in which the pendulums to the left and to the right of some point hang in the same way, while between them the chain has made a full turn. Such a knot cannot be untied; it moves like a particle and has a mass. What happens if two knots collide?
+
+Consider two fields in one-dimensional space: $$\mathcal L=\frac12\dot\phi^2-\frac12\phi'^2-U(\phi),\qquad
+U=\frac12\left(1-\phi^2\right)^2\quad\text{or}\quad U=1-\cos\phi .$$ The fields, the coordinate and time are dimensionless. The second model is called the sine-Gordon model; the first will be denoted by $\phi^4$.
+
+## Theory {#theory .unnumbered}
+
+1.  Write the energy of a static field as a perfect square: $$E=\int dx\left[\frac12\left(\phi'\mp\sqrt{2U}\right)^2\right]\pm\int\sqrt{2U}\,d\phi .$$ Find the solutions with the lowest energy (kinks) and their energies in both models. Relate the answer for $\phi^4$ to the instanton from the problem in the chapter on symmetry breaking.
+
+2.  What does a kink moving with velocity $v$ look like? What is its energy?
+
+3.  Consider small oscillations $\phi=\phi_K(x)+\eta(x)e^{-i\omega t}$. Obtain a Schrödinger-type equation for $\eta$. Why is there a mode with $\omega=0$ for any $U$? Find the discrete levels for the $\phi^4$ kink and for the sine-Gordon kink. How do they differ?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Find numerically the spectrum of small oscillations for both kinks.
+
+2.  Solve the equation $\ddot\phi=\phi''+2\phi(1-\phi^2)$ for a kink and an antikink moving toward each other with velocities $\pm v$. Test the program on the exact sine-Gordon solution for the collision of a kink with an antikink; check energy conservation and convergence. Choose a box so large that the radiation has no time to return from the walls.
+
+3.  Find the critical velocity $v_c$ above which the kinks fly apart after the first impact. How does the answer depend on the step and on the observation time?
+
+4.  Scan $0.18<v<0.30$ with a small step. Find the windows in which the kinks collide twice and fly apart. Measure the time between the impacts at the center of each window and compare its increment with the period of the oscillation mode of the kink. Explain the windows.
+
+5.  (\*) Find collisions with three impacts. Where are they located?
+
+## Comparison with published calculations {#comparison-with-published-calculations .unnumbered}
+
+1.  Compare $v_c$ with the number from the review [\[1\]](#ref-1).
+
+2.  In the review the centers of the windows are described by the formula $$v_n^2=v_c^2-\frac{\alpha}{(2\pi n+\delta)^2},$$ where $n$ is the number of the window. Find $\alpha$ and $\delta$ from your windows. From which $n$ on does the formula work? Where does $2\pi n$ come from?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Can a single kink decay?
+
+2.  Why do sine-Gordon kinks pass through each other at any velocity, while $\phi^4$ kinks sometimes stick together?
+
+3.  Where does the kinetic energy go if the $\phi^4$ kinks separate more slowly than they approached?
+
+4.  Remove the oscillation mode from the spectrum of the kink. Do the windows survive?
+
+## References
+
+[1]{#ref-1} Kevrekidis, P. G., Goodman, R. H., *Four decades of kink interactions in nonlinear Klein–Gordon models* (2019) <https://arxiv.org/abs/1909.03128>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="chiral-anomaly.html"><span>← Previous</span>Spectral flow and the chiral anomaly in 1+1</a><a class="qft-exam-next" href="kink-fermion.html"><span>Next →</span>A fermion on a kink</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
+</article>
+```

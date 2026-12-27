@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 1 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 1 of 30</span>
     <h1>The quantum harmonic oscillator</h1>
     <p class="course-toc-meta">Topic: Quantization and normal modes</p>
   </header>
@@ -18,11 +18,11 @@ toc: false
 ::: {.qft-exam-body}
 **Goal:** Study the energy spectrum and the dynamics of a one-dimensional chain of quantum harmonic oscillators, including an analysis of its symmetries and a visualization of its evolution.
 
-1.  **The Hamiltonian:** Consider a one-dimensional chain of $N$ identical atoms with spacing $a$ between neighboring atoms. The Hamiltonian of the system is $$\widehat{H} = \sum_{i=1}^N \frac{\widehat{P}_i^2}{2m} + \frac{k}{2} \sum_{i=1}^N (\widehat{X}_{i+1} - \widehat{X}_i)^2,$$ where
+1.  **The Hamiltonian:** Consider a one-dimensional chain of $N$ identical atoms with spacing $a$ between neighboring atoms. The Hamiltonian of the system is $$\widehat{H} = \sum_{i=1}^N \frac{\widehat{P}_i^2}{2m} + \frac{\kappa}{2} \sum_{i=1}^N (\widehat{X}_{i+1} - \widehat{X}_i)^2,$$ where
 
     - $m$ is the mass of an atom,
 
-    - $k = m\omega^2$ is the stiffness of the bond between neighboring atoms,
+    - $\kappa = m\omega^2$ is the stiffness of the bond between neighboring atoms,
 
     - $\widehat{P}_i$ and $\widehat{X}_i$ are the momentum and coordinate (displacement from equilibrium) operators of the $i$th atom.
 
@@ -51,7 +51,7 @@ toc: false
 
         - one atom displaced: $X_i(0) \neq 0$, all other $X_n(0) = 0$;
 
-        - two atoms displaced: $X_i(0) \neq 0$, $X_k(0) \neq 0$, all other $X_n(0) = 0$.
+        - two atoms displaced: $X_i(0) \neq 0$, $X_j(0) \neq 0$, all other $X_n(0) = 0$.
 
 5.  **Symmetries and conserved charges:**
 
@@ -65,7 +65,7 @@ toc: false
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
-  <nav class="qft-exam-nav"><span></span><a class="qft-exam-next" href="hydrogen-atom.html"><span>Next →</span>The hydrogen atom</a></nav>
+  <nav class="qft-exam-nav"><span></span><a class="qft-exam-next" href="vacuum-noise.html"><span>Next →</span>The noise of the vacuum</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
 </article>
 ```

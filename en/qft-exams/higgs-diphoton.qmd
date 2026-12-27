@@ -1,0 +1,96 @@
+---
+pagetitle: "What the H→γγ loop sees — Examination projects"
+lang: en-US
+description: "What the H→γγ loop sees: examination projects — spring."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Spring · project 21 of 30</span>
+    <h1>What the \(H\to\gamma\gamma\) loop sees</h1>
+  </header>
+```
+
+::: {.qft-exam-body}
+The Higgs boson has no electric charge and does not interact with the photon. Yet it was found in 2012 precisely through two photons. The decay proceeds through a loop in which all charged particles that get their mass from the Higgs field are created and annihilated. An infinitely heavy particle does not disappear from such a loop. A single measured width of nine kiloelectronvolts therefore weighs the whole spectrum of particles, including those not yet discovered. Let us see what it has already told us.
+
+Denote $\tau_i=m_H^2/4m_i^2$. The amplitude is proportional to the sum $$\mathcal A=A_1(\tau_W)+\sum_f N_cQ_f^2A_{1/2}(\tau_f).$$
+
+## Theory {#theory .unnumbered}
+
+1.  **The fermion loop.** Compute the amplitude $H\to\gamma\gamma$ through a loop of a fermion of mass $m$. Why is it proportional to $g^{\mu\nu}(p_1,p_2)-p_2^\mu p_1^\nu$? What has become of the divergence? Bring the answer to the form $$A_{1/2}=4\int_0^1dy\int_0^{1-y}dz\,\frac{1-4yz}{1-4\tau yz-i0}$$ and do the integral. What happens at $\tau=1$?
+
+2.  **A scalar.** Do the same for a charged scalar whose mass comes entirely from the Higgs field. How many diagrams are there? Show that $A_0=(f-\tau)/\tau^2$, where $f(\tau)$ is the same function as for the fermion.
+
+3.  **Heavy particles.** Show that as $m\to\infty$ one gets $A_{1/2}\to4/3$ and $A_0\to1/3$. Derive these numbers in a second way: replace $m\to m(1+H/v)$ in the running constant $\alpha$. What is behind the sign and the number $-7$ for the $W$ boson [\[1\]](#ref-1)? Why does the decoupling theorem for heavy particles not work here?
+
+4.  **Gluons.** What changes in the formulas for $gg\to H$? Which particles drop out of this loop?
+
+5.  (\*) As $m_W\to0$ with fixed $v$, $m_H$, the formula of the book gives $A_1\to-2$. Why not zero? Hint: replace the longitudinal $W$ by charged Goldstone bosons.
+
+## Calculation {#calculation .unnumbered}
+
+1.  Plot $A_1$, $A_{1/2}$ and $A_0$ as functions of $\tau$ from $0.02$ to $20$. Check the formulas by numerical integration, including the region above threshold. How does one go around the pole?
+
+2.  Compute $\Gamma(H\to\gamma\gamma)$ for $m_H=125$ GeV. Give the contributions of $W$, $t$, $b$, $\tau$ and $c$ separately. What is the width without the $t$ quark? How much is it changed by the light $b$ quark, and why does it enter with an imaginary part? How does the answer depend on the choice of $\alpha$: $1/137$ or $1/128$?
+
+3.  Compute the width of $H\to gg$ with the correction $1+\frac{215}{12}\frac{\alpha_s}{\pi}$.
+
+4.  Plot $\Gamma(H\to\gamma\gamma)$ for imaginary masses $m_H$ from 60 to 1200 GeV. Find the mass at which $W$ and $t$ almost cancel each other.
+
+5.  **The kappas.** Multiply the couplings of the Higgs boson to $W$ and $t$ by $\kappa_W$ and $\kappa_t$. Obtain the numbers $a,b,c$ in the formula $\kappa_\gamma^2=a\kappa_W^2+b\kappa_t^2-c\kappa_W\kappa_t$ and find $\kappa_\gamma$ at $\kappa_t=-1$.
+
+6.  **A fourth generation.** Add heavy $t',b',\tau'$. By what factor do the width of $H\to\gamma\gamma$ and the cross section of $gg\to H$ change? Compute the numbers of events $gg\to H\to\gamma\gamma$ and $gg\to H\to ZZ^*$ relative to the Standard Model. Which channel excludes this hypothesis better?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  With higher orders included, the Standard Model gives a total width of $4.1$ MeV and a branching ratio to two photons of $2.27\cdot10^{-3}$ [\[2\]](#ref-2). Compare with your number. In experiment the number of events relative to the Standard Model is $1.10\pm0.06$ for $\gamma\gamma$, $1.02\pm0.07$ for $ZZ^*$ and $1.00\pm0.08$ for $WW^*$ [\[3\]](#ref-3).
+
+2.  The ATLAS and CMS collaborations found [\[2\]](#ref-2)
+
+    ::: center
+      ------- --------------- --------------- --------------- -----------------
+                $\kappa_W$     $|\kappa_t|$     $\kappa_g$     $\kappa_\gamma$
+      ATLAS    $1.00\pm0.05$   $0.99\pm0.09$   $0.99\pm0.07$    $0.97\pm0.06$
+      CMS      $1.03\pm0.06$   $0.92\pm0.09$   $0.91\pm0.07$    $1.10\pm0.07$
+      ------- --------------- --------------- --------------- -----------------
+    :::
+
+    Predict $\kappa_\gamma$ and $\kappa_g$ from the first two columns. What is the sign of $\kappa_t$? How many standard deviations separate you from the other sign? What assumption have you made? How can the sign be tested without loops [\[4\]](#ref-4)?
+
+3.  Is the fourth generation excluded by your data? Compare with [\[5\]](#ref-5), [\[6\]](#ref-6).
+
+4.  (\*) A new particle of charge $Q$ gets from the Higgs field the fraction $f=d\ln m/d\ln v$ of its mass. Which $fQ^2N_c$ do the data allow for a fermion and for a scalar? Why can superpartners hide, while a fourth generation cannot?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Why is there no decay $H\to\gamma g$?
+
+2.  The electron is three hundred thousand times lighter than the $t$ quark. What is its contribution to the loop, and why?
+
+3.  Why is $H\to\gamma\gamma$ sensitive to the sign of $\kappa_t$, while $H\to b\bar b$ is not sensitive to the sign of $\kappa_b$?
+
+4.  The $\gamma\gamma$ channel accounts for two decays in a thousand. Why was the discovery made in it?
+
+5.  Can a boson of spin 1 decay into two photons?
+
+## References
+
+[1]{#ref-1} Marciano, William J., Zhang, Cen, Willenbrock, Scott, *Higgs decay to two photons*, Physical Review D **85** 013002 (2012) <http://dx.doi.org/10.1103/PhysRevD.85.013002>\
+[2]{#ref-2} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[3]{#ref-3} Particle Data Group, *H: Particle Listings* (2026) <https://pdg.lbl.gov/encoder_listings/s126.pdf>\
+[4]{#ref-4} CMS Collaboration, *Combined Measurements and Interpretations of Higgs Boson Production and Decay in Proton-Proton Collisions at $\sqrt{s}=13$ TeV* (2026) <https://arxiv.org/abs/2602.18611>\
+[5]{#ref-5} Eberhardt, O., Herbert, G., Lacker, H. et al., *Impact of a Higgs boson at a mass of 126 GeV on the standard model with three and four fermion generations*, Physical Review Letters **109** 241802 (2012) <https://arxiv.org/abs/1209.1101>\
+[6]{#ref-6} Djouadi, A., Lenz, A., *Sealing the fate of a fourth generation of fermions*, Physics Letters B **715** 310–314 (2012) <https://arxiv.org/abs/1204.1252>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="build-your-sm.html"><span>← Previous</span>Build your own Standard Model</a><a class="qft-exam-next" href="lattice-confinement.html"><span>Next →</span>Confinement on a laptop</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#spring">← All projects</a></p>
+</article>
+```

@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#autumn">Осень</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Осень · проект 18 из 20</span>
+    <span class="course-tile-status is-ready">Осень · проект 28 из 30</span>
     <h1>Фаза Берри</h1>
     <p class="course-toc-meta">Тема: Геометрические эффекты</p>
   </header>
@@ -127,7 +127,7 @@ i\langle n(\boldsymbol{R})|\nabla_{\boldsymbol{R}}n(\boldsymbol{R})\rangle$$ н�
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-ru.pdf">Осень: все проекты, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="tachyon.html"><span>← Предыдущий</span>Тахион</a><a class="qft-exam-next" href="landau-levels.html"><span>Следующий →</span>Уровни Ландау: от нерелятивистских частиц к графену</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="relativistic-train.html"><span>← Предыдущий</span>Как выглядит релятивистский поезд</a><a class="qft-exam-next" href="landau-levels.html"><span>Следующий →</span>Уровни Ландау: от нерелятивистских частиц к графену</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← Все проекты</a></p>
 </article>
 ```

@@ -1,0 +1,84 @@
+---
+pagetitle: "The second photon (*) — Examination projects"
+lang: en-US
+description: "The second photon (*): examination projects — spring."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Spring · project 30 of 30</span>
+    <h1>The second photon (*)</h1>
+  </header>
+```
+
+::: {.qft-exam-body}
+**A project with a star, for geniuses.**
+
+Two charges exchange a photon, and Coulomb's law results. What if there are two photons? The chapter on two-photon exchange derives the correction to the potential. For attraction, without spins, $$V=-\frac{\alpha}{r}-\frac{\alpha^2(m_a+m_b)}{2m_am_br^2}-\frac{7\alpha^2\hbar}{6\pi m_am_br^3}.$$ The second term does not contain $\hbar$, so classical mechanics must know about it. But with a different definition of the iteration the coefficient of $1/r^2$ even changes sign! What, then, is measurable in this formula?
+
+We will follow the second photon on three scales: on a classical orbit, in the hydrogen atom, and in the scattering of an electron on a proton. We use units $\hbar=c=1$ and restore $\hbar$ where it is needed.
+
+## Theory {#theory .unnumbered}
+
+1.  **One center.** A particle of mass $m$ moves in the field $-\alpha/r$ of a heavy charge, $E=\sqrt{m^2+\boldsymbol{p}^2}-\alpha/r$. Impose the Sommerfeld conditions $\oint p_rdr=2\pi n_r$, $L=n_\varphi$ and obtain the levels $$E=m\left[1+\frac{\alpha^2}{\left(n_r+\sqrt{n_\varphi^2-\alpha^2}\right)^2}\right]^{-1/2}.$$ Compare with the levels of the Dirac equation from the first volume. How are $n_\varphi$ and $j$ related? What happens to the orbit for $L<\alpha$?
+
+2.  **Two bodies.** Two charges of opposite sign in the center-of-mass frame are described to order $1/c^2$ by the Darwin Hamiltonian: $$H=\frac{\boldsymbol{p}^2}{2\mu}-\frac{\alpha}{r}-\frac{\boldsymbol{p}^4}{8}\left(\frac{1}{m_a^3}+\frac{1}{m_b^3}\right)-\frac{\alpha}{2m_am_br}\left(\boldsymbol{p}^2+p_r^2\right),\qquad \mu=\frac{m_am_b}{m_a+m_b}.$$ There is no $1/r^2$ term here. Show that a small addition $\delta H$ rotates the pericenter in a period $T$ by $$\Delta\varphi=\frac{\partial}{\partial L}\int_0^T\delta H\,dt,$$ where the integral is taken along the Kepler orbit and the derivative at constant energy. Find the precession due to each correction in $H$ and their sum. How does it depend on the masses?
+
+3.  **Where $1/r^2$ comes from.** Make a canonical transformation with the generator $G=\kappa\alpha\,p_r$, that is, replace $H$ by $H+\{H,G\}$. Which new terms appear? Choose $\kappa$ so that the coefficient of $1/r^2$ agrees with the formula in the introduction. What precession do all the other corrections together give now?
+
+4.  **The quantum term.** At what distance would it equal the classical one? Can the potential be trusted at such a distance? Do the same for gravity, where [\[1\]](#ref-1) $$V=-\frac{Gm_1m_2}{r}\left[1+\frac{3G(m_1+m_2)}{r}+\frac{41}{10\pi}\frac{G\hbar}{r^2}\right].$$
+
+5.  **The shift of a level.** In first-order perturbation theory find the shift of the levels with $l\geqslant1$ due to the quantum term. Why does this method not work for $l=0$?
+
+6.  **The charge changes sign.** The second photon changes the cross section of elastic scattering by the factor $1+\delta$. Why must one take $1-\delta$ for the positron? For a point charge [\[2\]](#ref-2) $$\delta_F=\pi\alpha\,\frac{\sin\frac\theta2}{1+\sin\frac\theta2}.$$
+
+7.  **The Rosenbluth line.** The reduced cross section is $\sigma_R=\tau G_M^2+\varepsilon G_E^2$, where $\tau=Q^2/4M^2$. Let the second photon multiply it by $1-s(1-\varepsilon)$. What ratio $G_E/G_M$ will be obtained by an experimenter who does not know about the second photon? Why does the error grow with $Q^2$?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Integrate the equations of motion of the first problem for $\alpha/L=0.05$, $0.4$ and $0.8$. Compare the precession with the exact formula $2\pi\left(L/\sqrt{L^2-\alpha^2}-1\right)$ and with the orbit of a nonrelativistic particle for which the term $-\alpha^2/2mr^2$ is added to the Coulomb law. Draw three orbits: pure Coulomb, with the addition, and exact.
+
+2.  Check the second and third problems numerically. Take the masses $1$ and $1.7$, $\alpha/L=0.01$ and several values of $\kappa$.
+
+3.  Find the shift of the $2P$ level due to the quantum term in hydrogen, muonium and muonic hydrogen.
+
+4.  (\*) Take for $\delta$ the correction $\delta_F$ and the factor $1-(1-\varepsilon)\,a\ln(bQ^2+1)$, where $a=0.069$, $b=0.394$ GeV$^{-2}$ [\[2\]](#ref-2). Assume a true ratio $\mu_pG_E/G_M$ and find the one given by the Rosenbluth line at $Q^2=1.75$, $3$ and $5$ GeV$^2$.
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **The atom.** Compare your shift of the $2P$ level with the term $-\frac73a_n$ in Eq. (32) of the review [\[3\]](#ref-3). With what accuracy is the $2S_{1/2}-2P_{1/2}$ interval measured there? Is the second photon noticeable?
+
+2.  **Positrons and electrons.** The ratio of the cross sections $R_{2\gamma}=\sigma(e^+p)/\sigma(e^-p)$ was measured at VEPP-3 [\[4\]](#ref-4), in CLAS [\[5\]](#ref-5) and in OLYMPUS [\[6\]](#ref-6). Take the tables from these papers. Test two hypotheses: there is no second photon; the proton is a point charge. Compute $\chi^2$ for each experiment. For VEPP-3 compare with the number in the paper.
+
+3.  Fit the slope $R_{2\gamma}=1+g(1-\varepsilon)$ to the data at $Q^2\simeq1.45$ GeV$^2$. The Rosenbluth method gave $\mu_pG_E/G_M=0.910\pm0.060$ at $Q^2=1.75$ GeV$^2$, and polarization transfer gave $0.789\pm0.042$ [\[5\]](#ref-5). Correct the first number for the second photon. Are the methods reconciled?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  A loop with two photons has given a term without $\hbar$. How is this possible?
+
+2.  The coefficient of $1/r^2$ depends on the choice of coordinates. Why does the precession not depend on it?
+
+3.  Does the second term of the potential change sign if the charges are of the same sign? And the third?
+
+4.  The second photon strongly distorts the slope of the Rosenbluth line and only weakly the ratio of polarizations. Why?
+
+## References
+
+[1]{#ref-1} Bjerrum-Bohr, N. E. J., Donoghue, J. F., Holstein, B. R., *Quantum gravitational corrections to the nonrelativistic scattering potential of two masses*, Physical Review D **67** 084033 (2003) <https://arxiv.org/abs/hep-th/0211072>\
+[2]{#ref-2} Bernauer, J. C. et al., *Electric and magnetic form factors of the proton*, Physical Review C **90** 015206 (2014) <https://arxiv.org/abs/1307.6227>\
+[3]{#ref-3} Mohr, Peter J., Newell, David B., Taylor, Barry N. et al., *CODATA recommended values of the fundamental physical constants: 2022*, Reviews of Modern Physics **97** 025002 (2025) <https://doi.org/10.1103/RevModPhys.97.025002>\
+[4]{#ref-4} Rachek, I. A. et al., *Measurement of the two-photon exchange contribution to the elastic $e^{\pm}p$ scattering cross sections at the VEPP-3 storage ring*, Physical Review Letters **114** 062005 (2015) <https://arxiv.org/abs/1411.7372>\
+[5]{#ref-5} Rimal, D. et al., *Measurement of two-photon exchange effect by comparing elastic $e^\pm p$ cross sections*, Physical Review C **95** 065201 (2017) <https://arxiv.org/abs/1603.00315>\
+[6]{#ref-6} Henderson, B. S. et al., *Hard Two-Photon Contribution to Elastic Lepton-Proton Scattering Determined by the OLYMPUS Experiment*, Physical Review Letters **118** 092501 (2017) <https://arxiv.org/abs/1611.04685>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="lpm.html"><span>← Previous</span>The Landau–Pomeranchuk–Migdal effect</a><span></span></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#spring">← All projects</a></p>
+</article>
+```

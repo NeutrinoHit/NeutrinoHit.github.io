@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#autumn">Осень</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Осень · проект 5 из 20</span>
+    <span class="course-tile-status is-ready">Осень · проект 7 из 30</span>
     <h1>Парадокс Клейна</h1>
     <p class="course-toc-meta">Тема: Релятивистская квантовая механика</p>
   </header>
@@ -39,12 +39,12 @@ toc: false
 
 3.  **Граничные условия**
 
-    Запишите полное решение в виде: $$\psi_I = \psi_{\text{in}} + R\,\psi_{\text{ref}}, \qquad
-    \psi_{II}=T\,\psi_{\text{tr}},$$ и наложите условия непрерывности волновой функции при $x=0$.
+    Запишите полное решение в виде: $$\psi_I = \psi_{\text{in}} + r\,\psi_{\text{ref}}, \qquad
+    \psi_{II}=t\,\psi_{\text{tr}},$$ и наложите условия непрерывности волновой функции при $x=0$.
 
-    1.  Найдите коэффициенты отражения $R$ и прохождения $T$.
+    1.  Найдите амплитуды отражения $r$ и прохождения $t$.
 
-    2.  Проверьте, что $R+T\neq1$ при наивном определении вероятности.
+    2.  Проверьте, что $|r|^2+|t|^2\neq1$. Почему эту сумму нельзя считать полной вероятностью?
 
 4.  **Плотность тока**
 
@@ -54,9 +54,9 @@ toc: false
 
     1.  Вычислите ток для падающей, отражённой и прошедшей волн.
 
-    2.  Покажите, что закон сохранения тока $$j_{\text{in}}=j_{\text{ref}}+j_{\text{tr}}$$ выполняется *строго*.
+    2.  Покажите, что закон сохранения тока $$j_{\text{in}}+j_{\text{ref}}=j_{\text{tr}}$$ выполняется *строго*. Каков знак $j_{\text{ref}}$?
 
-    3.  Объясните, почему при этом возможно $|R|>1$.
+    3.  При каком знаке $j_{\text{tr}}$ получается $|r|>1$?
 
 5.  **Групповая скорость и интерпретация**
 
@@ -65,6 +65,8 @@ toc: false
     2.  Покажите, что знак групповой скорости и знак тока совпадают.
 
     3.  Объясните, почему решение в области $x>0$ соответствует состояниям с отрицательной энергией относительно локального вакуума.
+
+    4.  При $E<V_0-m$ в области II есть две волны, с $k_2>0$ и с $k_2<0$. Какая из них уходит от ступеньки? Найдите $|r|^2$ для обоих выборов. В каком случае отражённый ток больше падающего?
 
 6.  **Физическая интерпретация**
 
@@ -78,7 +80,7 @@ toc: false
 
     С использованием `python`:
 
-    1.  Постройте зависимости $R(E)$ и $T(E)$ для различных значений $V_0$.
+    1.  Постройте зависимости $R=|j_{\text{ref}}|/j_{\text{in}}$ и $T=j_{\text{tr}}/j_{\text{in}}$ от $E$ для различных значений $V_0$.
 
     2.  Отметьте область $E<V_0-m$.
 
@@ -104,7 +106,7 @@ toc: false
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-ru.pdf">Осень: все проекты, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="resonances.html"><span>← Предыдущий</span>Резонансы и квазисвязанные состояния</a><a class="qft-exam-next" href="dirac-1plus1.html"><span>Следующий →</span>Уравнение Дирака в 1+1 измерениях</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="atom-in-d-dimensions.html"><span>← Предыдущий</span>Атом в чужой размерности</a><a class="qft-exam-next" href="dirac-1plus1.html"><span>Следующий →</span>Уравнение Дирака в 1+1 измерениях</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← Все проекты</a></p>
 </article>
 ```

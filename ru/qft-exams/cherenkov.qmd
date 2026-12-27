@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#spring">Весна</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Весна · проект 13 из 18</span>
+    <span class="course-tile-status is-ready">Весна · проект 13 из 30</span>
     <h1>Излучение Вавилова–Черенкова</h1>
   </header>
 ```
@@ -19,7 +19,7 @@ toc: false
 
 - Покажите, что квадрат матричного элемента, просуммированный по спинам конечного электрона и усреднённый по спинам начального электрона, равен $$|\mathcal{M}|^2 =  4\pi \alpha \left( 4\left(\boldsymbol{p}\cdot \boldsymbol{\varepsilon}_\lambda(\boldsymbol{k})\right)^2 - k^2 \right).$$
 
-Из этого выражения видно, что фотон поляризован в плоскости рассеяния, образованной векторами $\boldsymbol{p}$ и $\boldsymbol{k}$.
+Из этого выражения видно, что при $\omega_k\ll E$ фотон почти полностью поляризован в плоскости рассеяния, образованной векторами $\boldsymbol{p}$ и $\boldsymbol{k}$. Для поляризации поперёк плоскости остаётся только малое слагаемое $-k^2=\omega_k^2(n^2-1)$.
 
 - Покажите, что спектрально-угловое распределение излучения есть: $$\frac{d^2\Gamma}{d\omega\, d\Omega_\gamma} = \frac{|\mathcal{M}|^2}{32\pi^2 v E^2}\, \delta\left( \cos\theta - \frac{1}{vn} - \frac{\omega(n^2 - 1)}{2v n E} \right),$$ из которого видно, что полярный угол вылета фотона (ось $z$ направлена вдоль импульса начального электрона $\boldsymbol{p}$) фиксирован значениями энергии начального электрона и конечного фотона: $$\cos\theta \equiv \cos\theta_0 = \frac{1}{vn} + \frac{\omega(n^2 - 1)}{2vnE}.$$
 

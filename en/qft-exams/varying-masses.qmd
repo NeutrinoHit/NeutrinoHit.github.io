@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Spring · project 1 of 18</span>
+    <span class="course-tile-status is-ready">Spring · project 1 of 30</span>
     <h1>Can masses depend on position?</h1>
   </header>
 ```
@@ -23,9 +23,9 @@ In the Higgs mechanism the masses of the gauge and fermion fields are determined
 
 ## Theory {#theory .unnumbered}
 
-- Check that every configuration with $|\phi(x)|^2 = \frac{v^2}{2}$ gives zero potential. Show that for an arbitrary $\theta(x)$ the Lagrangian acquires an additional energy density from the derivatives: $$\mathcal{E}_{\text{grad}} \sim (\partial_\mu \theta)^2.$$
+- Check that every configuration with $|\phi(x)|^2 = \frac{v^2}{2}$ gives zero potential. Show that for an arbitrary $\theta(x)$ the Lagrangian acquires an additional energy density from the derivatives: $$\mathcal{E}_{\text{grad}} = \frac{v^2}{2}\left[(\partial_t\theta)^2+(\boldsymbol{\nabla}\theta)^2\right].$$
 
-- Compute the contribution of the configuration $\theta(x) = \theta_0 \sin(kx)$ to the total energy of the field. Show that the gradient term is non-negative and is minimal for $\partial_\mu \theta = 0$.
+- Compute the contribution of the configuration $\theta(x) = \theta_0 \sin(kx)$ to the total energy of the field. Show that the gradient term is non-negative and is minimal for a constant $\theta$.
 
 - Estimate the typical energy density of such configurations and compare it with the energy density of the Universe today ($\sim 10^{-47}$ GeV$^4$). What would it take for the effect to be noticeable?
 

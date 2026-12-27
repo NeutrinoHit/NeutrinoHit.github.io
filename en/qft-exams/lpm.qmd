@@ -1,0 +1,84 @@
+---
+pagetitle: "The Landau–Pomeranchuk–Migdal effect — Examination projects"
+lang: en-US
+description: "The Landau–Pomeranchuk–Migdal effect: examination projects — spring."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Spring · project 29 of 30</span>
+    <h1>The Landau–Pomeranchuk–Migdal effect</h1>
+  </header>
+```
+
+::: {.qft-exam-body}
+A fast electron scattered on a nucleus and emitted a photon. Where exactly did this happen? The softer the photon and the faster the electron, the longer the piece of the path on which the photon is born. For an electron with an energy of 25 GeV and a photon of 1 MeV it is almost a millimeter. On such a path the electron undergoes a multitude of collisions, and the radiation from them partly cancels. Landau and Pomeranchuk noticed this in 1953, three years later Migdal built the exact theory, and the effect was accurately measured only in the nineties at SLAC.
+
+We will compute how strongly dense matter suppresses bremsstrahlung, compare the result with experiment, and find the energy at which a shower in the water of a neutrino telescope changes. The theory and the notation are collected in the review [\[1\]](#ref-1). The energy of the electron is $E=\gamma m$, the energy of the photon $k$, $y=k/E$, and $X_0$ is the radiation length.
+
+## Theory {#theory .unnumbered}
+
+1.  **The formation length.** Find the longitudinal momentum $q_\parallel$ that the nucleus must transfer for the electron to emit a photon forward. Show that for $k\ll E$ $$l_f=\frac{1}{q_\parallel}=\frac{2\gamma^2}{k}.$$ How does $l_f$ change if the photon is emitted at an angle $\theta_\gamma$?
+
+2.  **A single kink.** The electron turns instantaneously by an angle $\theta\ll1$. Find the number of soft photons from the formulas of classical electrodynamics. Show that for $\gamma\theta\ll1$ $$k\frac{dN}{dk}=\frac{2\alpha}{3\pi}\gamma^2\theta^2 .$$ Why does the growth turn into a logarithm for $\gamma\theta\gg1$?
+
+3.  **Independent collisions.** If the kinks radiate separately, one obtains the Bethe--Heitler formula [\[2\]](#ref-2): $$k\frac{dN_\text{BH}}{dk}=\frac{t}{X_0}\left(\frac43-\frac43y+y^2\right),$$ where $t$ is the thickness of the material. From which distances from the nucleus does it come?
+
+4.  **Suppression.** On a path $l$ the electron is deflected by the angle $\theta^2\simeq(E_s/E)^2\,l/X_0$, where $E_s=m\sqrt{4\pi/\alpha}\simeq21$ MeV. Show that multiple scattering shortens the formation length for $$k<\frac{E^2}{E_\text{LPM}},\qquad E_\text{LPM}=\frac{\alpha m^2X_0}{4\pi},$$ and that the suppression $S=l_f/l_{f0}$ tends to $\sqrt{kE_\text{LPM}}/E$. How does the spectrum $dN/dk$ change?
+
+5.  **The medium.** A photon in matter acquires a "mass" equal to the plasma frequency $\omega_p$. Show that for $k\ll k_p=\gamma\omega_p$ the radiation is suppressed by the factor $k^2/k_p^2$ (the Ter-Mikaelian effect).
+
+6.  **A thin plate.** Let $l_f>t$. Then the whole plate acts as a single kink. How does the spectrum depend on $k$ and on $t$? At what thickness is there no suppression at all?
+
+7.  **Pair creation.** For $\gamma\to e^+e^-$ the suppression sets in when $E(k-E)>kE_\text{LPM}$. Why does it begin at a higher energy than for radiation?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Make a table of $E_\text{LPM}$, $k_\text{LPM}=E^2/E_\text{LPM}$ and $k_p$ for carbon, iron, tungsten, gold and uranium at $E=25$ and $8$ GeV.
+
+2.  In Migdal's theory [\[1\]](#ref-1) $$k\frac{dN}{dk}=\frac{t}{X_0}\,\frac{\xi(s)}{3}\left\{y^2G(s)+2\left[1+(1-y)^2\right]\phi(s)\right\},\qquad s=\sqrt{\frac{E_\text{LPM}\,k}{8E(E-k)\,\xi(s)}} .$$ Take the functions $G$, $\phi$ and $\xi$ from the review. Compute the integrals for $G$ and $\phi$ numerically and check the limits $s\to0$ and $s\to\infty$.
+
+3.  Plot the spectrum for gold at $25$ GeV: Bethe--Heitler, the estimate from the formation length, Migdal, and Migdal with the dielectric suppression. By what factor does the estimate differ from the theory?
+
+4.  For a tungsten plate $0.088$ mm thick find the radiation in the limit $l_f\gg t$ by averaging the exact formula for a single kink (Eq. (14) in [\[3\]](#ref-3)) over the scattering angle. At which $k$ does this limit begin?
+
+5.  (\*) **A broken trajectory.** Simulate the turns of the electron in the plate, add up the amplitudes of the radiation from all the segments and find the spectrum. Check a single kink, the transition radiation at the boundaries and the limit of a thick target. Compare with Migdal for gold $23$ $\mu$m thick.
+
+6.  For water plot the radiative loss of the electron and the pair-creation cross section, as fractions of Bethe--Heitler, as functions of $E/E_\text{LPM}$.
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  The E146 experiment is described in [\[3\]](#ref-3). Compare your energies $k$ for the tungsten plate with the section on the data: where does the spectrum become flat, and where does the medium come in? Compare $E_\text{LPM}$ with Table I. Where does the difference come from?
+
+2.  (\*) Table II gives the differences between the measured spectra and Migdal's theory. Compute the same differences for your broken trajectory at $20<k<500$ MeV. Do they explain the mean over the targets, $-4.7\pm2.0\%$?
+
+3.  **Showers.** Find $E_\text{LPM}$ for water, ice and air. At what energy does the length of a shower in water grow noticeably? Compare with the conclusion of [\[4\]](#ref-4). Does this matter for the Baikal telescope at cascade energies of the order of a PeV? Does the total number of Cherenkov photons change?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Why are soft photons suppressed while hard ones are radiated as usual?
+
+2.  The muon is 200 times heavier than the electron. By what factor is its $E_\text{LPM}$ larger?
+
+3.  The material is compressed by a factor of two. What happens to $E_\text{LPM}$ and to the length of the shower?
+
+4.  The total number of bremsstrahlung photons according to the Bethe--Heitler formula is infinite. And in matter?
+
+## References
+
+[1]{#ref-1} Klein, S. R., *Suppression of bremsstrahlung and pair production due to environmental factors*, Reviews of Modern Physics **71** 1501–1538 (1999) <https://arxiv.org/abs/hep-ph/9802442>\
+[2]{#ref-2} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[3]{#ref-3} Anthony, P. L., Becker-Szendy, R., Bosted, P. E. et al., *Bremsstrahlung suppression due to the Landau-Pomeranchuk-Migdal and dielectric effects in a variety of materials*, Physical Review D **56** 1373–1390 (1997) <https://arxiv.org/abs/hep-ex/9703016>\
+[4]{#ref-4} Alvarez-Muñiz, J., Zas, E., *Cherenkov radio pulses from EeV neutrino interactions: the LPM effect*, Physics Letters B **411** 218–224 (1997) <https://arxiv.org/abs/astro-ph/9706064>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="vacuum-stability.html"><span>← Previous</span>Is our vacuum stable?</a><a class="qft-exam-next" href="two-photon.html"><span>Next →</span>The second photon (*)</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#spring">← All projects</a></p>
+</article>
+```

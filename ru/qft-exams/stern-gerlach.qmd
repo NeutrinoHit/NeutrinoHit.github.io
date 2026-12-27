@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#autumn">Осень</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Осень · проект 9 из 20</span>
+    <span class="course-tile-status is-ready">Осень · проект 14 из 30</span>
     <h1>Эксперимент Штерна-Герлаха</h1>
     <p class="course-toc-meta">Тема: Спин и измерение</p>
   </header>
@@ -29,7 +29,7 @@ toc: false
 
     3.  Начальный спин: вдоль $+z$-оси ($\sigma_z = +1$) или $-z$-оси ($\sigma_z = -1$).
 
-3.  **Магнитное поле:** Рассмотрите неоднородное магнитное поле, заданное, например, через скалярный потенциал $\Phi(x, y, z)$: $$\mathbf{B} = \nabla \Phi(x, y, z), \quad \Phi(x, y, z) = B_0 z + \frac{B_1}{2} (x^2 - y^2).$$ Это поле приближённо моделирует реальную установку для эксперимента Штерна-Герлаха.
+3.  **Магнитное поле:** Рассмотрите неоднородное магнитное поле, заданное, например, через скалярный потенциал $\Phi(x, y, z)$: $$\mathbf{B} = \nabla \Phi(x, y, z), \quad \Phi(x, y, z) = B_0 z + \frac{B_1}{2} (z^2 - y^2).$$ Проверьте, что $\boldsymbol{\nabla}\cdot\mathbf{B}=0$ и $\partial B_z/\partial z=B_1$. Это поле приближённо моделирует реальную установку для эксперимента Штерна-Герлаха.
 
 4.  **Траектории:** Численно решите уравнения движения для средних координат $\langle x(t) \rangle$, $\langle y(t) \rangle$, $\langle z(t) \rangle$. Постройте траектории для частиц со спинами вдоль $+z$ и $-z$.
 
@@ -45,7 +45,7 @@ toc: false
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-ru.pdf">Осень: все проекты, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="dirac-matrices.html"><span>← Предыдущий</span>\(\gamma\) матрицы Дирака</a><a class="qft-exam-next" href="quantum-eraser.html"><span>Следующий →</span>Квантовый ластик и отложенный выбор</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="schwinger-pairs.html"><span>← Предыдущий</span>Рождение пар постоянным полем</a><a class="qft-exam-next" href="quantum-eraser.html"><span>Следующий →</span>Квантовый ластик и отложенный выбор</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← Все проекты</a></p>
 </article>
 ```

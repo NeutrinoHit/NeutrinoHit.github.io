@@ -1,0 +1,91 @@
+---
+pagetitle: "What a relativistic train looks like — Examination projects"
+lang: en-US
+description: "What a relativistic train looks like: examination projects — autumn."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Autumn · project 27 of 30</span>
+    <h1>What a relativistic train looks like</h1>
+    <p class="course-toc-meta">Topic: Relativity</p>
+  </header>
+```
+
+::: {.qft-exam-body}
+A train of length $L$ passes by at a speed of $0.9c$. Its length in our frame is $L/\gamma$. But what does a photograph show? The Lorentz contraction refers to simultaneous positions of the ends of the train, whereas light emitted at different times *arrives* at the lens simultaneously. Lampa analyzed this question for a rod in 1924, Penrose and Terrell for solid bodies in 1959 [\[1\]](#ref-1), [\[2\]](#ref-2), and the first laboratory picture was taken only recently [\[3\]](#ref-3). You will write your own camera and take such pictures yourself.
+
+The camera is a point at the origin, the picture is taken at $t=0$, and the object moves along the $x$ axis with velocity $\beta$. Units $c=1$.
+
+## Theory {#theory .unnumbered}
+
+1.  **Retardation.** The light recorded in the picture left the point $\boldsymbol{r}$ at the time $t=-|\boldsymbol{r}|$. Show that in the rest frame of the object this condition has the same form: $t'=-|\boldsymbol{r}'|$. Why?
+
+2.  **Aberration.** Let $\boldsymbol{n}$ be the direction from the camera to the visible point. Transform the event $(-s,\,s\boldsymbol{n})$ and find the direction $\boldsymbol{n}'$ in the rest frame of the object. Now the problem is solved as follows: the object is at rest, and the lines of sight are bent by aberration.
+
+3.  **A ball.** Prove that the outline of a moving ball on the celestial sphere is always a circle. Hint: the outline of a ball at rest is the intersection of the celestial sphere with the plane $\boldsymbol{a}\cdot\boldsymbol{n}'=b$.
+
+4.  **Rotation.** Show that a small object seen at a right angle to its velocity looks rotated by the angle $\arcsin\beta$. What part of the rear of a cube will you see? What has become of the Lorentz contraction?
+
+5.  **The train.** The rails pass at a distance $d$ from the camera. Find the visible position $x$ of the point of the train with proper coordinate $x'$. What is the visible length of a short car far ahead, right in front of the camera and far behind?
+
+6.  **Color and brightness.** Find the Doppler factor $\delta=\nu/\nu'$ for the direction $\boldsymbol{n}$. Using conservation of the number of photons and the invariance of phase space, show that $I_\nu/\nu^3$ is invariant. How does the temperature of a black body transform?
+
+7.  (\*) In which direction to the car is $\delta=1$? Compare its visible length at this point with the proper length.
+
+## Calculation {#calculation .unnumbered}
+
+1.  Write a ray tracer in `numpy`: for each pixel construct the ray $\boldsymbol{n}$, transform it to the rest frame of the object and find its intersection with a ball or a box. Paint the faces with a checkerboard.
+
+2.  Test the ray tracer independently. Take random points of the object, find for each the emission time numerically from the condition $t=-|\boldsymbol{r}(t)|$ in the frame of the camera, and compare the directions.
+
+3.  Photograph a ball at $\beta=0,\ 0.5,\ 0.9,\ 0.99$. Check numerically that the outline is a circle on the celestial sphere. Why can it be an ellipse on flat film?
+
+4.  Photograph a cube and a train. Measure the visible width of the side and of the rear face and compare with item 4 of the theory. Make a series of frames: the train approaches, passes and recedes.
+
+5.  Add the Doppler shift and the brightness. Let the train shine as a black body with a temperature of $300$ K. At what speed does the approaching train become as bright as a lamp filament with a temperature of $3000$ K?
+
+6.  (\*) Generate $10^6$ photons of an isotropic source and check that their angular density is proportional to $\delta^2$. What fraction flies into the cone $\cos\theta>\beta$?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **A picture in the laboratory.** The authors of [\[3\]](#ref-3) photographed a sphere of diameter $1$ m at a "speed" of $0.999c$ and a cube with an edge of $1$ m at $0.8c$. How did they manage without an accelerator? How thick was the sphere? Check the displacement of the cube between neighboring slices and the angle of rotation, and make your own picture of the cube for the same speed.
+
+2.  **Faster than light.** Obtain the apparent transverse velocity of a source moving at an angle $\theta$ to the line of sight: $$\beta_{\text{app}}=\frac{\beta\sin\theta}{1-\beta\cos\theta}.$$ What is its maximum? The knot HST-1 in the jet of M87 moves with the apparent velocity $(6.3\pm0.4)c$ [\[4\]](#ref-4). Find the smallest possible velocity and the largest angle.
+
+3.  **A two-sided ejection.** The microquasar GRS 1915+105 ejected two knots in opposite directions. Their angular velocities are $23.6\pm0.5$ and $10.0\pm0.5$ milliarcseconds per day [\[5\]](#ref-5). Find $\beta\cos\theta$ with its error and the largest distance to the source. Predict the ratio of the fluxes and compare it with the measured one, from 6 to 10. The spectrum of the source is $S_\nu\propto\nu^{-0.8}$. Watch whether you compare the knots at the same observation time or at the same distance from the center.
+
+4.  **We ourselves are on the train.** The Earth moves relative to the cosmic microwave background. From the velocity $369.8$ km/s find the amplitude of the dipole anisotropy of the temperature and the largest aberration shift. Compare the velocity with an independent measurement based on the distortion of small spots [\[6\]](#ref-6): $384\pm78\,(\text{stat.})\pm115\,(\text{syst.})$ km/s.
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  How could one photograph the Lorentz contraction itself?
+
+2.  You see the middle of the train right in front of you. Which of its end faces will be in the picture, the front or the rear?
+
+3.  Why does a knot with an apparent velocity of $6.3c$ not violate causality?
+
+4.  Can an approaching train look shorter than it is?
+
+5.  The train shines with a steady green light. What color is it at the moment when it is seen right in front of you? Why is it not green?
+
+## References
+
+[1]{#ref-1} Penrose, R., *The apparent shape of a relativistically moving sphere*, Mathematical Proceedings of the Cambridge Philosophical Society **55** 137–139 (1959) <https://doi.org/10.1017/S0305004100033776>\
+[2]{#ref-2} Terrell, J., *Invisibility of the Lorentz Contraction*, Physical Review **116** 1041–1045 (1959) <https://doi.org/10.1103/PhysRev.116.1041>\
+[3]{#ref-3} Hornof, D., Helm, V., de Dios Rodriguez, E. et al., *A snapshot of relativistic motion: visualizing the Terrell-Penrose effect*, Communications Physics **8** 161 (2025) <https://arxiv.org/abs/2409.04296>\
+[4]{#ref-4} Snios, B., Nulsen, P. E. J., Kraft, R. P. et al., *Detection of Superluminal Motion in the X-Ray Jet of M87*, The Astrophysical Journal **879** 8 (2019) <https://arxiv.org/abs/1905.04330>\
+[5]{#ref-5} Fender, R. P., Garrington, S. T., McKay, D. J. et al., *MERLIN observations of relativistic ejections from GRS 1915+105*, Monthly Notices of the Royal Astronomical Society **304** 865–876 (1999) <https://arxiv.org/abs/astro-ph/9812150>\
+[6]{#ref-6} Planck Collaboration, *Planck 2013 results. XXVII. Doppler boosting of the CMB: Eppur si muove*, Astronomy and Astrophysics **571** A27 (2014) <https://arxiv.org/abs/1303.5087>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="tachyon.html"><span>← Previous</span>The tachyon</a><a class="qft-exam-next" href="berry-phase.html"><span>Next →</span>The Berry phase</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
+</article>
+```

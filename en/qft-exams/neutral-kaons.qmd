@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Spring · project 8 of 18</span>
+    <span class="course-tile-status is-ready">Spring · project 8 of 30</span>
     <h1>Neutral kaons</h1>
   </header>
 ```
@@ -60,14 +60,18 @@ The table gives the data of an experiment. Reconstruct $|\varepsilon|$, taking i
 
 - the detection efficiency of $\pi^+\pi^-$ in the decays of $K_S$ and $K_L$;
 
-- the contribution of background events.
+- the contribution of background events;
+
+- the total number of decayed $K_S$ and $K_L$: during data taking 18 100 $K_S$ and 36 600 $K_L$ decayed in the apparatus (all channels).
 
   Decay                   Number of events   Efficiency (%)   Background (%)
   ---------------------- ------------------ ---------------- ----------------
   $K_S \to \pi^+\pi^-$         12 000              95               1
   $K_L \to \pi^+\pi^-$           72                90               10
 
-  : Experimental data
+  : Pseudo-data
+
+The table gives numbers of events, while $|\varepsilon|^2$ is a ratio of partial widths. How does one get from the former to the latter? The lifetimes $\tau_S$ and $\tau_L$ are given above.
 
 ## Systematic uncertainties {#systematic-uncertainties .unnumbered}
 

@@ -9,32 +9,75 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 13 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 19 of 30</span>
     <h1>Spectral flow and the chiral anomaly in 1+1</h1>
     <p class="course-toc-meta">Topic: Symmetries and Noether&#x27;s theorem</p>
   </header>
 ```
 
 ::: {.qft-exam-body}
-**Goal:** Understand the origin of the chiral anomaly as a geometric effect related to the spectral flow of energy levels.
+**Goal:** Understand the origin of the chiral anomaly as a geometric effect related to the spectral flow of energy levels, and go from a fermion on a ring to the measured width of the decay $\pi^0\to\gamma\gamma$.
 
-1.  Consider the massless Dirac equation in 1+1, $$i\gamma^\mu(\partial_\mu+ieA_\mu)\psi=0,$$ on a ring of length $L$.
+For a massless fermion the numbers of right-handed and left-handed particles are conserved separately: so says Noether's theorem. An electric field violates this statement. Where do the extra particles come from? We use units $\hbar=c=1$, $\gamma^5=\gamma^0\gamma^1$; a right-handed particle moves to the right.
 
-2.  Impose periodic boundary conditions and find the energy spectrum $E_n(A_1)$.
+## Theory {#theory .unnumbered}
 
-3.  Change $A_1(t)$ slowly from $0$ to $$\Delta A_1=\frac{2\pi}{eL}.$$
+1.  Consider the massless Dirac equation in 1+1, $$i\gamma^\mu(\partial_\mu+ieA_\mu)\psi=0,$$ on a ring of length $L$. Switch on a potential $A_1$ that is constant in space and varies slowly in time. What electric field does it correspond to?
+
+2.  Impose periodic boundary conditions and find the Hamiltonian and the energy spectrum $E_n(A_1)$. Plot the energy spectrum for left- and right-handed fermions.
+
+3.  Change $A_1(t)$ slowly from $0$ to $$\Delta A_1=\frac{2\pi}{eL}.$$ What happens to the energy spectrum?
 
 4.  Plot the evolution of the energy levels and show that the levels cross zero.
 
-5.  Show that the numbers of right- and left-handed states change, even though the chiral current is formally conserved.
+5.  Show that the numbers of right- and left-handed states change, even though the chiral current is formally conserved. Count $\Delta Q_R$, $\Delta Q_L$ and obtain $$\frac{dQ_5}{dt}=\frac{e}{\pi}\,E\,L,\qquad Q_5=Q_R-Q_L .$$
 
 6.  Discuss why this cannot be explained without taking the vacuum into account, even in a single-particle setting.
+
+7.  **From 1+1 to 3+1.** Place a massless fermion in a constant magnetic field $\boldsymbol{B}$. Show that at the lowest Landau level the energy is linear in the momentum along the field, while the spin has a single direction. There are $eB/2\pi$ states per unit area. Switch on a field $\boldsymbol{E}\parallel\boldsymbol{B}$ and obtain $$\partial_\mu j_5^\mu=\frac{e^2}{2\pi^2}\,\boldsymbol{E}\cdot\boldsymbol{B}.$$ Why do the other Landau levels not contribute?
+
+## Calculation {#calculation .unnumbered}
+
+1.  **Counting an infinite sea.** Fill all levels with $E<0$ at $A_1=0$ and follow these states as $A_1$ changes. Compute the charges $$Q_{R,L}=\sum_{\text{filled}}e^{-|E_n|/\Lambda}$$ for growing $\Lambda L$. Repeat the count keeping instead the levels with numbers $|n|<N$. Why are the answers different? Which method does not depend on the choice of gauge?
+
+2.  **Evolution in time.** Solve the Schrödinger equation for the filled sea on a lattice of $N$ sites: $$H(k)=\gamma^5\sin k+\gamma^0\,(1-\cos k),\qquad k=\frac{2\pi}{N}\left(j+\frac12+\phi(t)\right),$$ where $\phi(t)$ grows slowly from $0$ to $3$. Plot $Q_5(t)$. Check conservation of the total charge and the convergence in $N$ and in the time step.
+
+3.  Remove the second term in $H(k)$ and repeat the calculation. Where has the anomaly gone? Find the place on the lattice where the levels cross zero for the second time [\[1\]](#ref-1).
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+The field $\boldsymbol{E}\cdot\boldsymbol{B}$ creates chirality, and the $\pi^0$ is coupled to the chiral current. The anomaly therefore predicts the decay $\pi^0\to\gamma\gamma$ [\[2\]](#ref-2), [\[3\]](#ref-3). For quarks with charges $+\frac23e$, $-\frac13e$ and $N_c$ colors the effective Lagrangian is $$\mathcal{L}=\frac{N_c}{3}\,\frac{\alpha}{\pi f_\pi}\,\pi^0\,\boldsymbol{E}\cdot\boldsymbol{B},\qquad f_\pi=\frac{130.2\pm0.8}{\sqrt2}~\text{MeV}.$$
+
+1.  Obtain the decay width for $N_c=3$: $$\Gamma(\pi^0\to\gamma\gamma)=\frac{\alpha^2m_\pi^3}{64\pi^3f_\pi^2}.$$
+
+2.  Compare with the PrimEx result $7.802\pm0.052\pm0.105$ eV [\[4\]](#ref-4) and with the width that follows from the mean lifetime $(8.43\pm0.13)\cdot10^{-17}$ s and the $\pi^0\to\gamma\gamma$ branching ratio 98.823% [\[5\]](#ref-5). There are no free parameters in the calculation. How much does the error of $f_\pi$ contribute?
+
+3.  Repeat the calculation for $N_c=1,2,4$ with the same quark charges. What does the experiment say about the number of colors? (\*) Which assumption is hidden here [\[6\]](#ref-6)?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  The field was switched on and $A_1$ was returned to zero. What is $Q_5$ at the end?
+
+2.  The ring has become twice as long in the same field $E$. How do the level spacing and $dQ_5/dt$ change?
+
+3.  The electric charge is conserved in this process. Why is the choice made in its favor?
+
+4.  What changes if the fermion has a mass and the field varies infinitely slowly?
+
+## References
+
+[1]{#ref-1} Nielsen, H. B., Ninomiya, M., *Absence of neutrinos on a lattice: (I). Proof by homotopy theory*, Nuclear Physics B **185** 20–40 (1981) <https://doi.org/10.1016/0550-3213(81)90361-8>\
+[2]{#ref-2} Adler, Stephen L., *Axial-Vector Vertex in Spinor Electrodynamics*, Phys. Rev. **177** 2426–2438 (1969) <https://link.aps.org/doi/10.1103/PhysRev.177.2426>\
+[3]{#ref-3} Bell, J. S., Jackiw, R., *A PCAC puzzle: $\pi^0 \to \gamma\gamma$ in the $\sigma$-model*, Il Nuovo Cimento A **60** 47–61 (1969) <https://doi.org/10.1007/BF02823296>\
+[4]{#ref-4} Larin, I. et al., *Precision Measurement of the Neutral Pion Lifetime*, Science **368** 506–509 (2020) <https://doi.org/10.1126/science.aay6641>\
+[5]{#ref-5} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[6]{#ref-6} Bär, O., Wiese, U.-J., *Can one see the number of colors?*, Nuclear Physics B **609** 225–246 (2001) <https://arxiv.org/abs/hep-ph/0105258>
 
 :::
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="sigma-model.html"><span>← Previous</span>Symmetries of the \(\sigma\) model</a><a class="qft-exam-next" href="casimir.html"><span>Next →</span>The Casimir effect</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="pion-scattering.html"><span>← Previous</span>Pion scattering</a><a class="qft-exam-next" href="kink-collisions.html"><span>Next →</span>Collisions of kinks</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
 </article>
 ```

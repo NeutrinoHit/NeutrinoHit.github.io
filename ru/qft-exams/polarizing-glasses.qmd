@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#spring">Весна</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Весна · проект 18 из 18</span>
+    <span class="course-tile-status is-ready">Весна · проект 18 из 30</span>
     <h1>Поляризационные очки и КЭД</h1>
   </header>
 ```
@@ -45,7 +45,7 @@ toc: false
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-spring-ru.pdf">Весна: все проекты, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="unstable-particles.html"><span>← Предыдущий</span>Ширина нестабильных частиц</a><span></span></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="unstable-particles.html"><span>← Предыдущий</span>Ширина нестабильных частиц</a><a class="qft-exam-next" href="proton-radius.html"><span>Следующий →</span>Радиус протона из мюонного водорода</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#spring">← Все проекты</a></p>
 </article>
 ```

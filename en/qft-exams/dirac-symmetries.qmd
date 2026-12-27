@@ -9,18 +9,75 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 11 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 16 of 30</span>
     <h1>Symmetries of the Dirac equation</h1>
     <p class="course-toc-meta">Topic: Symmetries and Noether&#x27;s theorem</p>
   </header>
 ```
 
 ::: {.qft-exam-body}
+Every continuous symmetry corresponds to a conserved quantity. Some symmetries are respected by nature to the twelfth digit, others are broken by the mass of the electron. How is this seen in the Dirac equation itself and in experiment?
+
+We use units $\hbar=c=1$.
+
+## Theory {#theory .unnumbered}
+
 1.  Using Noether's theorem, obtain the conserved current for $$\mathcal{L} =i\bar{\psi}\cancel{\partial}\psi - m\bar{\psi}\psi$$ under the global gauge transformations $$\psi \rightarrow e^{i \alpha} \psi, \,\, \overline{\psi} \rightarrow e^{-i\alpha}  \overline{\psi}.$$
 
 2.  Using Noether's theorem, obtain the conserved current for $\mathcal{L} = i\bar{\psi}\cancel{\partial}\psi$ under the chiral transformation $$\psi \rightarrow e^{i \alpha \gamma^5} \psi.$$ Find how the field $\bar{\psi}$ transforms.
 
 3.  Prove that the action of the massless Dirac field is invariant under dilatations: $$x\to x'=e^{-\rho}x, \quad \psi(x)\to \psi'(x') = e^{3\rho/2}\psi(x).$$ Find the corresponding Noether current and charge.
+
+4.  **The mass breaks two symmetries out of three.** Restore the mass term. Show that $$\frac{dQ_5}{dt}=2im\int d\boldsymbol{x}\,\bar\psi\gamma^5\psi,\qquad
+    \frac{dD}{dt}=m\int d\boldsymbol{x}\,\bar\psi\psi,$$ where $Q_5$ and $D$ are the chiral charge and the dilatation charge. Why is the electric charge still conserved?
+
+5.  **Discrete symmetries.** Add to the Lagrangian in an external field an anomalous magnetic moment $\mu_a$ and an electric dipole moment $d$: $$-\frac{\mu_a}{2}\,\bar\psi\sigma^{\mu\nu}\psi\,F_{\mu\nu}-\frac{i d}{2}\,\bar\psi\sigma^{\mu\nu}\gamma^5\psi\,F_{\mu\nu}.$$ Find the matrices of the transformations $C$, $P$, $T$. How do $q$, $\mu_a$ and $d$ change under them? Show that a particle and its antiparticle have equal masses and opposite charges and moments. Why does $d\ne0$ mean that both $P$ and $T$ are violated?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Take a three-dimensional wave packet with an arbitrary spinor and a nonzero mean momentum. Find its evolution with a fast Fourier transform. Compute $Q$, $Q_5$ and $D$ at different times for $m=0$ and $m\ne0$. Check both equalities for the derivatives.
+
+2.  Choose random $m$, $q$, $\mu_a$, $d$, $\boldsymbol{p}$, $\boldsymbol{A}$, $\boldsymbol{E}$, $\boldsymbol{B}$ and construct the $4\times4$ Hamiltonian. Check numerically what $C$, $P$ and $T$ turn it into.
+
+3.  Find the levels of an electron and a positron with the same anomalous moment in a uniform magnetic field. Do they coincide?
+
+4.  Place a neutral particle with moments $\mu_a$ and $d$ in parallel and then in antiparallel fields $\boldsymbol{E}$ and $\boldsymbol{B}$. Find the splitting of the levels. How can $d$ be extracted if $\mu_a B\gg dE$?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **Particle and antiparticle.** According to the review [\[1\]](#ref-1) $$\frac{|m_{e^+}-m_{e^-}|}{m_e}<8\cdot10^{-9},\qquad
+    \frac{g_{e^+}-g_{e^-}}{g_e}=(-0.5\pm2.1)\cdot10^{-12},\qquad
+    \left|\frac{(q/m)_{\bar{p}}}{(q/m)_p}\right|=1.000000000003(16).$$ With what relative accuracy does the second number compare the anomalous moments of $e^+$ and $e^-$?
+
+2.  **The dipole moment.** The limit for the electron $|d_e|<4.1\cdot10^{-30}\,e\cdot$cm [\[2\]](#ref-2) was obtained with an effective field inside a molecule of $E\simeq23$ GV/cm, and that for the neutron $|d_n|<1.8\cdot10^{-26}\,e\cdot$cm [\[3\]](#ref-3) with a field of $E=11$ kV/cm. What frequency shift $2dE/h$ corresponds to these limits? Let a new particle of mass $M$ give $$d_e\sim\frac{e}{2m_e}\,\frac{g^2}{2\pi}\,\frac{m_e^2}{M^2}\,\sin\varphi .$$ Which masses $M$ does the experiment probe for $g^2=\alpha$ and $\sin\varphi\sim1$? Compare with the energy of the Large Hadron Collider.
+
+3.  **Scale symmetry.** If masses are unimportant, $s\,\sigma(e^+e^-\to\mu^+\mu^-)$ does not depend on $s$. Check this with the TASSO data [\[4\]](#ref-4) and compare the constant with $4\pi\alpha^2/3$:
+
+    ::: center
+      $\sqrt{s}$, GeV    13.9    22.3    34.5   35.0   38.3   43.6
+      ----------------- ------- ------- ------ ------ ------ ------
+      $\sigma$, pb       472.7   184.7   73.2   66.1   56.4   42.0
+      error, pb          36.0    15.7    3.0    3.4    5.7    3.0
+    :::
+
+4.  **Chiral symmetry.** For $m_e=m_\mu=0$ the decay $\pi\to\ell\nu$ through the $V-A$ interaction is forbidden. Why? Find the ratio of the widths of $\pi\to e\nu$ and $\pi\to\mu\nu$ at lowest order and compare it with the measured one, $(1.2327\pm0.0023)\cdot10^{-4}$ [\[1\]](#ref-1). What would it be without this prohibition?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  The mass is doubled. How do $dQ/dt$ and $dQ_5/dt$ change at the initial time?
+
+2.  A water molecule has an electric dipole moment. Does it violate $T$?
+
+3.  Why is the sign of the field $\boldsymbol{E}$ reversed in searches for $d$ while $\boldsymbol{B}$ is kept?
+
+4.  The charge of the electron depends on the scale. What does this mean for the scale symmetry?
+
+## References
+
+[1]{#ref-1} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[2]{#ref-2} Roussy, T. S. et al., *An improved bound on the electron's electric dipole moment*, Science **381** 46–50 (2023) <https://arxiv.org/abs/2212.11841>\
+[3]{#ref-3} Abel, C. et al., *Measurement of the Permanent Electric Dipole Moment of the Neutron*, Physical Review Letters **124** 081803 (2020) <https://arxiv.org/abs/2001.11966>\
+[4]{#ref-4} Braunschweig, W. et al., *A Measurement of Muon Pair Production in $e^+e^-$ Annihilation at Centre of Mass Energies $35.0\le\sqrt{s}\le46.8$ GeV*, Zeitschrift für Physik C **40** 163–170 (1988) <https://www.hepdata.net/record/ins261668>
 
 :::
 

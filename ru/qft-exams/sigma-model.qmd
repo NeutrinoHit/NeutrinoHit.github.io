@@ -9,13 +9,15 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#autumn">Осень</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Осень · проект 12 из 20</span>
+    <span class="course-tile-status is-ready">Осень · проект 17 из 30</span>
     <h1>Симметрии \(\sigma\)-модели</h1>
     <p class="course-toc-meta">Тема: Симметрии и теорема Нётер</p>
   </header>
 ```
 
 ::: {.qft-exam-body}
+Взаимодействие пионов с нуклонами очень сильное: константа связи больше десяти. Сам пион при этом в семь раз легче нуклона. Оба факта объясняет одна симметрия. Разберём её на модели Гелл-Манна и Леви [\[1\]](#ref-1) и сравним с измерениями. Рассеянию пионов друг на друге посвящён отдельный проект.
+
 **Лагранжиан $\sigma$-модели:** $$\begin{aligned}
 \mathcal{L} &= \frac{1}{2} \big[ (\partial_\mu \sigma)(\partial^\mu \sigma) + (\partial_\mu \boldsymbol{\pi}) \cdot (\partial^\mu \boldsymbol{\pi}) \big]
 + i \overline{\Psi} \hat{\partial} \Psi
@@ -25,19 +27,62 @@ toc: false
 
 - $\sigma(x)$ --- скалярное поле,
 
-- $\boldsymbol{\pi}(x)$ --- трёхкомпонентное скалярное поле,
+- $\boldsymbol{\pi}(x)$ --- трёхкомпонентное псевдоскалярное поле,
 
 - $\Psi(x)$ --- дублет фермионных полей,
 
 - $\boldsymbol{\tau}$ --- матрицы Паули.
 
-**Симметрия:** Докажите, что лагранжиан $\mathcal{L}$ обладает следующей симметрией: $$\sigma(x) \to \sigma(x),$$ $$\boldsymbol{\pi}(x) \to \boldsymbol{\pi}(x) - \boldsymbol{\alpha} \times \boldsymbol{\pi}(x),$$ $$\Psi(x) \to \Psi(x) + i \frac{\boldsymbol{\alpha} \cdot \boldsymbol{\tau}}{2} \Psi(x),$$ где $\boldsymbol{\alpha}$ --- 3-вектор бесконечно-малых параметров преобразования. Найдите соответствующий нётеровский ток.
+## Теоретическая часть {#теоретическая-часть .unnumbered}
+
+1.  **Симметрия.** Докажите, что лагранжиан $\mathcal{L}$ обладает следующей симметрией: $$\sigma(x) \to \sigma(x),\qquad
+    \boldsymbol{\pi}(x) \to \boldsymbol{\pi}(x) - \boldsymbol{\alpha} \times \boldsymbol{\pi}(x),\qquad
+    \Psi(x) \to \Psi(x) + i \frac{\boldsymbol{\alpha} \cdot \boldsymbol{\tau}}{2} \Psi(x),$$ где $\boldsymbol{\alpha}$ --- 3-вектор бесконечно-малых параметров преобразования. Найдите соответствующий нётеровский ток.
+
+2.  **Вторая симметрия.** Пусть теперь $\Psi\to\Psi+i\frac{\boldsymbol{\beta}\cdot\boldsymbol{\tau}}{2}\gamma_5\Psi$. Как должны преобразоваться $\sigma$ и $\boldsymbol{\pi}$, чтобы $\mathcal{L}$ не изменился? Найдите ток $\boldsymbol{j}^\mu_5$. Почему симметрия запрещает слагаемое $M\overline\Psi\Psi$?
+
+3.  **Выбор вакуума.** Пусть $m^2<0$. Найдите минимум потенциала $|\langle\sigma\rangle|=f$, массы $\sigma$, $\boldsymbol{\pi}$ и нуклона. Какой знак $\langle\sigma\rangle$ отвечает положительной массе нуклона? Сколько безмассовых частиц получилось и почему столько?
+
+4.  **Масса пиона.** Добавьте в потенциал малое слагаемое, линейное по $\sigma$, с коэффициентом $c$. Покажите, что $m_\pi^2=c/f$ и $\partial_\mu\boldsymbol{j}_5^\mu\propto f\,m_\pi^2\,\boldsymbol{\pi}$. Как константа $f$ связана с распадом $\pi\to\mu\nu$?
+
+## Расчёт {#расчёт .unnumbered}
+
+1.  Проверьте обе симметрии численно на случайных полях. Что нарушится, если повернуть только мезоны?
+
+2.  Найдите спектр масс как собственные значения матрицы вторых производных потенциала в минимуме, без $c$ и с $c$. Возьмите $m_\sigma=500$ МэВ. Меняйте $c$ и проверьте $m_\pi^2\propto c$. Насколько точен этот закон?
+
+3.  Постройте потенциал как функцию $\sigma$ и $\pi_3$ при $m^2>0$, при $m^2<0$ и при $c\ne0$. Где на рисунке пион, а где $\sigma$?
+
+## Сравнение с экспериментом {#сравнение-с-экспериментом .unnumbered}
+
+Возьмите $f=130.2/\sqrt2$ МэВ, $m_\pi=139.57$ МэВ, среднюю массу нуклона $938.92$ МэВ, аксиальную константу нейтрона $g_A=1.2753\pm0.0013$ [\[2\]](#ref-2).
+
+1.  **Распад пиона.** Вычислите время жизни $\pi^+\to\mu^+\nu_\mu$ с этим $f$ и сравните с измеренным [\[2\]](#ref-2). Значение $f$ получено расчётом на решётке. Почему это важно для сравнения?
+
+2.  **Пион и нуклон.** Константа взаимодействия пиона с нуклоном, извлечённая из рассеяния нуклонов: $g^2/4\pi=13.98\pm0.08$ [\[3\]](#ref-3). Сравните с предсказанием $\sigma$-модели. Затем проверьте соотношение Гольдбергера--Треймана $g=g_AM/f$ [\[4\]](#ref-4). Чему равна $g_A$ в $\sigma$-модели в низшем порядке?
+
+## Вопросы на понимание {#вопросы-на-понимание .unnumbered}
+
+1.  Массы кварков увеличили вдвое. Как изменятся $m_\pi$ и масса нуклона в модели?
+
+2.  Почему нуклон не теряет массу, если $M\overline\Psi\Psi$ запрещено?
+
+3.  Сколько безмассовых частиц было бы, если бы вместо трёх пионов поле имело пять компонент?
+
+4.  Что стало с тремя безмассовыми скалярами в Стандартной модели, где потенциал такой же?
+
+## Литература
+
+[1]{#ref-1} Gell-Mann, M., Lévy, M., *The axial vector current in beta decay*, Il Nuovo Cimento **16** 705–726 (1960) <https://doi.org/10.1007/BF02859738>\
+[2]{#ref-2} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[3]{#ref-3} Navarro Pérez, R., Amaro, J. E., Ruiz Arriola, E., *Precise determination of charge-dependent pion-nucleon-nucleon coupling constants*, Physical Review C **95** 064001 (2017) <https://arxiv.org/abs/1606.00592>\
+[4]{#ref-4} Goldberger, M. L., Treiman, S. B., *Decay of the Pi Meson*, Physical Review **110** 1178–1184 (1958) <https://doi.org/10.1103/PhysRev.110.1178>
 
 :::
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-ru.pdf">Осень: все проекты, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="dirac-symmetries.html"><span>← Предыдущий</span>Симметрии уравнения Дирака</a><a class="qft-exam-next" href="chiral-anomaly.html"><span>Следующий →</span>Спектральный поток и киральная аномалия в 1+1</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="dirac-symmetries.html"><span>← Предыдущий</span>Симметрии уравнения Дирака</a><a class="qft-exam-next" href="pion-scattering.html"><span>Следующий →</span>Рассеяние пионов</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← Все проекты</a></p>
 </article>
 ```

@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 16 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 24 of 30</span>
     <h1>Diffraction by an aperture</h1>
     <p class="course-toc-meta">Topic: Green&#x27;s functions and wave problems</p>
   </header>
@@ -28,7 +28,7 @@ toc: false
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="dynamical-casimir.html"><span>← Previous</span>The dynamical Casimir effect</a><a class="qft-exam-next" href="tachyon.html"><span>Next →</span>The tachyon</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="dynamical-casimir.html"><span>← Previous</span>The dynamical Casimir effect</a><a class="qft-exam-next" href="attraction.html"><span>Next →</span>Why charges attract</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
 </article>
 ```

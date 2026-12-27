@@ -14,37 +14,47 @@ include-in-header:
     <span class="course-tile-status is-ready">Экзамен · проекты</span>
     <h1>Экзаменационные проекты по квантовой теории поля</h1>
     <p class="course-page-summary">Экзамен по курсу «Квантовая теория поля для экспериментаторов» проходит в виде мини-проектов. Каждый студент получает собственную задачу и примерно неделю на подготовку. Каждый проект — небольшая научная работа: теория, расчёт, моделирование и сравнение с экспериментом.</p>
-    <p class="course-toc-meta">Осень · 20 проектов · Весна · 18 проектов</p>
+    <p class="course-toc-meta">Осень · 30 проектов · Весна · 30 проектов</p>
     <div class="lecture-course-actions"><a class="lecture-action-primary" href="#autumn">Осень</a><a class="lecture-action-primary" href="#spring">Весна</a><a href="../assets/qft-exams/qft-exams-autumn-ru.pdf">Осень: все проекты, PDF</a><a href="../assets/qft-exams/qft-exams-spring-ru.pdf">Весна: все проекты, PDF</a></div>
   </header>
-  <h2 id="autumn" class="course-page-section">Осенний семестр · 20 проектов</h2>
+  <h2 id="autumn" class="course-page-section">Осенний семестр · 30 проектов</h2>
   <p class="course-page-summary qft-exams-season-lead">Квантовая механика, уравнение Дирака, симметрии и вакуум: первый семестр курса.</p>
   <table class="course-toc course-toc-full qft-exams-toc">
     <thead><tr><th class="course-toc-num">№</th><th>Проект</th><th class="qft-exams-topic">Тема</th></tr></thead>
     <tbody>
       <tr id="harmonic-chain"><td class="course-toc-num">01</td><td class="course-toc-topic"><a href="qft-exams/harmonic-chain.html">Гармонический квантовый осциллятор</a></td><td class="qft-exams-topic">Квантование и нормальные моды</td></tr>
-      <tr id="hydrogen-atom"><td class="course-toc-num">02</td><td class="course-toc-topic"><a href="qft-exams/hydrogen-atom.html">Атом водорода</a></td><td class="qft-exams-topic">Связанные состояния и спектры</td></tr>
-      <tr id="pionium"><td class="course-toc-num">03</td><td class="course-toc-topic"><a href="qft-exams/pionium.html">\(\pi^+\pi^-\)-атом</a></td><td class="qft-exams-topic">Связанные состояния и спектры</td></tr>
-      <tr id="resonances"><td class="course-toc-num">04</td><td class="course-toc-topic"><a href="qft-exams/resonances.html">Резонансы и квазисвязанные состояния</a></td><td class="qft-exams-topic">Связанные состояния и спектры</td></tr>
-      <tr id="klein-paradox"><td class="course-toc-num">05</td><td class="course-toc-topic"><a href="qft-exams/klein-paradox.html">Парадокс Клейна</a></td><td class="qft-exams-topic">Релятивистская квантовая механика</td></tr>
-      <tr id="dirac-1plus1"><td class="course-toc-num">06</td><td class="course-toc-topic"><a href="qft-exams/dirac-1plus1.html">Уравнение Дирака в 1+1 измерениях</a></td><td class="qft-exams-topic">Релятивистская квантовая механика</td></tr>
-      <tr id="tremor"><td class="course-toc-num">07</td><td class="course-toc-topic"><a href="qft-exams/tremor.html">Релятивистский тремор и давление</a></td><td class="qft-exams-topic">Релятивистская квантовая механика</td></tr>
-      <tr id="dirac-matrices"><td class="course-toc-num">08</td><td class="course-toc-topic"><a href="qft-exams/dirac-matrices.html">\(\gamma\) матрицы Дирака</a></td><td class="qft-exams-topic">Релятивистская квантовая механика</td></tr>
-      <tr id="stern-gerlach"><td class="course-toc-num">09</td><td class="course-toc-topic"><a href="qft-exams/stern-gerlach.html">Эксперимент Штерна-Герлаха</a></td><td class="qft-exams-topic">Спин и измерение</td></tr>
-      <tr id="quantum-eraser"><td class="course-toc-num">10</td><td class="course-toc-topic"><a href="qft-exams/quantum-eraser.html">Квантовый ластик и отложенный выбор</a></td><td class="qft-exams-topic">Спин и измерение</td></tr>
-      <tr id="dirac-symmetries"><td class="course-toc-num">11</td><td class="course-toc-topic"><a href="qft-exams/dirac-symmetries.html">Симметрии уравнения Дирака</a></td><td class="qft-exams-topic">Симметрии и теорема Нётер</td></tr>
-      <tr id="sigma-model"><td class="course-toc-num">12</td><td class="course-toc-topic"><a href="qft-exams/sigma-model.html">Симметрии \(\sigma\)-модели</a></td><td class="qft-exams-topic">Симметрии и теорема Нётер</td></tr>
-      <tr id="chiral-anomaly"><td class="course-toc-num">13</td><td class="course-toc-topic"><a href="qft-exams/chiral-anomaly.html">Спектральный поток и киральная аномалия в 1+1</a></td><td class="qft-exams-topic">Симметрии и теорема Нётер</td></tr>
-      <tr id="casimir"><td class="course-toc-num">14</td><td class="course-toc-topic"><a href="qft-exams/casimir.html">Эффект Казимира</a></td><td class="qft-exams-topic">Вакуумные эффекты и границы</td></tr>
-      <tr id="dynamical-casimir"><td class="course-toc-num">15</td><td class="course-toc-topic"><a href="qft-exams/dynamical-casimir.html">Динамический эффект Казимира</a></td><td class="qft-exams-topic">Вакуумные эффекты и границы</td></tr>
-      <tr id="diffraction"><td class="course-toc-num">16</td><td class="course-toc-topic"><a href="qft-exams/diffraction.html">Дифракция на отверстии</a></td><td class="qft-exams-topic">Функции Грина и волновые задачи</td></tr>
-      <tr id="tachyon"><td class="course-toc-num">17</td><td class="course-toc-topic"><a href="qft-exams/tachyon.html">Тахион</a></td><td class="qft-exams-topic">Причинность и дисперсия</td></tr>
-      <tr id="berry-phase"><td class="course-toc-num">18</td><td class="course-toc-topic"><a href="qft-exams/berry-phase.html">Фаза Берри</a></td><td class="qft-exams-topic">Геометрические эффекты</td></tr>
-      <tr id="landau-levels"><td class="course-toc-num">19</td><td class="course-toc-topic"><a href="qft-exams/landau-levels.html">Уровни Ландау: от нерелятивистских частиц к графену</a></td><td class="qft-exams-topic">Калибровочные поля и квантование движения</td></tr>
-      <tr id="aharonov-bohm"><td class="course-toc-num">20</td><td class="course-toc-topic"><a href="qft-exams/aharonov-bohm.html">Эффект Ааронова–Бома и калибровочная инвариантность</a></td><td class="qft-exams-topic">Калибровочные поля и квантование движения</td></tr>
+      <tr id="vacuum-noise"><td class="course-toc-num">02</td><td class="course-toc-topic"><a href="qft-exams/vacuum-noise.html">Шум вакуума</a></td><td class="qft-exams-topic">Квантование и нормальные моды</td></tr>
+      <tr id="hydrogen-atom"><td class="course-toc-num">03</td><td class="course-toc-topic"><a href="qft-exams/hydrogen-atom.html">Атом водорода</a></td><td class="qft-exams-topic">Связанные состояния и спектры</td></tr>
+      <tr id="pionium"><td class="course-toc-num">04</td><td class="course-toc-topic"><a href="qft-exams/pionium.html">\(\pi^+\pi^-\)-атом</a></td><td class="qft-exams-topic">Связанные состояния и спектры</td></tr>
+      <tr id="resonances"><td class="course-toc-num">05</td><td class="course-toc-topic"><a href="qft-exams/resonances.html">Резонансы и квазисвязанные состояния</a></td><td class="qft-exams-topic">Связанные состояния и спектры</td></tr>
+      <tr id="atom-in-d-dimensions"><td class="course-toc-num">06</td><td class="course-toc-topic"><a href="qft-exams/atom-in-d-dimensions.html">Атом в чужой размерности</a></td><td class="qft-exams-topic">Связанные состояния и спектры</td></tr>
+      <tr id="klein-paradox"><td class="course-toc-num">07</td><td class="course-toc-topic"><a href="qft-exams/klein-paradox.html">Парадокс Клейна</a></td><td class="qft-exams-topic">Релятивистская квантовая механика</td></tr>
+      <tr id="dirac-1plus1"><td class="course-toc-num">08</td><td class="course-toc-topic"><a href="qft-exams/dirac-1plus1.html">Уравнение Дирака в 1+1 измерениях</a></td><td class="qft-exams-topic">Релятивистская квантовая механика</td></tr>
+      <tr id="tremor"><td class="course-toc-num">09</td><td class="course-toc-topic"><a href="qft-exams/tremor.html">Релятивистский тремор и давление</a></td><td class="qft-exams-topic">Релятивистская квантовая механика</td></tr>
+      <tr id="dirac-matrices"><td class="course-toc-num">10</td><td class="course-toc-topic"><a href="qft-exams/dirac-matrices.html">\(\gamma\) матрицы Дирака</a></td><td class="qft-exams-topic">Релятивистская квантовая механика</td></tr>
+      <tr id="supercritical-atom"><td class="course-toc-num">11</td><td class="course-toc-topic"><a href="qft-exams/supercritical-atom.html">Атом с \(Z&gt;137\)</a></td><td class="qft-exams-topic">Сильные внешние поля</td></tr>
+      <tr id="volkov-electron"><td class="course-toc-num">12</td><td class="course-toc-topic"><a href="qft-exams/volkov-electron.html">Электрон в лазерной волне</a></td><td class="qft-exams-topic">Сильные внешние поля</td></tr>
+      <tr id="schwinger-pairs"><td class="course-toc-num">13</td><td class="course-toc-topic"><a href="qft-exams/schwinger-pairs.html">Рождение пар постоянным полем</a></td><td class="qft-exams-topic">Сильные внешние поля</td></tr>
+      <tr id="stern-gerlach"><td class="course-toc-num">14</td><td class="course-toc-topic"><a href="qft-exams/stern-gerlach.html">Эксперимент Штерна-Герлаха</a></td><td class="qft-exams-topic">Спин и измерение</td></tr>
+      <tr id="quantum-eraser"><td class="course-toc-num">15</td><td class="course-toc-topic"><a href="qft-exams/quantum-eraser.html">Квантовый ластик и отложенный выбор</a></td><td class="qft-exams-topic">Спин и измерение</td></tr>
+      <tr id="dirac-symmetries"><td class="course-toc-num">16</td><td class="course-toc-topic"><a href="qft-exams/dirac-symmetries.html">Симметрии уравнения Дирака</a></td><td class="qft-exams-topic">Симметрии и теорема Нётер</td></tr>
+      <tr id="sigma-model"><td class="course-toc-num">17</td><td class="course-toc-topic"><a href="qft-exams/sigma-model.html">Симметрии \(\sigma\)-модели</a></td><td class="qft-exams-topic">Симметрии и теорема Нётер</td></tr>
+      <tr id="pion-scattering"><td class="course-toc-num">18</td><td class="course-toc-topic"><a href="qft-exams/pion-scattering.html">Рассеяние пионов</a></td><td class="qft-exams-topic">Симметрии и теорема Нётер</td></tr>
+      <tr id="chiral-anomaly"><td class="course-toc-num">19</td><td class="course-toc-topic"><a href="qft-exams/chiral-anomaly.html">Спектральный поток и киральная аномалия в 1+1</a></td><td class="qft-exams-topic">Симметрии и теорема Нётер</td></tr>
+      <tr id="kink-collisions"><td class="course-toc-num">20</td><td class="course-toc-topic"><a href="qft-exams/kink-collisions.html">Столкновение кинков</a></td><td class="qft-exams-topic">Солитоны</td></tr>
+      <tr id="kink-fermion"><td class="course-toc-num">21</td><td class="course-toc-topic"><a href="qft-exams/kink-fermion.html">Фермион на кинке</a></td><td class="qft-exams-topic">Солитоны</td></tr>
+      <tr id="casimir"><td class="course-toc-num">22</td><td class="course-toc-topic"><a href="qft-exams/casimir.html">Эффект Казимира</a></td><td class="qft-exams-topic">Вакуумные эффекты и границы</td></tr>
+      <tr id="dynamical-casimir"><td class="course-toc-num">23</td><td class="course-toc-topic"><a href="qft-exams/dynamical-casimir.html">Динамический эффект Казимира</a></td><td class="qft-exams-topic">Вакуумные эффекты и границы</td></tr>
+      <tr id="diffraction"><td class="course-toc-num">24</td><td class="course-toc-topic"><a href="qft-exams/diffraction.html">Дифракция на отверстии</a></td><td class="qft-exams-topic">Функции Грина и волновые задачи</td></tr>
+      <tr id="attraction"><td class="course-toc-num">25</td><td class="course-toc-topic"><a href="qft-exams/attraction.html">Почему заряды притягиваются</a></td><td class="qft-exams-topic">Функции Грина и волновые задачи</td></tr>
+      <tr id="tachyon"><td class="course-toc-num">26</td><td class="course-toc-topic"><a href="qft-exams/tachyon.html">Тахион</a></td><td class="qft-exams-topic">Причинность и дисперсия</td></tr>
+      <tr id="relativistic-train"><td class="course-toc-num">27</td><td class="course-toc-topic"><a href="qft-exams/relativistic-train.html">Как выглядит релятивистский поезд</a></td><td class="qft-exams-topic">Теория относительности</td></tr>
+      <tr id="berry-phase"><td class="course-toc-num">28</td><td class="course-toc-topic"><a href="qft-exams/berry-phase.html">Фаза Берри</a></td><td class="qft-exams-topic">Геометрические эффекты</td></tr>
+      <tr id="landau-levels"><td class="course-toc-num">29</td><td class="course-toc-topic"><a href="qft-exams/landau-levels.html">Уровни Ландау: от нерелятивистских частиц к графену</a></td><td class="qft-exams-topic">Калибровочные поля и квантование движения</td></tr>
+      <tr id="aharonov-bohm"><td class="course-toc-num">30</td><td class="course-toc-topic"><a href="qft-exams/aharonov-bohm.html">Эффект Ааронова–Бома и калибровочная инвариантность</a></td><td class="qft-exams-topic">Калибровочные поля и квантование движения</td></tr>
     </tbody>
   </table>
-  <h2 id="spring" class="course-page-section">Весенний семестр · 18 проектов</h2>
+  <h2 id="spring" class="course-page-section">Весенний семестр · 30 проектов</h2>
   <p class="course-page-summary qft-exams-season-lead">КЭД, Стандартная модель, нейтрино и космология: второй семестр курса.</p>
   <table class="course-toc course-toc-full qft-exams-toc">
     <thead><tr><th class="course-toc-num">№</th><th>Проект</th></tr></thead>
@@ -67,6 +77,18 @@ include-in-header:
       <tr id="grand-unification"><td class="course-toc-num">16</td><td class="course-toc-topic"><a href="qft-exams/grand-unification.html">Теории Великого Объединения</a></td></tr>
       <tr id="unstable-particles"><td class="course-toc-num">17</td><td class="course-toc-topic"><a href="qft-exams/unstable-particles.html">Ширина нестабильных частиц</a></td></tr>
       <tr id="polarizing-glasses"><td class="course-toc-num">18</td><td class="course-toc-topic"><a href="qft-exams/polarizing-glasses.html">Поляризационные очки и КЭД</a></td></tr>
+      <tr id="proton-radius"><td class="course-toc-num">19</td><td class="course-toc-topic"><a href="qft-exams/proton-radius.html">Радиус протона из мюонного водорода</a></td></tr>
+      <tr id="build-your-sm"><td class="course-toc-num">20</td><td class="course-toc-topic"><a href="qft-exams/build-your-sm.html">Собери свою Стандартную модель</a></td></tr>
+      <tr id="higgs-diphoton"><td class="course-toc-num">21</td><td class="course-toc-topic"><a href="qft-exams/higgs-diphoton.html">Что видит петля \(H\to\gamma\gamma\)</a></td></tr>
+      <tr id="lattice-confinement"><td class="course-toc-num">22</td><td class="course-toc-topic"><a href="qft-exams/lattice-confinement.html">Конфайнмент на ноутбуке</a></td></tr>
+      <tr id="gamma-horizon"><td class="course-toc-num">23</td><td class="course-toc-topic"><a href="qft-exams/gamma-horizon.html">Горизонт гамма-Вселенной</a></td></tr>
+      <tr id="cevns"><td class="course-toc-num">24</td><td class="course-toc-topic"><a href="qft-exams/cevns.html">Нейтрино толкает ядро целиком</a></td></tr>
+      <tr id="muon-decay-parity"><td class="course-toc-num">25</td><td class="course-toc-topic"><a href="qft-exams/muon-decay-parity.html">Измерь нарушение чётности</a></td></tr>
+      <tr id="higgs-vortex"><td class="course-toc-num">26</td><td class="course-toc-topic"><a href="qft-exams/higgs-vortex.html">Вихрь Хиггса</a></td></tr>
+      <tr id="w-transverse-mass"><td class="course-toc-num">27</td><td class="course-toc-topic"><a href="qft-exams/w-transverse-mass.html">Найди W</a></td></tr>
+      <tr id="vacuum-stability"><td class="course-toc-num">28</td><td class="course-toc-topic"><a href="qft-exams/vacuum-stability.html">Устойчив ли наш вакуум?</a></td></tr>
+      <tr id="lpm"><td class="course-toc-num">29</td><td class="course-toc-topic"><a href="qft-exams/lpm.html">Эффект Ландау–Померанчука–Мигдала</a></td></tr>
+      <tr id="two-photon"><td class="course-toc-num">30</td><td class="course-toc-topic"><a href="qft-exams/two-photon.html">Второй фотон (*)</a></td></tr>
     </tbody>
   </table>
   <h2 id="how" class="course-page-section">Как устроен проект</h2>

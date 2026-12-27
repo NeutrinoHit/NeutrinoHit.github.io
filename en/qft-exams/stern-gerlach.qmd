@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 9 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 14 of 30</span>
     <h1>The Stern–Gerlach experiment</h1>
     <p class="course-toc-meta">Topic: Spin and measurement</p>
   </header>
@@ -29,7 +29,7 @@ toc: false
 
     3.  initial spin: along the $+z$ axis ($\sigma_z = +1$) or the $-z$ axis ($\sigma_z = -1$).
 
-3.  **Magnetic field:** Consider an inhomogeneous magnetic field given, for example, by the scalar potential $\Phi(x, y, z)$: $$\mathbf{B} = \nabla \Phi(x, y, z), \quad \Phi(x, y, z) = B_0 z + \frac{B_1}{2} (x^2 - y^2).$$ This field approximately models a real Stern--Gerlach apparatus.
+3.  **Magnetic field:** Consider an inhomogeneous magnetic field given, for example, by the scalar potential $\Phi(x, y, z)$: $$\mathbf{B} = \nabla \Phi(x, y, z), \quad \Phi(x, y, z) = B_0 z + \frac{B_1}{2} (z^2 - y^2).$$ Check that $\boldsymbol{\nabla}\cdot\mathbf{B}=0$ and $\partial B_z/\partial z=B_1$. This field approximately models a real Stern--Gerlach apparatus.
 
 4.  **Trajectories:** Solve numerically the equations of motion for the mean coordinates $\langle x(t) \rangle$, $\langle y(t) \rangle$, $\langle z(t) \rangle$. Plot the trajectories of particles with spin along $+z$ and $-z$.
 
@@ -45,7 +45,7 @@ toc: false
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="dirac-matrices.html"><span>← Previous</span>The Dirac \(\gamma\) matrices</a><a class="qft-exam-next" href="quantum-eraser.html"><span>Next →</span>The quantum eraser and delayed choice</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="schwinger-pairs.html"><span>← Previous</span>Pair creation by a constant field</a><a class="qft-exam-next" href="quantum-eraser.html"><span>Next →</span>The quantum eraser and delayed choice</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
 </article>
 ```

@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#autumn">Осень</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Осень · проект 4 из 20</span>
+    <span class="course-tile-status is-ready">Осень · проект 5 из 30</span>
     <h1>Резонансы и квазисвязанные состояния</h1>
     <p class="course-toc-meta">Тема: Связанные состояния и спектры</p>
   </header>
@@ -44,7 +44,7 @@ toc: false
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-ru.pdf">Осень: все проекты, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="pionium.html"><span>← Предыдущий</span>\(\pi^+\pi^-\)-атом</a><a class="qft-exam-next" href="klein-paradox.html"><span>Следующий →</span>Парадокс Клейна</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="pionium.html"><span>← Предыдущий</span>\(\pi^+\pi^-\)-атом</a><a class="qft-exam-next" href="atom-in-d-dimensions.html"><span>Следующий →</span>Атом в чужой размерности</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← Все проекты</a></p>
 </article>
 ```

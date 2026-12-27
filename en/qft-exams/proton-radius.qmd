@@ -1,0 +1,111 @@
+---
+pagetitle: "The proton radius from muonic hydrogen — Examination projects"
+lang: en-US
+description: "The proton radius from muonic hydrogen: examination projects — spring."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Spring · project 19 of 30</span>
+    <h1>The proton radius from muonic hydrogen</h1>
+  </header>
+```
+
+::: {.qft-exam-body}
+Replace the electron in a hydrogen atom by a muon. The atom becomes 186 times smaller, and the muon finds itself where the vacuum is noticeably polarized and the proton no longer looks like a point. In 2010 the frequency of the $2S$--$2P$ transition in such an atom was used to find the radius of the proton: it came out 4% smaller than the accepted value [\[1\]](#ref-1). By 2013 the difference had reached seven standard deviations and was discussed as a possible violation of lepton universality. Let us repeat this calculation. How much of the shift of the levels is due to the vacuum, how much to the proton, and how did the puzzle end?
+
+We use units $\hbar=c=1$. The reduced mass is denoted by $m_r$, the mass of the electron in the loop by $m_e$, and the root-mean-square charge radius by $r_p$.
+
+## Theory {#theory .unnumbered}
+
+1.  **Scales.** Compare the Bohr radius of muonic and ordinary hydrogen with the Compton wavelength of the electron $1/m_e$ and with the size of the proton. For which of the two atoms can the vacuum polarization be replaced by the contact term $$\delta U(\boldsymbol{r})=-\frac{4\alpha^2}{15m_e^2}\,\delta^3(\boldsymbol{r})\ ?$$
+
+2.  **The Uehling potential.** Explain the origin of the correction to the Coulomb potential [\[2\]](#ref-2): $$\delta U_{\mathrm{U}}(r)=-\frac{2\alpha^2}{3\pi r}\int_1^\infty du\,e^{-2m_eru}\left(1+\frac{1}{2u^2}\right)\frac{\sqrt{u^2-1}}{u^2}.$$ Obtain the contact term from it. Which level is lowered more, $2S$ or $2P$? What is the sign of the difference $E_{2P}-E_{2S}$ in muonic hydrogen, and what is it in ordinary hydrogen?
+
+3.  **The size of the proton.** Expand the form factor $G_E(-\boldsymbol{q}^2)$ at small $\boldsymbol{q}^2$ and show that $$\delta E_{nS}=\frac{2\pi\alpha}{3}\,|\psi_{nS}(0)|^2\,r_p^2 .$$ How does this shift depend on $m_r$? By what factor is muonic hydrogen more sensitive than ordinary hydrogen?
+
+4.  (\*) The next term of the expansion for a proton with charge density $\rho(r)$ is $$\delta E^{(3)}_{nS}=-\frac{\pi\alpha^2}{3}\,m_r|\psi_{nS}(0)|^2\langle r^3\rangle_{(2)},\qquad
+    \langle r^3\rangle_{(2)}=\int d^3r_1\,d^3r_2\,\rho(r_1)\rho(r_2)\,|\boldsymbol{r}_1-\boldsymbol{r}_2|^3 .$$ Why is it quadratic in $\rho$?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Compute the Uehling integral numerically. Check both limits, $m_er\ll1$ and $m_er\gg1$, against the formulas of the book.
+
+2.  Find the first-order shifts of $2S$ and $2P$ and the difference $E_{2P}-E_{2S}$ for muonic hydrogen to an accuracy of $0.001$ meV. Compare with the contact approximation. Repeat for ordinary hydrogen.
+
+3.  Solve numerically the radial Schrödinger equation with the Coulomb and Uehling potentials. Choose the grid step so that the purely Coulomb levels agree with the exact ones to $10^{-4}$ meV or better. How much do the higher orders of perturbation theory add?
+
+4.  Compute the coefficient of $r_p^2$ in meV/fm$^2$. Check it with the Schrödinger equation with the potential of a proton of finite size.
+
+5.  (\*) Fit the shift of $2S$ by the expression $c_2r_p^2-c_3r_p^3$ for a proton with a dipole and with a Gaussian form factor. Does the answer depend on the shape of the proton?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  Two frequencies have been measured [\[3\]](#ref-3): $\nu_t=49881.35(65)$ GHz for the transition $2S_{1/2}^{F=1}$--$2P_{3/2}^{F=2}$ and $\nu_s=54611.16(1.05)$ GHz for $2S_{1/2}^{F=0}$--$2P_{3/2}^{F=1}$. The combination $$\tfrac14h\nu_s+\tfrac34h\nu_t=E_L+8.8123(2)\ \text{meV}$$ does not contain the hyperfine splitting of $2S$ [\[4\]](#ref-4). Find the Lamb shift $E_L=E_{2P_{1/2}}-E_{2S_{1/2}}$ and its error.
+
+2.  Find $r_p$ keeping in the theory only the Uehling potential and the size of the proton. Then add one by one the corrections from [\[4\]](#ref-4), [\[5\]](#ref-5):
+
+      ------------------------------------------------- -------------------------
+      contribution                                      meV
+      two-loop vacuum polarization (Källén, Sabry)      $+1.5081$
+      muon self-energy and muon loop                    $-0.6635$
+      proton recoil, orders $\alpha^4$ and $\alpha^5$   $+0.0575$ and $-0.0450$
+      ------------------------------------------------- -------------------------
+
+    Finally, take the full theory [\[5\]](#ref-5), Table I: $$E_L=206.0344(3)-5.2259\,r_p^2+0.0289(25)\ \text{meV},$$ where $r_p$ is in fm. The last term describes the exchange of two photons with the internal structure of the proton. What theoretical accuracy does the accuracy of the experiment require? What limits the error of $r_p$?
+
+3.  The accepted value of 2010, $r_p=0.8775(51)$ fm [\[6\]](#ref-6), was based on ordinary hydrogen and $ep$ scattering. By how many GHz does it shift the muonic line? By how many kHz do the $1S$ and $2S$ levels of ordinary hydrogen differ for the two radii?
+
+4.  Compare your radius with the measurements in the table. Find the mean for hydrogen and its $\chi^2$. Is the puzzle solved?
+
+      ------------------------------ --------------- -----------------
+      measurement                    $r_p$, fm       source
+      $ep$ scattering, Mainz, 2010   $0.879(8)$      [\[6\]](#ref-6)
+      $ep$ scattering, PRad, 2019    $0.831(14)$     [\[6\]](#ref-6)
+      H, $2S$--$4P$, 2017            $0.8335(95)$    [\[6\]](#ref-6)
+      H, $1S$--$3S$, 2018            $0.877(13)$     [\[6\]](#ref-6)
+      H, $2S$--$2P$, 2019            $0.833(10)$     [\[6\]](#ref-6)
+      H, $1S$--$3S$, 2020            $0.8482(38)$    [\[1\]](#ref-1)
+      H, $2S$--$8D$, 2022            $0.8584(51)$    [\[1\]](#ref-1)
+      H, $2S$--$6P$, 2026            $0.8406(15)$    [\[7\]](#ref-7)
+      H, $2S$--$nS$, 2026            $0.8433(31)$    [\[8\]](#ref-8)
+      CODATA 2022                    $0.84075(64)$   [\[9\]](#ref-9)
+      ------------------------------ --------------- -----------------
+
+5.  (\*) The smallest momentum transfer in the PRad experiment is $Q^2=2.1\cdot10^{-4}$ GeV$^2$. By how much does $G_E$ differ there for radii of $0.84$ and $0.88$ fm? How accurately must the cross section be measured?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Why does vacuum polarization increase the attraction, while the size of the proton decreases it?
+
+2.  Why does $2S$ lie above $2P_{1/2}$ in ordinary hydrogen and below it in muonic hydrogen?
+
+3.  Why does the experiment need the $2P$ level if the size of the proton hardly shifts it?
+
+4.  Why does the muon loop contribute so little in muonic hydrogen?
+
+5.  Attempts were made to explain the puzzle by a new force that distinguishes the electron from the muon. Which measurement would test this directly?
+
+## References
+
+[1]{#ref-1} Miller, G. A., *The Proton Radius Puzzle*, Encyclopedia of Nuclear Physics (chapter), arXiv:2604.15546 (2026) <https://arxiv.org/abs/2604.15546>\
+[2]{#ref-2} Uehling, Edwin A., *Polarization Effects in the Positron Theory*, Phys. Rev. **48** 55–63 (1935) <https://doi.org/10.1103/PhysRev.48.55>\
+[3]{#ref-3} Antognini, A., Nez, F., Schuhmann, K. et al., *Proton Structure from the Measurement of 2S-2P Transition Frequencies of Muonic Hydrogen*, Science **339** 417–420 (2013) <https://doi.org/10.1126/science.1230016>\
+[4]{#ref-4} Antognini, A., Kottmann, F., Biraben, F. et al., *Theory of the 2S-2P Lamb shift and 2S hyperfine splitting in muonic hydrogen*, Annals of Physics **331** 127–145 (2013) <https://arxiv.org/abs/1208.2637>\
+[5]{#ref-5} Pachucki, K., Lensky, V., Hagelstein, F. et al., *Comprehensive theory of the Lamb shift in light muonic atoms*, Reviews of Modern Physics **96** 015001 (2024) <https://arxiv.org/abs/2212.13782>\
+[6]{#ref-6} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[7]{#ref-7} Maisenbacher, Lothar, Wirthl, Vitaly, Matveev, Arthur et al., *Sub-part-per-trillion test of the Standard Model with atomic hydrogen*, Nature **650** 845–851 (2026) <https://doi.org/10.1038/s41586-026-10124-3>\
+[8]{#ref-8} Bullis, R. G., Tavis, W. L., Weiss, M. R. et al., *Precision Spectroscopy of 2S–nS Transitions in Atomic Hydrogen: A Determination of the Proton Charge Radius*, Physical Review Letters **136** 123001 (2026) <https://arxiv.org/abs/2604.26401>\
+[9]{#ref-9} Mohr, Peter J., Newell, David B., Taylor, Barry N. et al., *CODATA recommended values of the fundamental physical constants: 2022*, Reviews of Modern Physics **97** 025002 (2025) <https://doi.org/10.1103/RevModPhys.97.025002>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="polarizing-glasses.html"><span>← Previous</span>Polarizing glasses and QED</a><a class="qft-exam-next" href="build-your-sm.html"><span>Next →</span>Build your own Standard Model</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#spring">← All projects</a></p>
+</article>
+```

@@ -1,0 +1,79 @@
+---
+pagetitle: "Рассеяние пионов — Экзаменационные проекты"
+lang: ru-RU
+description: "Рассеяние пионов: экзаменационные проекты — осень."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#autumn">Осень</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Осень · проект 18 из 30</span>
+    <h1>Рассеяние пионов</h1>
+    <p class="course-toc-meta">Тема: Симметрии и теорема Нётер</p>
+  </header>
+```
+
+::: {.qft-exam-body}
+Пионы взаимодействуют сильно, и константа самодействия в $\sigma$-модели больше десяти. Однако медленные пионы почти не замечают друг друга. Причина в симметрии: пион --- голдстоуновский бозон. В 1966 году Вайнберг вычислил длины рассеяния пионов, опираясь только на симметрию [\[1\]](#ref-1). Проверим его ответ и выясним, можно ли по рассеянию найти частицу $\sigma$.
+
+Рассмотрите мезонную часть $\sigma$-модели: $$\mathcal{L}=\frac12\left[(\partial_\mu\sigma)^2+(\partial_\mu\boldsymbol{\pi})^2\right]-\frac{m^2}{2}\left(\sigma^2+\boldsymbol{\pi}^2\right)-\frac\lambda4\left(\sigma^2+\boldsymbol{\pi}^2\right)^2+c\,\sigma,\qquad m^2<0 .$$ Слагаемое $c\,\sigma$ мало и даёт массу пиону. Среднее поля в вакууме $\langle\sigma\rangle=f$ равно константе распада пиона. Используем единицы $\hbar=c=1$; коэффициент $c$ в лагранжиане скоростью света не является.
+
+## Теоретическая часть {#теоретическая-часть .unnumbered}
+
+1.  **Спектр.** Подставьте $\sigma=f+s$. Покажите, что $m_\pi^2=c/f$, $m_\sigma^2=m_\pi^2+2\lambda f^2$, и выпишите вершины $s\,\boldsymbol{\pi}^2$ и $\boldsymbol{\pi}^4$.
+
+2.  **Амплитуда.** Сложите контактное взаимодействие и обмен $\sigma$. Покажите, что амплитуда процесса $\pi^a\pi^b\to\pi^c\pi^d$ равна $\delta^{ab}\delta^{cd}A(s)+\delta^{ac}\delta^{bd}A(t)+\delta^{ad}\delta^{bc}A(u)$, где $$A(s)=\frac{s-m_\pi^2}{f^2}\,\frac{m_\sigma^2-m_\pi^2}{m_\sigma^2-s}.$$ Почему две большие величины почти сократились? При какой энергии $A(s)=0$?
+
+3.  **Изоспин.** Разложите амплитуду по полному изоспину двух пионов: $$T_0=3A(s)+A(t)+A(u),\qquad T_1=A(t)-A(u),\qquad T_2=A(t)+A(u).$$
+
+4.  **Длины рассеяния.** На пороге $a_Im_\pi=T_I/32\pi$. Получите результат Вайнберга при $m_\sigma\to\infty$: $$a_0m_\pi=\frac{7m_\pi^2}{32\pi f^2},\qquad a_2m_\pi=-\frac{m_\pi^2}{16\pi f^2}.$$ В каком состоянии пионы притягиваются? Почему ответ не зависит от $\lambda$?
+
+5.  **Ширина $\sigma$.** Вычислите $\Gamma(\sigma\to\pi\pi)$ в низшем порядке. Не забудьте о тождественности пионов.
+
+## Расчёт {#расчёт .unnumbered}
+
+Возьмите $f=130.2/\sqrt2$ МэВ и $m_\pi=139.57$ МэВ [\[2\]](#ref-2).
+
+1.  Вычислите $a_0$ и $a_2$ для $m_\sigma=400,\,500,\,700,\,1000$ МэВ и в пределе Вайнберга. Какая из двух длин чувствует $\sigma$?
+
+2.  Постройте ширину $\Gamma(\sigma\to\pi\pi)$ как функцию $m_\sigma$. При какой массе она становится сравнимой с $m_\sigma$?
+
+3.  Найдите $S$-волновую амплитуду $t_0^0(s)$ при $m_\sigma\to\infty$. При какой энергии нарушается условие унитарности $|\mathrm{Re}\,t_0^0|\le\frac12$? Что это значит для теории?
+
+4.  (\*) Восстановите унитарность: $t(s)=\left[1/t_0^0(s)-i\sqrt{1-4m_\pi^2/s}\right]^{-1}$. Есть ли у $t(s)$ полюс на втором листе комплексной плоскости $s$? Где он?
+
+## Сравнение с экспериментом {#сравнение-с-экспериментом .unnumbered}
+
+1.  Сравните длины рассеяния с результатом NA48/2, полученным из распадов каонов [\[3\]](#ref-3): $$a_0m_\pi=0.2210\pm0.0047\pm0.0040,\qquad a_2m_\pi=-0.0429\pm0.0044\pm0.0028 .$$ Что описано хорошо, а что нет? В каком направлении действует $\sigma$?
+
+2.  Время жизни пионного атома даёт $|a_0-a_2|m_\pi=0.253\pm0.011$ [\[4\]](#ref-4). Согласуются ли два опыта между собой?
+
+3.  Найдите $m_\sigma$, при которой $a_0$ совпадает с измеренной. Сравните массу и ширину с полюсом $f_0(500)$: $\sqrt{s}=(400\dots550)-i(200\dots350)$ МэВ [\[2\]](#ref-2). Можно ли верить этому совпадению?
+
+## Вопросы на понимание {#вопросы-на-понимание .unnumbered}
+
+1.  Почему пионы нулевой энергии при $m_\pi=0$ не взаимодействуют, хотя $\lambda$ велика?
+
+2.  Массы кварков увеличили вдвое. Как изменится $a_0m_\pi$?
+
+3.  Почему опыт получает длины рассеяния из распада $K\to\pi\pi e\nu$, а не сталкивает пионы?
+
+4.  В Стандартной модели тот же потенциал. Чему там соответствует нарушение унитарности при $m_\sigma\to\infty$?
+
+## Литература
+
+[1]{#ref-1} Weinberg, S., *Pion Scattering Lengths*, Physical Review Letters **17** 616–621 (1966) <https://doi.org/10.1103/PhysRevLett.17.616>\
+[2]{#ref-2} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[3]{#ref-3} Batley, J. R. et al., *Precise tests of low energy QCD from $K_{e4}$ decay properties*, European Physical Journal C **70** 635–657 (2010) <https://doi.org/10.1140/epjc/s10052-010-1480-6>\
+[4]{#ref-4} Adeva, B. et al., *Determination of $\pi\pi$ scattering lengths from measurement of $\pi^+\pi^-$ atom lifetime*, Physics Letters B **704** 24–29 (2011) <https://arxiv.org/abs/1109.0569>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-ru.pdf">Осень: все проекты, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="sigma-model.html"><span>← Предыдущий</span>Симметрии \(\sigma\)-модели</a><a class="qft-exam-next" href="chiral-anomaly.html"><span>Следующий →</span>Спектральный поток и киральная аномалия в 1+1</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#autumn">← Все проекты</a></p>
+</article>
+```

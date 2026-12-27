@@ -1,0 +1,96 @@
+---
+pagetitle: "Find the W — Examination projects"
+lang: en-US
+description: "Find the W: examination projects — spring."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Spring · project 27 of 30</span>
+    <h1>Find the \(W\)</h1>
+  </header>
+```
+
+::: {.qft-exam-body}
+In January 1983 the UA1 collaboration reported six events in which an electron with a large transverse momentum is balanced by emptiness [\[1\]](#ref-1). This is how the $W$ boson was discovered. The mass of the $Z$ boson is seen at once, as a peak in the distribution of the invariant mass of two leptons. In the decay $W\to\ell\nu$ the second lepton escapes unnoticed, and there is no peak. How can one measure the mass of a particle if half of its decay is invisible? Why is this done today with an accuracy of $10^{-4}$, and why does one of the most accurate results disagree with the others?
+
+In this project you will write a simulation of $W$ production, measure the mass of the $W$ from a file of pseudo-data, and then return to the events of 1983. We use units $\hbar=c=1$.
+
+## Theory {#theory .unnumbered}
+
+1.  **What is lost.** The detector measures the momentum of the lepton and the sum of the transverse momenta of everything else. Why can the longitudinal momentum of the neutrino not be found? Suppose that the mass of the $W$ is known. How many solutions does the equation for the longitudinal momentum of the neutrino have?
+
+2.  **The Jacobian peak.** Consider a $W$ with zero transverse momentum $q_T$ and zero width. In the rest frame of the $W$ the angular distribution of the lepton is $\frac38(1\pm\cos\theta)^2$. Obtain $dN/dp_T$ and show that the distribution becomes infinite at $p_T=m_W/2$. Why is the sign in the angular distribution unimportant here?
+
+3.  **The transverse mass.** By definition $$m_T^2=2p_T^{\ell}\,p_T^{\nu}\,(1-\cos\Delta\varphi)=\left(p_T^{\ell}+p_T^{\nu}\right)^2-q_T^2 ,$$ where $\Delta\varphi$ is the angle between the transverse momenta of the lepton and the neutrino. Show that $m_T\le m_W$ and find when the equality is reached. Now let $q_T\neq0$. Expand $p_T^{\ell}$ and $m_T$ in $q_T/m_W$ to the first nonvanishing order. Does the edge of each distribution move?
+
+4.  **Left-handed currents.** Obtain the distribution $(1\pm\cos\theta)^2$ from the $V-A$ interaction. Where does the electron from the decay of the $W^-$ prefer to fly in proton--antiproton collisions: along the proton or along the antiproton? And the positron? Find the forward--backward asymmetry for a pair of valence quarks. Why is this asymmetry relative to the beam axis zero in $pp$ collisions?
+
+5.  **Widths.** Compute $\Gamma(W\to\ell\nu)$ and the total width of the $W$ with the first QCD correction. By what factor does the total width change if the mass is increased by 1 %?
+
+## Calculation {#calculation .unnumbered}
+
+All the files refer to $p\bar p$ collisions at $\sqrt s=1.96$ TeV. The proton moves along the $+z$ axis. The transverse momentum of the electron is measured with the resolution $$\frac{\sigma(p_T)}{p_T}=\sqrt{\kappa^2+\frac{S^2}{p_T}},\qquad \kappa\simeq0.02,\quad S=0.126~\text{GeV}^{1/2}.$$ Everything else produced together with the $W$ gives the recoil vector $\boldsymbol{u}$. It equals $-R\,\boldsymbol{q}_T$ with $R=0.65$ plus Gaussian noise with the variance $\sigma_0^2+s^2q_T$ for each of the two components, $\sigma_0=4.4$ GeV, $s=0.87$ GeV$^{1/2}$. The missing momentum is defined as $\boldsymbol{p}_T^{\,\mathrm{miss}}=-\boldsymbol{p}_T^{\,\ell}-\boldsymbol{u}$. The quantities $R$, $\sigma_0$ and $s$ are known with an accuracy of 1 %. This model is close to the model of the CDF calorimeter from [\[2\]](#ref-2).
+
+1.  **The generator.** Simulate $q\bar q'\to W\to\ell\nu$ at leading order. Take the Breit--Wigner distribution with a mass-dependent width $$\frac{1}{(\hat s-m_W^2)^2+\hat s^2\,\Gamma_W^2/m_W^2} ,$$ the quark distributions from the file `pdf_ct10nlo.csv` (the CT10 set [\[3\]](#ref-3)) and the transverse momentum of the boson $$\frac{dN}{dq_T}\propto q_T\left(1+\frac{q_T^2}{a^2}\right)^{-b},\qquad q_T<50~\text{GeV}.$$ Find the parameters $a$ and $b$ by fitting the spectrum of $Z$ bosons measured by CDF [\[4\]](#ref-4): the table is in the file `cdf_z_pt.csv`, and the region $q_T<25$ GeV is sufficient. Test the generator: at $q_T=0$ and $\Gamma_W=0$ it must reproduce your formula for $dN/dp_T$.
+
+2.  **Sensitivity.** Plot the distributions in $p_T^{\ell}$ and $m_T$ at $q_T=0$, then switch on $q_T$, the width and the calorimeter. What smears each of the two edges most?
+
+3.  **Calibration.** The energy scale of the electrons in the data is shifted: all $p_T^{\ell}$ are multiplied by the same unknown factor. Find it from the file `z_events.csv` with the decays $Z\to e^+e^-$, using $m_Z=91.1879$ GeV and $\Gamma_Z=2.4955$ GeV [\[5\]](#ref-5). Refine $\kappa$ from the width of the peak. Correct the $W$ data. How does the missing momentum change?
+
+4.  **The measurement.** The file `w_events.csv` contains 60 000 events $W\to e\nu$ after selection; the selection criteria are given at the beginning of the file. The mass and the width of the $W$ in it differ from the tabulated ones. The background fraction is $(2.0\pm0.4)$ %, and its shape is given in the file `w_background.csv`. Prepare templates of $m_T$ for different $m_W$ and $\Gamma_W$ and find both quantities by the method of maximum likelihood. It is convenient to simulate one large sample and to change the mass and the width by weights. How much does the mass move if the width is taken from the Standard Model?
+
+5.  **A test of the method.** Perform at least 100 pseudo-experiments with a known mass. Is there a bias? Does the spread of the results agree with the error given by the fit?
+
+6.  **Systematics.** Find the shift of $m_W$ when the energy scale, $\kappa$, the recoil parameters and the background fraction are varied within their errors and when $a$ is changed by 10 %. Make a table. Which source dominates? How many events are needed for a statistical error of 10 MeV, and how accurately must the energy scale be known then?
+
+7.  (\*) Repeat the measurement with $p_T^{\ell}$ and with $p_T^{\,\mathrm{miss}}$. Which of the three distributions depends most on the $q_T$ spectrum? Determine $a$ from the distribution of $|\boldsymbol{u}|$ in the data themselves.
+
+8.  (\*) Replace CT10 by the NNPDF3.1 set (the file `pdf_nnpdf31.csv`) [\[6\]](#ref-6) or by a simple parametrization of your own. By how many megaelectronvolts does $m_W$ move, and why so little?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **1983.** The file `ua1_1983.csv` contains the events from Tables II and III of the UA1 paper. Simulate the $W$ at $\sqrt s=540$ GeV and find $m_W$ by the method of maximum likelihood with the error of each event. UA1 excluded event $B$ from the final analysis. Does it change the answer? Compare the result with $m_W=(81\pm5)$ GeV of UA1 and with $m_W=80^{+10}_{-6}$ GeV obtained from the four UA2 events [\[7\]](#ref-7).
+
+2.  **The mass from other measurements.** Express $m_W$ in terms of $\alpha$, $G_{\mathrm{F}}$ and $m_Z$ at tree level. Compare with experiment: $m_W=80.3625\pm0.0077$ GeV [\[5\]](#ref-5). Replace $\alpha$ by $\alpha(m_Z)=1/128.95$. What size and sign must the remaining correction have?
+
+3.  **The disagreement.** In 2022 CDF obtained $80.4335\pm0.0094$ GeV [\[8\]](#ref-8); in 2024 ATLAS obtained $80.3665\pm0.0159$ GeV [\[9\]](#ref-9) and CMS $80.3602\pm0.0099$ GeV [\[10\]](#ref-10). A fit of all other data in the Standard Model gives $80.357\pm0.006$ GeV [\[11\]](#ref-11). How many standard deviations separate CDF and CMS? Read the PDG review [\[12\]](#ref-12) and the report of the joint working group [\[2\]](#ref-2). What has been checked, what enters the world average, and what remains unknown? Compare the statistical error of CDF in the $W\to e\nu$ channel with your forecast for the same number of events.
+
+4.  (\*) Using the UA1 table, check whether the charges of the electrons and their directions agree with $V-A$.
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Why do the data contain events with $m_T>m_W$?
+
+2.  There can also be three neutrinos, as in the decay $W\to\tau\nu$ followed by $\tau\to e\nu\bar\nu$. Where do such events appear in the $m_T$ plot?
+
+3.  Why does one rely more on $p_T^{\ell}$ at the Large Hadron Collider although the edge of $m_T$ is more stable?
+
+4.  What are the $Z$ decays needed for if the mass of the $W$ is measured?
+
+## References
+
+[1]{#ref-1} Arnison, G. et al. (UA1 Collaboration), *Experimental observation of isolated large transverse energy electrons with associated missing energy at $\sqrt{s}=540$ GeV*, Physics Letters B **122** 103–116 (1983) <https://ufn.ru/ufn83/ufn83_11/Russian/r8311e.pdf>\
+[2]{#ref-2} Amoroso, S. et al. (LHC–TeV MW Working Group), *Compatibility and combination of world $W$-boson mass measurements*, European Physical Journal C **84** 451 (2024) <https://arxiv.org/abs/2308.09417>\
+[3]{#ref-3} Lai, H.-L., Guzzi, M., Huston, J. et al., *New parton distributions for collider physics*, Physical Review D **82** 074024 (2010) <https://arxiv.org/abs/1007.2241>\
+[4]{#ref-4} Aaltonen, T. et al. (CDF Collaboration), *Transverse momentum cross section of $e^+e^-$ pairs in the $Z$-boson region from $p\bar p$ collisions at $\sqrt{s}=1.96$ TeV*, Physical Review D **86** 052010 (2012) <https://arxiv.org/abs/1207.7138>\
+[5]{#ref-5} Takahashi, F. et al., *Review of Particle Physics*, International Journal of Modern Physics A **41** 2630011 (2026) <https://pdg.lbl.gov/2026/>\
+[6]{#ref-6} Ball, R. D. et al. (NNPDF Collaboration), *Parton distributions from high-precision collider data*, European Physical Journal C **77** 663 (2017) <https://arxiv.org/abs/1706.00428>\
+[7]{#ref-7} Banner, M. et al. (UA2 Collaboration), *Observation of single isolated electrons of high transverse momentum in events with missing transverse energy at the CERN $\bar pp$ collider*, Physics Letters B **122** 476–485 (1983) <https://doi.org/10.1016/0370-2693(83)91605-2>\
+[8]{#ref-8} Aaltonen, T. et al. (CDF Collaboration), *High-precision measurement of the $W$ boson mass with the CDF II detector*, Science **376** 170–176 (2022) <https://publikationen.bibliothek.kit.edu/1000145739>\
+[9]{#ref-9} Aad, G. et al. (ATLAS Collaboration), *Measurement of the $W$-boson mass and width with the ATLAS detector using proton–proton collisions at $\sqrt{s}=7$ TeV*, European Physical Journal C **84** 1309 (2024) <https://arxiv.org/abs/2403.15085>\
+[10]{#ref-10} Chekhovsky, V. et al. (CMS Collaboration), *High-precision measurement of the $W$ boson mass with the CMS experiment*, Nature **652** 321–327 (2026) <https://arxiv.org/abs/2412.13872>\
+[11]{#ref-11} de Blas, J., Dittmaier, S., Kogler, R., *Electroweak Model and Constraints on New Physics* (2026) <https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf>\
+[12]{#ref-12} Grünewald, M., Gurtu, A., Kretzschmar, J., *Mass and Width of the $W$ Boson*, Review of Particle Physics (2026) <https://pdg.lbl.gov/2026/reviews/rpp2026-rev-w-mass.pdf>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a class="lecture-action-primary" href="../../assets/qft-exams/w-transverse-mass-data.zip" download>Data and pseudo-data: W and Z (ZIP)</a><a href="../../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="higgs-vortex.html"><span>← Previous</span>The Higgs vortex</a><a class="qft-exam-next" href="vacuum-stability.html"><span>Next →</span>Is our vacuum stable?</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#spring">← All projects</a></p>
+</article>
+```

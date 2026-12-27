@@ -1,0 +1,80 @@
+---
+pagetitle: "The horizon of the gamma-ray Universe — Examination projects"
+lang: en-US
+description: "The horizon of the gamma-ray Universe: examination projects — spring."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#spring">Spring</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Spring · project 23 of 30</span>
+    <h1>The horizon of the gamma-ray Universe</h1>
+  </header>
+```
+
+::: {.qft-exam-body}
+Telescopes see galaxies billions of light years away. In gamma rays with an energy of $10^{15}$ eV not even the nearest ones are visible: the empty space between galaxies is filled with light, and two photons create an electron--positron pair. The book contains the problem "The opaque Universe", where the mean free path on the cosmic microwave background is found. Let us go further. How far can one see at each energy? What absorbs photons with energies around 1 TeV? Why do photons with energies above $10^{15}$ eV reach us after all?
+
+We use units $\hbar=c=1$. The energy of the gamma ray is $E$, that of the background photon $\epsilon$, and the angle between their momenta $\psi$.
+
+## Theory {#theory .unnumbered}
+
+1.  **Threshold.** Show that $s=2E\epsilon(1-\cos\psi)$ and find the threshold of the reaction $\gamma\gamma\to e^+e^-$. Compute the threshold energy $E$ for $\epsilon=1$ eV and for the mean photon of the cosmic microwave background.
+
+2.  **Cross section.** Draw the diagrams and obtain the total cross section from the annihilation $e^+e^-\to\gamma\gamma$ by crossing symmetry: $$\sigma(s)=\frac{2\pi\alpha^2}{s}\left[(3-\beta^4)\ln\frac{1+\beta}{1-\beta}-2\beta(2-\beta^2)\right],\qquad \beta=\sqrt{1-\frac{4m_e^2}{s}} .$$ Check the behavior near threshold and for $s\gg m_e^2$. At which $s$ is the cross section largest? Compare it with the Thomson cross section. Which background absorbs a gamma ray of 1 TeV best?
+
+3.  **Mean free path.** The background is isotropic, with $n(\epsilon)\,d\epsilon$ photons per unit volume. Explain the factor $1-\cos\psi$ and obtain $$\frac{1}{\lambda(E)}=\int d\epsilon\,n(\epsilon)\,\frac{1}{8E^2\epsilon^2}\int_{4m_e^2}^{4E\epsilon}ds\,s\,\sigma(s) .$$
+
+4.  **The expansion of the Universe.** A photon that reaches us with energy $E$ had the energy $E(1+z)$ at redshift $z$. Show that the optical depth to the source is $$\tau(E,z_s)=\int_0^{z_s}\frac{dz}{(1+z)H(z)}\,\frac{1}{\lambda\left(E(1+z),z\right)},\qquad H(z)=H_0\sqrt{\Omega_m(1+z)^3+\Omega_\Lambda} .$$ What fraction of the photons reaches us? We call the energy at which $\tau=1$ the horizon.
+
+## Calculation {#calculation .unnumbered}
+
+1.  **The cosmic microwave background.** Plot $\lambda(E)$ for a Planck spectrum with $T=2.7255$ K from 50 TeV to 100 PeV. Compare with the problem in the book. Where is the mean free path shortest, and what is it equal to? Why does it grow again at high energies?
+
+2.  **The light of galaxies.** The file `ebl_franceschini2008.csv` contains the density of background photons from stars and dust for $z$ from 0 to 2 [\[1\]](#ref-1). The densities are given in physical (not comoving) volume. Plot this background next to the cosmic microwave one. Compute $\lambda(E)$ at $z=0$ and $\tau(E,z)$ with $H_0=70$ km/s/Mpc, $\Omega_m=0.3$, $\Omega_\Lambda=0.7$.
+
+3.  **A check.** The authors of the model published their own table of $\tau(E,z)$; it is in the file `tau_franceschini2008.csv`. How accurately have you reproduced it? Check the convergence in the grids.
+
+4.  **The horizon.** Plot the curve $\tau(E,z)=1$ for $z$ from $10^{-4}$ to 2. At what distances does the cosmic microwave background become dominant?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **Blazars.** The file `horizon_dominguez2013.csv` gives the measured horizon energies for nine blazars [\[2\]](#ref-2). Put them on your curve and compute $\chi^2$. Introduce a common factor for the density of the background and find it from the data. Is there room for unknown sources of light?
+
+2.  **The brightest gamma-ray burst.** From GRB 221009A ($z=0.151$) the LHAASO observatory saw photons with energies around 10 TeV [\[3\]](#ref-3). What fraction of such photons reaches us? The measured spectrum is in the file `grb221009a.csv`. Reconstruct the spectrum at the source. Is there anything strange in it? How many events are behind this conclusion?
+
+3.  **Photons with energies above $10^{15}$ eV.** LHAASO saw a photon with an energy of $1.12\pm0.09$ PeV from the Crab Nebula, which is 2 kpc away [\[4\]](#ref-4), and eight photons with energies from 1.08 to 2.48 PeV from a region in Cygnus, 1.4 kpc away [\[5\]](#ref-5). What fraction of such photons survives? Can they be seen from another galaxy?
+
+4.  (\*) **Protons.** Find the threshold of the reaction $p\gamma\to p\pi^0$ on a photon of the cosmic microwave background. The Pierre Auger Observatory sees a cutoff of the cosmic-ray spectrum at $(46\pm3\pm6)\cdot10^{18}$ eV [\[6\]](#ref-6). Why does the cutoff lie below the threshold on the mean photon? Which photons are responsible for this?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Can a single photon in empty space turn into a pair if its energy is enormous?
+
+2.  Why is the Universe transparent to visible light although the number of background photons is the same?
+
+3.  Where does the energy of the absorbed gamma rays go? What will a telescope see at lower energies?
+
+4.  Is there a horizon for neutrinos? On what could they be absorbed?
+
+5.  Why is the edge of the horizon blurred?
+
+## References
+
+[1]{#ref-1} Franceschini, A., Rodighiero, G., Vaccari, M., *Extragalactic optical-infrared background radiation, its time evolution and the cosmic photon-photon opacity*, Astronomy and Astrophysics **487** 837–852 (2008) <https://arxiv.org/abs/0805.1841>\
+[2]{#ref-2} Domínguez, A., Finke, J. D., Prada, F. et al., *Detection of the cosmic gamma-ray horizon from multiwavelength observations of blazars*, The Astrophysical Journal **770** 77 (2013) <https://arxiv.org/abs/1305.2162>\
+[3]{#ref-3} Cao, Zhen, Aharonian, F., An, Q. et al., *Very high energy gamma-ray emission beyond 10 TeV from GRB 221009A*, Science Advances **9** eadj2778 (2023) <https://arxiv.org/abs/2310.08845>\
+[4]{#ref-4} Cao, Zhen, Aharonian, F. et al., *Peta-electron volt gamma-ray emission from the Crab Nebula*, Science **373** 425–430 (2021) <https://arxiv.org/abs/2111.06545>\
+[5]{#ref-5} Cao, Zhen, Aharonian, F. et al., *An ultrahigh-energy $\gamma$-ray bubble powered by a super PeVatron*, Science Bulletin **69** 449–457 (2024) <https://arxiv.org/abs/2310.10100>\
+[6]{#ref-6} Aab, A. et al., *Features of the energy spectrum of cosmic rays above $2.5\times10^{18}$ eV using the Pierre Auger Observatory*, Physical Review Letters **125** 121106 (2020) <https://arxiv.org/abs/2008.06488>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a class="lecture-action-primary" href="../../assets/qft-exams/gamma-horizon-data.zip" download>Data: background light, blazars, GRB 221009A (ZIP)</a><a href="../../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="lattice-confinement.html"><span>← Previous</span>Confinement on a laptop</a><a class="qft-exam-next" href="cevns.html"><span>Next →</span>A neutrino pushes the whole nucleus</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#spring">← All projects</a></p>
+</article>
+```

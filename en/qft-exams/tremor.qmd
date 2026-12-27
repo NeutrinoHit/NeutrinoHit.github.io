@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 7 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 9 of 30</span>
     <h1>Relativistic tremor and pressure</h1>
     <p class="course-toc-meta">Topic: Relativistic quantum mechanics</p>
   </header>
@@ -17,12 +17,13 @@ toc: false
 
 ::: {.qft-exam-body}
 1.  Let the state of a free electron at $t=0$ be given by $$\psi(0,\boldsymbol{x}) = \frac{1}{(2\pi d^2)^{3/4}}e^{-\frac{\boldsymbol{x}^2}{4d^2}}
+        \frac{1}{\sqrt{2}}
         \begin{pmatrix}
              1 \\
              0 \\
-             0 \\
+             1 \\
              0
-        \end{pmatrix}.$$ Find $\psi(t,\boldsymbol{x})$ for $t>0$.
+        \end{pmatrix}.$$ Take the matrices $\boldsymbol{\alpha}$ in the Dirac representation. Find $\psi(t,\boldsymbol{x})$ for $t>0$.
 
 2.  Obtain an analytic expression for the mean current as an integral over the 3-momentum: $$\boldsymbol{J}=\int d^3x \psi^\dagger(x)\,\boldsymbol{\alpha}\,\psi(x).$$
 
@@ -30,9 +31,11 @@ toc: false
 
 4.  Does the tremor of the current last forever?
 
-5.  Compute the pressure $P$ of the field and make an animation of $P(t)$.
+5.  Repeat the calculation for the spinor $(1,0,0,0)^T$. Why is $\boldsymbol{J}(t)=0$ at all $t$ now?
 
-6.  Explain the results.
+6.  Compute the pressure $P$ of the field and make an animation of $P(t)$.
+
+7.  Explain the results.
 
 :::
 

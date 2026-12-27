@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#autumn">Осень</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Осень · проект 7 из 20</span>
+    <span class="course-tile-status is-ready">Осень · проект 9 из 30</span>
     <h1>Релятивистский тремор и давление</h1>
     <p class="course-toc-meta">Тема: Релятивистская квантовая механика</p>
   </header>
@@ -17,12 +17,13 @@ toc: false
 
 ::: {.qft-exam-body}
 1.  Пусть при $t=0$ состояние свободного электрона задаётся функцией $$\psi(0,\boldsymbol{x}) = \frac{1}{(2\pi d^2)^{3/4}}e^{-\frac{\boldsymbol{x}^2}{4d^2}}
+        \frac{1}{\sqrt{2}}
         \begin{pmatrix}
              1 \\
              0 \\
-             0 \\
+             1 \\
              0
-        \end{pmatrix}.$$ Найдите $\psi(t,\boldsymbol{x})$ при $t>0$.
+        \end{pmatrix}.$$ Матрицы $\boldsymbol{\alpha}$ возьмите в представлении Дирака. Найдите $\psi(t,\boldsymbol{x})$ при $t>0$.
 
 2.  Получите аналитическое выражение для среднего тока в виде интеграла по 3-импульсу: $$\boldsymbol{J}=\int d^3x \psi^\dagger(x)\,\boldsymbol{\alpha}\,\psi(x)$$
 
@@ -30,9 +31,11 @@ toc: false
 
 4.  Вечен ли тремор тока?
 
-5.  Вычислите давление $P$ поля и создайте анимацию для $P(t)$.
+5.  Повторите расчёт для спинора $(1,0,0,0)^T$. Почему теперь $\boldsymbol{J}(t)=0$ при всех $t$?
 
-6.  Объясните полученные результаты.
+6.  Вычислите давление $P$ поля и создайте анимацию для $P(t)$.
+
+7.  Объясните полученные результаты.
 
 :::
 

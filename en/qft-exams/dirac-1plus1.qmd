@@ -9,27 +9,83 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 6 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 8 of 30</span>
     <h1>The Dirac equation in 1+1 dimensions</h1>
     <p class="course-toc-meta">Topic: Relativistic quantum mechanics</p>
   </header>
 ```
 
 ::: {.qft-exam-body}
-Consider the Dirac equation in one space and one time dimension.
+Consider the Dirac equation in one space and one time dimension. Massless waves run to the left and to the right at the speed of light and do not notice each other. The mass term couples them. How do two waves, each moving at the speed of light, make a particle that can stand still? And where can this be seen in the laboratory?
+
+We use units $\hbar=c=1$.
+
+## Theory {#theory .unnumbered}
 
 1.  Find an explicit form of the $\gamma^\mu$ matrices satisfying $$\gamma^\mu\gamma^\nu+\gamma^\nu\gamma^\mu=2g^{\mu\nu}.$$
 
-2.  Find $\gamma^5$.
+2.  Find $\gamma^5$. Show that $\gamma^5$ coincides with the velocity matrix $\alpha=\gamma^0\gamma^1$. What are the eigenvalues of the velocity?
 
 3.  Assuming that the fermion is massless, show that one obtains two independent equations of motion, for particles moving to the left and to the right.
 
-4.  Show that the currents are conserved: $$\partial_\mu\left(\overline{\psi}\gamma^\mu\left(\frac{1-\gamma^5}{2}\right)\psi\right)=0, \quad
-    \partial_\mu\left(\overline{\psi}\gamma^\mu\left(\frac{1+\gamma^5}{2}\right)\psi\right)=0.$$
+4.  Show that for $m=0$ the currents are conserved: $$\partial_\mu\left(\overline{\psi}\gamma^\mu\left(\frac{1-\gamma^5}{2}\right)\psi\right)=0, \quad
+    \partial_\mu\left(\overline{\psi}\gamma^\mu\left(\frac{1+\gamma^5}{2}\right)\psi\right)=0.$$ What changes for $m\ne0$? Find $\partial_\mu\left(\overline{\psi}\gamma^\mu\gamma^5\psi\right)$.
 
-5.  Switch on an electric field $A^1$ that is constant in space and varies slowly in time. Find the Hamiltonian and its eigenvalues, assuming that the $x$ axis has a finite length $L$ and imposing periodic boundary conditions. Plot the energy spectrum for left- and right-handed fermions.
+5.  **Mass as a coupling of chiralities.** Let the particle be purely right-handed at the initial time: $\psi(0,x)=\varphi(x)\,\chi_R$, $\gamma^5\chi_R=\chi_R$. Show that the mean chirality is $$\langle\gamma^5\rangle(t)=\int\frac{dp}{2\pi}\,|\widetilde\varphi(p)|^2\,\frac{p^2+m^2\cos 2E_pt}{E_p^2},\qquad E_p=\sqrt{p^2+m^2},$$ and that the velocity of the center of the packet is $d\langle x\rangle/dt=\langle\gamma^5\rangle$. Why do the oscillations die out? With what velocity does the packet move afterwards?
 
-6.  What happens to the energy spectrum if $A^1$ is slowly changed by $$\Delta A^1 = \frac{2\pi}{eL}?$$
+6.  **A mass layer.** A massless particle hits a layer of thickness $a$ inside which its mass equals $m$. Outside, the reflected wave must be left-handed. Match the solutions and find the reflection coefficient $R(E)$ for $E<m$ and $E>m$. What is $R$ as $E\to0$? At what energies is the layer transparent?
+
+7.  Replace the mass layer by an arbitrary potential $V(x)$ and keep $m=0$. Solve the equation exactly and show that there is no reflection for any $V(x)$. Compare with the project "The Klein paradox": what does the mass change there?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Build a lattice scheme: in a step $\Delta t=\Delta x$ the component $\psi_R$ moves one site to the right and $\psi_L$ one site to the left, while the mass term rotates the pair $(\psi_R,\psi_L)$ by the angle $m\Delta t$. The particle always moves at the speed of light and at each step turns around with the amplitude $-im\Delta t$. Compare the result with the exact solution in the momentum representation. Check the norm and the order of convergence.
+
+2.  Plot $\langle\gamma^5\rangle(t)$ and $\langle x\rangle(t)$ for different ratios of the width of the packet to the Compton wavelength $1/m$.
+
+3.  Scatter a packet on a mass layer and on a potential $V(x)$ with $m=0$. Compare the reflected fraction with the formula for $R(E)$ averaged over the packet.
+
+4.  (\*) Start the scheme from a single site. The sum over all broken paths leading from the right-moving wave to the left-moving one must give $-\frac{im}{2}J_0\left(m\sqrt{t^2-x^2}\right)$. Prove this and check it numerically.
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **A single ion in a trap.** In the experiment [\[1\]](#ref-1) the Dirac equation in $1+1$ dimensions was simulated with a $^{40}$Ca$^+$ ion. The initial state is a Gaussian packet $\varphi(x)\propto e^{-x^2/4\Delta^2}$ with zero mean momentum and definite chirality. The "speed of light" is $0.052\,\Delta$/$\mu$s, and the Compton wavelength $\lambda_C=1/m$ took the values $5.4\,\Delta$, $2.5\,\Delta$, $1.2\,\Delta$, $0.6\,\Delta$. Compute $\langle x\rangle(t)$ for these masses at $t\le150$ $\mu$s and describe the curves by the function $at+R_{ZB}\sin\omega_{ZB}t$, as was done in the paper. The authors concluded that $\omega_{ZB}\approx2mc^2/\hbar$. For which masses is this true?
+
+2.  **A carbon nanotube.** Electrons in graphene obey the massless Dirac equation with the velocity $v\simeq1\cdot10^6$ m/s instead of the speed of light [\[2\]](#ref-2). In a semiconducting tube of diameter $d$ the momentum transverse to the axis can take the values $\frac{2}{3d},\,\frac{4}{3d},\dots$ (in units of $\hbar$). Show that the motion along the axis is described by the Dirac equation in $1+1$ with a mass, and compute the separations $E_{11}$ and $E_{22}$ between the branches with $E>0$ and $E<0$ for the two smallest masses. What ratio $E_{22}/E_{11}$ does the theory predict?
+
+    Compare with the measured transition energies in suspended tubes [\[3\]](#ref-3):
+
+    ::: center
+       $(n,m)$    $d$, nm   $E_{11}$, eV   $E_{22}$, eV
+      ---------- --------- -------------- --------------
+       $(11,3)$    1.000       1.060          1.593
+       $(10,5)$    1.036       1.011          1.601
+       $(9,7)$     1.088       0.964          1.588
+       $(10,6)$    1.096       0.929          1.651
+       $(9,8)$     1.153       0.904          1.550
+       $(13,3)$    1.153       0.865          1.640
+       $(12,5)$    1.185       0.860          1.566
+    :::
+
+    The diameter is computed from the formula $d=\frac{\sqrt3\,a_{CC}}{\pi}\sqrt{n^2+nm+m^2}$, $a_{CC}=0.142$ nm. What does the free Dirac equation describe correctly, and what does it not? Which interaction is missing in it?
+
+3.  (\*) Divide the tubes into two groups according to the remainder of $n-m$ modulo $3$. What do you see?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  The eigenvalues of the velocity are $\pm1$. Why can a massive particle be at rest?
+
+2.  The mass layer has become twice as thick. How does the transmitted wave change at $E=0$ and $ma\gg1$?
+
+3.  Why can a smooth potential not turn a massless particle around in $1+1$ dimensions, while a mass term can?
+
+4.  Can one prepare a packet whose chirality does not oscillate?
+
+## References
+
+[1]{#ref-1} Gerritsma, R., Kirchmair, G., Zähringer, F. et al., *Quantum simulation of the Dirac equation*, Nature **463** 68–71 (2010) <https://arxiv.org/abs/0909.0674>\
+[2]{#ref-2} Castro Neto, A. H., Guinea, F., Peres, N. M. R. et al., *The electronic properties of graphene*, Reviews of Modern Physics **81** 109–162 (2009) <https://arxiv.org/abs/0709.1163>\
+[3]{#ref-3} Lefebvre, J., Fraser, J. M., Homma, Y. et al., *Photoluminescence from single-walled carbon nanotubes: a comparison between suspended and micelle-encapsulated nanotubes*, Applied Physics A **78** 1107–1110 (2004) <https://arxiv.org/abs/cond-mat/0308359>
 
 :::
 

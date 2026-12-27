@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 17 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 26 of 30</span>
     <h1>The tachyon</h1>
     <p class="course-toc-meta">Topic: Causality and dispersion</p>
   </header>
@@ -36,7 +36,7 @@ A tachyon is a hypothetical particle that moves faster than light. This is often
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="diffraction.html"><span>← Previous</span>Diffraction by an aperture</a><a class="qft-exam-next" href="berry-phase.html"><span>Next →</span>The Berry phase</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="attraction.html"><span>← Previous</span>Why charges attract</a><a class="qft-exam-next" href="relativistic-train.html"><span>Next →</span>What a relativistic train looks like</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
 </article>
 ```

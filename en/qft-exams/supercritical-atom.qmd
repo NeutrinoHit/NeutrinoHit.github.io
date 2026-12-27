@@ -1,0 +1,79 @@
+---
+pagetitle: "An atom with Z>137 — Examination projects"
+lang: en-US
+description: "An atom with Z>137: examination projects — autumn."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Autumn · project 11 of 30</span>
+    <h1>An atom with \(Z&gt;137\)</h1>
+    <p class="course-toc-meta">Topic: Strong external fields</p>
+  </header>
+```
+
+::: {.qft-exam-body}
+The book gives the ground-state energy of a hydrogen-like atom, $E=m\sqrt{1-(Z\alpha)^2}$. For $Z>137$ the root becomes imaginary. Does this mean that such atoms do not exist? The nucleus has a finite size, and this changes the answer. But at a still larger charge something more serious happens: the level reaches the energy $-m$, and the empty atom creates positrons.
+
+## Theory {#theory .unnumbered}
+
+1.  Find the charge of a point nucleus at which the formula for $1s$ loses its meaning in the Klein -- Fock -- Gordon equation and in the Dirac equation. What is the energy of the level at that point?
+
+2.  Consider the radial equations as $r\to0$ for the field $-Z\alpha/r$. How do the solutions behave for $Z\alpha<|\kappa|$ and for $Z\alpha>|\kappa|$? Compare with the fall to the center in the potential $-\beta/r^2$.
+
+3.  Replace the point nucleus by a uniformly charged ball of radius $R$. Write the potential inside. Why does a solution now exist for any $Z$?
+
+4.  Show that at $E=-m$ the wave function of the bound state falls off as $\exp(-\sqrt{8Z\alpha mr})$. Why does the electron not escape to infinity although the binding energy equals $2m$?
+
+5.  (\*) At $E=-m$ the outer solution is expressed in terms of the Macdonald function of imaginary index [\[1\]](#ref-1). Obtain it and the condition for the critical charge.
+
+## Calculation {#calculation .unnumbered}
+
+1.  Solve the radial Dirac equations numerically: outward from the center and inward from infinity, with matching at the edge of the nucleus. Check the limit of a point nucleus at $Z=92$ and the convergence.
+
+2.  Take $R=r_0A^{1/3}$, $A=2.5Z$, $r_0=1.2$ fm. Plot the energies of $1s_{1/2}$ and $2p_{1/2}$ as functions of $Z$. At which $Z$ is the $1s$ energy equal to zero? Find the critical charges $Z_c$ at which the levels reach $-m$.
+
+3.  How sensitive is $Z_c$ to $r_0$ and to the charge distribution? Check yourself against Table I of [\[1\]](#ref-1), where the radius is fixed at 8, 10 and 12 fm.
+
+4.  Plot the electron density for $Z=92$, 137 and 169. How does the size of the atom change?
+
+5.  (\*) For $Z>Z_c$ the level becomes a resonance among the states with $E<-m$. Find its position and width by complex scaling or from the scattering phase. Check yourself against Table I of [\[2\]](#ref-2). What are the kinetic energy of the positron and the creation time at $Z=184$?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **Uranium.** The shift of the $1s$ level in the U$^{91+}$ ion relative to the Dirac formula for a point nucleus has been measured: $460.2\pm4.6$ eV [\[3\]](#ref-3). What fraction of the binding energy is it? What part of the shift comes from the size of the nucleus if the root-mean-square charge radius is $5.857$ fm?
+
+2.  **Collisions of heavy nuclei.** Two uranium nuclei create for a short time the field of a charge $Z=184$. Estimate the distance at which the $1s$ level reaches $-m$, taking the spherically symmetric part of the field of two point nuclei, and compare with $32.6$ fm [\[4\]](#ref-4). What energy is needed to bring the nuclei so close? Compare the time the nuclei spend at smaller distances with the time of positron creation. The narrow lines reported by early experiments were not confirmed by the APEX setup [\[5\]](#ref-5). What can be concluded about spontaneous pair creation?
+
+3.  **Graphene.** Electrons in graphene obey the massless two-dimensional Dirac equation with the velocity $v_F\approx10^6$ m/s instead of $c$, and the critical charge is of order one. Solve the problem for $V=-\hbar v_F\beta/r$ at $r>r_0=1$ nm and a constant $V$ inside. Find the threshold in $\beta$ and the energy of the lowest resonance for $Z/Z_c=1.4$, 1.8 and 2.2. Compare with the observation for clusters of three, four and five calcium dimers [\[6\]](#ref-6): the resonance appears, moves down and ends up no more than $0.05$ eV below the Dirac point. How were the values of $Z/Z_c$ obtained in the paper, and is this comparison independent? Check whether the charge per dimer is constant.
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Energy conservation: where does $2m$ for the creation of a pair come from?
+
+2.  How many positrons does a bare nucleus emit if its charge is slightly above critical? Why does the process stop?
+
+3.  What happens if the $1s$ level was filled before it reached $-m$?
+
+4.  Why is there no energy cost $2m$ in graphene, but there is still a threshold in the charge?
+
+## References
+
+[1]{#ref-1} Зельдович, Я. Б., Попов, В. С., *Электронная структура сверхтяжелых атомов*, Успехи физических наук **105** 403–440 (1971) <https://ufn.ru/ru/articles/1971/11/b/>\
+[2]{#ref-2} Godunov, S. I., Machet, B., Vysotsky, M. I., *Resonances in positron scattering on a supercritical nucleus and spontaneous production of $e^+e^-$ pairs*, European Physical Journal C **77** 782 (2017) <https://arxiv.org/abs/1707.07497>\
+[3]{#ref-3} Yerokhin, V. A., Shabaev, V. M., *Lamb shift of $n=1$ and $n=2$ states of hydrogen-like atoms, $1\le Z\le110$*, Journal of Physical and Chemical Reference Data **44** 033103 (2015) <https://arxiv.org/abs/1506.01885>\
+[4]{#ref-4} Maltsev, I. A., Shabaev, V. M., Popov, R. V. et al., *How to observe the vacuum decay in low-energy heavy-ion collisions*, Physical Review Letters **123** 113401 (2019) <https://arxiv.org/abs/1903.08546>\
+[5]{#ref-5} Ahmad, I., Austin, S. M., Back, B. B. et al., *Positron-electron pairs produced in heavy-ion collisions*, Physical Review C **60** 064601 (1999) <https://www.osti.gov/biblio/20218005>\
+[6]{#ref-6} Wang, Y., Wong, D., Shytov, A. V. et al., *Observing atomic collapse resonances in artificial nuclei on graphene*, Science **340** 734–737 (2013) <https://arxiv.org/abs/1510.02890>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="dirac-matrices.html"><span>← Previous</span>The Dirac \(\gamma\) matrices</a><a class="qft-exam-next" href="volkov-electron.html"><span>Next →</span>An electron in a laser wave</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
+</article>
+```

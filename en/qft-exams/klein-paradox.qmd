@@ -9,7 +9,7 @@ toc: false
 <article class="course-page qft-exam-page">
   <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
   <header class="course-page-head">
-    <span class="course-tile-status is-ready">Autumn · project 5 of 20</span>
+    <span class="course-tile-status is-ready">Autumn · project 7 of 30</span>
     <h1>The Klein paradox</h1>
     <p class="course-toc-meta">Topic: Relativistic quantum mechanics</p>
   </header>
@@ -39,12 +39,12 @@ We consider the one-dimensional scattering of a fermion of mass $m$ on the poten
 
 3.  **Boundary conditions**
 
-    Write the full solution as $$\psi_I = \psi_{\text{in}} + R\,\psi_{\text{ref}}, \qquad
-    \psi_{II}=T\,\psi_{\text{tr}},$$ and impose continuity of the wave function at $x=0$.
+    Write the full solution as $$\psi_I = \psi_{\text{in}} + r\,\psi_{\text{ref}}, \qquad
+    \psi_{II}=t\,\psi_{\text{tr}},$$ and impose continuity of the wave function at $x=0$.
 
-    1.  Find the reflection coefficient $R$ and the transmission coefficient $T$.
+    1.  Find the reflection amplitude $r$ and the transmission amplitude $t$.
 
-    2.  Check that $R+T\neq1$ with the naive definition of probability.
+    2.  Check that $|r|^2+|t|^2\neq1$. Why can this sum not be taken as the total probability?
 
 4.  **Current density**
 
@@ -54,9 +54,9 @@ We consider the one-dimensional scattering of a fermion of mass $m$ on the poten
 
     1.  Compute the current for the incident, reflected and transmitted waves.
 
-    2.  Show that current conservation, $$j_{\text{in}}=j_{\text{ref}}+j_{\text{tr}},$$ holds *exactly*.
+    2.  Show that current conservation, $$j_{\text{in}}+j_{\text{ref}}=j_{\text{tr}},$$ holds *exactly*. What is the sign of $j_{\text{ref}}$?
 
-    3.  Explain why $|R|>1$ is nevertheless possible.
+    3.  For which sign of $j_{\text{tr}}$ does one get $|r|>1$?
 
 5.  **Group velocity and interpretation**
 
@@ -65,6 +65,8 @@ We consider the one-dimensional scattering of a fermion of mass $m$ on the poten
     2.  Show that the sign of the group velocity coincides with the sign of the current.
 
     3.  Explain why the solution in the region $x>0$ corresponds to states with negative energy relative to the local vacuum.
+
+    4.  For $E<V_0-m$ there are two waves in region II, with $k_2>0$ and with $k_2<0$. Which of them moves away from the step? Find $|r|^2$ for both choices. In which case is the reflected current larger than the incident one?
 
 6.  **Physical interpretation**
 
@@ -78,7 +80,7 @@ We consider the one-dimensional scattering of a fermion of mass $m$ on the poten
 
     Using `python`:
 
-    1.  Plot $R(E)$ and $T(E)$ for different values of $V_0$.
+    1.  Plot $R=|j_{\text{ref}}|/j_{\text{in}}$ and $T=j_{\text{tr}}/j_{\text{in}}$ as functions of $E$ for different values of $V_0$.
 
     2.  Mark the region $E<V_0-m$.
 
@@ -104,7 +106,7 @@ We consider the one-dimensional scattering of a fermion of mass $m$ on the poten
 
 ```{=html}
   <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
-  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="resonances.html"><span>← Previous</span>Resonances and quasi-bound states</a><a class="qft-exam-next" href="dirac-1plus1.html"><span>Next →</span>The Dirac equation in 1+1 dimensions</a></nav>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="atom-in-d-dimensions.html"><span>← Previous</span>An atom in another dimension</a><a class="qft-exam-next" href="dirac-1plus1.html"><span>Next →</span>The Dirac equation in 1+1 dimensions</a></nav>
   <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
 </article>
 ```

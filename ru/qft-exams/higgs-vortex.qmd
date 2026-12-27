@@ -1,0 +1,86 @@
+---
+pagetitle: "Вихрь Хиггса — Экзаменационные проекты"
+lang: ru-RU
+description: "Вихрь Хиггса: экзаменационные проекты — весна."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Курсы лекций</a><span>›</span><a href="../qft-exams.html">Экзаменационные проекты</a><span>›</span><a href="../qft-exams.html#spring">Весна</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Весна · проект 26 из 30</span>
+    <h1>Вихрь Хиггса</h1>
+  </header>
+```
+
+::: {.qft-exam-body}
+Сверхпроводник выталкивает магнитное поле. Если поле сильное, оно всё же входит внутрь, но тонкими нитями, и каждая несёт один и тот же поток. Те же уравнения описывают космические струны, которые могли остаться после фазовых переходов в ранней Вселенной [\[1\]](#ref-1). В книге есть задача «Вихрь Хиггса», где найден поток такой нити. Пойдём дальше: решим уравнения вихря, найдём его энергию и узнаем, притягиваются вихри или отталкиваются.
+
+Рассмотрим лагранжиан, где $D_\mu=\partial_\mu-ieA_\mu$, $$\mathcal L=-\frac14F_{\mu\nu}F^{\mu\nu}+|D_\mu\phi|^2-\lambda\left(|\phi|^2-v^2\right)^2 ,$$ и вихрь с числом оборотов фазы $n>0$, который не зависит от $t$ и $z$: $$\phi=vf(r)e^{in\theta},\qquad A_\theta=\frac{n}{er}\,a(r),\qquad f(0)=a(0)=0,\quad f(\infty)=a(\infty)=1 .$$
+
+## Теоретическая часть {#теоретическая-часть .unnumbered}
+
+1.  **Массы и поток.** Найдите массы $m_H$ и $m_A$. Покажите, что магнитный поток вихря равен $2\pi n/e$. Почему число $n$ целое и почему вихрь не может исчезнуть?
+
+2.  **Уравнения.** Запишите энергию на единицу длины $E$ через $f$ и $a$ и получите уравнения для профилей. Перейдите к переменной $\rho=evr$ и покажите, что $E=2\pi v^2\,\varepsilon_n(m_H/m_A)$. Как ведут себя $f$ и $a$ при малых и при больших $r$?
+
+3.  **Граница Богомольного.** Пусть $\lambda=e^2/2$. Чему равно отношение масс? Запишите плотность энергии как сумму двух полных квадратов и полной производной. Докажите, что $E\ge2\pi v^2n$. Какие уравнения первого порядка дают равенство?
+
+4.  **Проверка сжатием.** Замените $f(r)\to f(kr)$, $a(r)\to a(kr)$ и покажите, что в вихре энергия магнитного поля равна энергии потенциала $\lambda(|\phi|^2-v^2)^2$.
+
+## Расчёт {#расчёт .unnumbered}
+
+1.  **Профили.** Решите уравнения численно для $n=1$ и $m_H/m_A=0.3$, 1, 3. Постройте $f$, $a$ и магнитное поле. Чем определяются размеры сердцевины вихря и области, где есть поле?
+
+2.  **Проверки.** При $\lambda=e^2/2$ получите $\varepsilon_1=1$ и $\varepsilon_2=2$. Проверьте равенство магнитной и потенциальной энергий при других $\lambda$. Покажите, что ответ не зависит от сетки и радиуса обрезания.
+
+3.  **Энергия.** Вычислите $\varepsilon_1$ и $\varepsilon_2$ для $m_H/m_A$ от 0.1 до 10. Сравните $E_2$ с $2E_1$. При каких массах два вихря сливаются, а при каких один двойной вихрь распадается на два?
+
+4.  (\*) **Предел тяжёлого Хиггса.** Покажите, что при $m_H\gg m_A$ энергия растёт как $n^2\ln(m_H/m_A)$. Найдите следующую постоянную численно. Почему отсюда видно, что вихри с $n=1$ отталкиваются?
+
+5.  (\*) **Два вихря вдали.** Какая частица даёт притяжение вихрей, а какая отталкивание? Объясните смену знака силы при $m_H=m_A$.
+
+## Сравнение с экспериментом {#сравнение-с-экспериментом .unnumbered}
+
+В сверхпроводнике поле $\phi$ описывает куперовские пары, и заряд $e$ в формулах заменяется на $2e$. Глубина проникновения поля равна $\lambda_L=1/m_A$, длина когерентности $\xi=\sqrt2/m_H$, их отношение обозначают $\kappa=\lambda_L/\xi$.
+
+1.  **Квант потока.** Вычислите поток одного вихря в веберах. В 1961 году две группы измерили поток, захваченный сверхпроводящими цилиндрами [\[2\]](#ref-2), [\[3\]](#ref-3). Как по нему узнали заряд носителей тока?
+
+2.  **Два рода сверхпроводников.** Для чистых металлов $\kappa\approx0.957\,\lambda_L/\xi_0$, где $\xi_0$ --- размер куперовской пары. Для индия $\lambda_L=30$ нм, $\xi_0=380$ нм [\[4\]](#ref-4), для ниобия $\lambda_L=29.1\pm1.0$ нм, $\xi_0=39.9\pm2.5$ нм [\[5\]](#ref-5). Где эти металлы стоят на вашем графике энергии? Что произойдёт с каждым в магнитном поле?
+
+3.  **Критические поля.** Вихрю выгодно войти в образец, когда поле $H$ больше $E_1/\Phi_0$. Покажите, что это даёт $B_{c1}=\Phi_0\varepsilon_1/4\pi\lambda_L^2$. Сравните ответ для ниобия с измеренным значением около 170 мТл [\[5\]](#ref-5). Для YBa$_2$Cu$_3$O$_y$ с температурой перехода 93 К измерены $B_{c1}=110\pm5$ мТл и $B_{c2}=150\pm20$ Тл [\[6\]](#ref-6). Используя $B_{c2}=\Phi_0/2\pi\xi^2$, найдите $\kappa$, $\xi$ и $\lambda_L$.
+
+4.  **Космические струны.** Натяжение струны $\mu$ равно энергии вихря на единицу длины. Данные Planck дают $G\mu<1.5\cdot10^{-7}$ (модель Намбу--Гото) и $3.2\cdot10^{-7}$ (наша модель Хиггса) [\[7\]](#ref-7), данные NANOGrav за 15 лет ещё строже, $\log_{10}G\mu<-9.88$ для одной из моделей стабильных струн [\[8\]](#ref-8). Какие $v$ они запрещают? Сколько весит метр такой струны?
+
+## Вопросы на понимание {#вопросы-на-понимание .unnumbered}
+
+1.  Почему поле $\phi$ обращается в нуль в центре вихря?
+
+2.  Чем вихрь отличается от обычного решения уравнений Максвелла для соленоида?
+
+3.  Что стало бы с энергией вихря, если выключить заряд $e$?
+
+4.  Почему при $m_H=m_A$ вихри не чувствуют друг друга?
+
+5.  Как увидеть вихри в лаборатории?
+
+## Литература
+
+[1]{#ref-1} Nielsen, H. B., Olesen, P., *Vortex-line models for dual strings*, Nuclear Physics B **61** 45–61 (1973) <https://doi.org/10.1016/0550-3213(73)90350-7>\
+[2]{#ref-2} Deaver, B. S., Fairbank, W. M., *Experimental evidence for quantized flux in superconducting cylinders*, Physical Review Letters **7** 43–46 (1961) <https://doi.org/10.1103/PhysRevLett.7.43>\
+[3]{#ref-3} Doll, R., Näbauer, M., *Experimental proof of magnetic flux quantization in a superconducting ring*, Physical Review Letters **7** 51–52 (1961) <https://doi.org/10.1103/PhysRevLett.7.51>\
+[4]{#ref-4} Kozhevnikov, V., Suter, A., Fritzsche, H. et al., *Nonlocal effect and dimensions of Cooper pairs measured by low-energy muons and polarized neutrons in type-I superconductors*, Physical Review B **87** 104508 (2013) <https://arxiv.org/abs/1209.3502>\
+[5]{#ref-5} McFadden, R. M. L. et al., *Niobium's intrinsic coherence length and penetration depth revisited using low-energy muon spin spectroscopy*, Physical Review B **113** L060508 (2026) <https://arxiv.org/abs/2511.02913>\
+[6]{#ref-6} Grissonnanche, G., Cyr-Choinière, O., Laliberté, F. et al., *Direct measurement of the upper critical field in cuprate superconductors*, Nature Communications **5** 3280 (2014) <https://arxiv.org/abs/1303.3856>\
+[7]{#ref-7} Ade, P. A. R. et al., *Planck 2013 results. XXV. Searches for cosmic strings and other topological defects*, Astronomy and Astrophysics **571** A25 (2014) <https://arxiv.org/abs/1303.5085>\
+[8]{#ref-8} Afzal, A. et al., *The NANOGrav 15 yr data set: search for signals from new physics*, The Astrophysical Journal Letters **951** L11 (2023) <https://arxiv.org/abs/2306.16219>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-spring-ru.pdf">Весна: все проекты, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="muon-decay-parity.html"><span>← Предыдущий</span>Измерь нарушение чётности</a><a class="qft-exam-next" href="w-transverse-mass.html"><span>Следующий →</span>Найди W</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#spring">← Все проекты</a></p>
+</article>
+```

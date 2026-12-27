@@ -14,37 +14,47 @@ include-in-header:
     <span class="course-tile-status is-ready">Exam · projects</span>
     <h1>Examination projects in quantum field theory</h1>
     <p class="course-page-summary">The examination in the course “Quantum Field Theory for Experimentalists” takes the form of mini-projects. Each student receives an individual problem and about a week to prepare. Each project is a small piece of research: theory, calculation, simulation and comparison with experiment.</p>
-    <p class="course-toc-meta">Autumn · 20 projects · Spring · 18 projects</p>
+    <p class="course-toc-meta">Autumn · 30 projects · Spring · 30 projects</p>
     <div class="lecture-course-actions"><a class="lecture-action-primary" href="#autumn">Autumn</a><a class="lecture-action-primary" href="#spring">Spring</a><a href="../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a><a href="../assets/qft-exams/qft-exams-spring-en.pdf">Spring: all projects, PDF</a></div>
   </header>
-  <h2 id="autumn" class="course-page-section">Autumn term · 20 projects</h2>
+  <h2 id="autumn" class="course-page-section">Autumn term · 30 projects</h2>
   <p class="course-page-summary qft-exams-season-lead">Quantum mechanics, the Dirac equation, symmetries and the vacuum: the first term of the course.</p>
   <table class="course-toc course-toc-full qft-exams-toc">
     <thead><tr><th class="course-toc-num">No.</th><th>Project</th><th class="qft-exams-topic">Topic</th></tr></thead>
     <tbody>
       <tr id="harmonic-chain"><td class="course-toc-num">01</td><td class="course-toc-topic"><a href="qft-exams/harmonic-chain.html">The quantum harmonic oscillator</a></td><td class="qft-exams-topic">Quantization and normal modes</td></tr>
-      <tr id="hydrogen-atom"><td class="course-toc-num">02</td><td class="course-toc-topic"><a href="qft-exams/hydrogen-atom.html">The hydrogen atom</a></td><td class="qft-exams-topic">Bound states and spectra</td></tr>
-      <tr id="pionium"><td class="course-toc-num">03</td><td class="course-toc-topic"><a href="qft-exams/pionium.html">The \(\pi^+\pi^-\) atom</a></td><td class="qft-exams-topic">Bound states and spectra</td></tr>
-      <tr id="resonances"><td class="course-toc-num">04</td><td class="course-toc-topic"><a href="qft-exams/resonances.html">Resonances and quasi-bound states</a></td><td class="qft-exams-topic">Bound states and spectra</td></tr>
-      <tr id="klein-paradox"><td class="course-toc-num">05</td><td class="course-toc-topic"><a href="qft-exams/klein-paradox.html">The Klein paradox</a></td><td class="qft-exams-topic">Relativistic quantum mechanics</td></tr>
-      <tr id="dirac-1plus1"><td class="course-toc-num">06</td><td class="course-toc-topic"><a href="qft-exams/dirac-1plus1.html">The Dirac equation in 1+1 dimensions</a></td><td class="qft-exams-topic">Relativistic quantum mechanics</td></tr>
-      <tr id="tremor"><td class="course-toc-num">07</td><td class="course-toc-topic"><a href="qft-exams/tremor.html">Relativistic tremor and pressure</a></td><td class="qft-exams-topic">Relativistic quantum mechanics</td></tr>
-      <tr id="dirac-matrices"><td class="course-toc-num">08</td><td class="course-toc-topic"><a href="qft-exams/dirac-matrices.html">The Dirac \(\gamma\) matrices</a></td><td class="qft-exams-topic">Relativistic quantum mechanics</td></tr>
-      <tr id="stern-gerlach"><td class="course-toc-num">09</td><td class="course-toc-topic"><a href="qft-exams/stern-gerlach.html">The Stern–Gerlach experiment</a></td><td class="qft-exams-topic">Spin and measurement</td></tr>
-      <tr id="quantum-eraser"><td class="course-toc-num">10</td><td class="course-toc-topic"><a href="qft-exams/quantum-eraser.html">The quantum eraser and delayed choice</a></td><td class="qft-exams-topic">Spin and measurement</td></tr>
-      <tr id="dirac-symmetries"><td class="course-toc-num">11</td><td class="course-toc-topic"><a href="qft-exams/dirac-symmetries.html">Symmetries of the Dirac equation</a></td><td class="qft-exams-topic">Symmetries and Noether&#x27;s theorem</td></tr>
-      <tr id="sigma-model"><td class="course-toc-num">12</td><td class="course-toc-topic"><a href="qft-exams/sigma-model.html">Symmetries of the \(\sigma\) model</a></td><td class="qft-exams-topic">Symmetries and Noether&#x27;s theorem</td></tr>
-      <tr id="chiral-anomaly"><td class="course-toc-num">13</td><td class="course-toc-topic"><a href="qft-exams/chiral-anomaly.html">Spectral flow and the chiral anomaly in 1+1</a></td><td class="qft-exams-topic">Symmetries and Noether&#x27;s theorem</td></tr>
-      <tr id="casimir"><td class="course-toc-num">14</td><td class="course-toc-topic"><a href="qft-exams/casimir.html">The Casimir effect</a></td><td class="qft-exams-topic">Vacuum effects and boundaries</td></tr>
-      <tr id="dynamical-casimir"><td class="course-toc-num">15</td><td class="course-toc-topic"><a href="qft-exams/dynamical-casimir.html">The dynamical Casimir effect</a></td><td class="qft-exams-topic">Vacuum effects and boundaries</td></tr>
-      <tr id="diffraction"><td class="course-toc-num">16</td><td class="course-toc-topic"><a href="qft-exams/diffraction.html">Diffraction by an aperture</a></td><td class="qft-exams-topic">Green&#x27;s functions and wave problems</td></tr>
-      <tr id="tachyon"><td class="course-toc-num">17</td><td class="course-toc-topic"><a href="qft-exams/tachyon.html">The tachyon</a></td><td class="qft-exams-topic">Causality and dispersion</td></tr>
-      <tr id="berry-phase"><td class="course-toc-num">18</td><td class="course-toc-topic"><a href="qft-exams/berry-phase.html">The Berry phase</a></td><td class="qft-exams-topic">Geometric effects</td></tr>
-      <tr id="landau-levels"><td class="course-toc-num">19</td><td class="course-toc-topic"><a href="qft-exams/landau-levels.html">Landau levels: from nonrelativistic particles to graphene</a></td><td class="qft-exams-topic">Gauge fields and quantization of motion</td></tr>
-      <tr id="aharonov-bohm"><td class="course-toc-num">20</td><td class="course-toc-topic"><a href="qft-exams/aharonov-bohm.html">The Aharonov–Bohm effect and gauge invariance</a></td><td class="qft-exams-topic">Gauge fields and quantization of motion</td></tr>
+      <tr id="vacuum-noise"><td class="course-toc-num">02</td><td class="course-toc-topic"><a href="qft-exams/vacuum-noise.html">The noise of the vacuum</a></td><td class="qft-exams-topic">Quantization and normal modes</td></tr>
+      <tr id="hydrogen-atom"><td class="course-toc-num">03</td><td class="course-toc-topic"><a href="qft-exams/hydrogen-atom.html">The hydrogen atom</a></td><td class="qft-exams-topic">Bound states and spectra</td></tr>
+      <tr id="pionium"><td class="course-toc-num">04</td><td class="course-toc-topic"><a href="qft-exams/pionium.html">The \(\pi^+\pi^-\) atom</a></td><td class="qft-exams-topic">Bound states and spectra</td></tr>
+      <tr id="resonances"><td class="course-toc-num">05</td><td class="course-toc-topic"><a href="qft-exams/resonances.html">Resonances and quasi-bound states</a></td><td class="qft-exams-topic">Bound states and spectra</td></tr>
+      <tr id="atom-in-d-dimensions"><td class="course-toc-num">06</td><td class="course-toc-topic"><a href="qft-exams/atom-in-d-dimensions.html">An atom in another dimension</a></td><td class="qft-exams-topic">Bound states and spectra</td></tr>
+      <tr id="klein-paradox"><td class="course-toc-num">07</td><td class="course-toc-topic"><a href="qft-exams/klein-paradox.html">The Klein paradox</a></td><td class="qft-exams-topic">Relativistic quantum mechanics</td></tr>
+      <tr id="dirac-1plus1"><td class="course-toc-num">08</td><td class="course-toc-topic"><a href="qft-exams/dirac-1plus1.html">The Dirac equation in 1+1 dimensions</a></td><td class="qft-exams-topic">Relativistic quantum mechanics</td></tr>
+      <tr id="tremor"><td class="course-toc-num">09</td><td class="course-toc-topic"><a href="qft-exams/tremor.html">Relativistic tremor and pressure</a></td><td class="qft-exams-topic">Relativistic quantum mechanics</td></tr>
+      <tr id="dirac-matrices"><td class="course-toc-num">10</td><td class="course-toc-topic"><a href="qft-exams/dirac-matrices.html">The Dirac \(\gamma\) matrices</a></td><td class="qft-exams-topic">Relativistic quantum mechanics</td></tr>
+      <tr id="supercritical-atom"><td class="course-toc-num">11</td><td class="course-toc-topic"><a href="qft-exams/supercritical-atom.html">An atom with \(Z&gt;137\)</a></td><td class="qft-exams-topic">Strong external fields</td></tr>
+      <tr id="volkov-electron"><td class="course-toc-num">12</td><td class="course-toc-topic"><a href="qft-exams/volkov-electron.html">An electron in a laser wave</a></td><td class="qft-exams-topic">Strong external fields</td></tr>
+      <tr id="schwinger-pairs"><td class="course-toc-num">13</td><td class="course-toc-topic"><a href="qft-exams/schwinger-pairs.html">Pair creation by a constant field</a></td><td class="qft-exams-topic">Strong external fields</td></tr>
+      <tr id="stern-gerlach"><td class="course-toc-num">14</td><td class="course-toc-topic"><a href="qft-exams/stern-gerlach.html">The Stern–Gerlach experiment</a></td><td class="qft-exams-topic">Spin and measurement</td></tr>
+      <tr id="quantum-eraser"><td class="course-toc-num">15</td><td class="course-toc-topic"><a href="qft-exams/quantum-eraser.html">The quantum eraser and delayed choice</a></td><td class="qft-exams-topic">Spin and measurement</td></tr>
+      <tr id="dirac-symmetries"><td class="course-toc-num">16</td><td class="course-toc-topic"><a href="qft-exams/dirac-symmetries.html">Symmetries of the Dirac equation</a></td><td class="qft-exams-topic">Symmetries and Noether&#x27;s theorem</td></tr>
+      <tr id="sigma-model"><td class="course-toc-num">17</td><td class="course-toc-topic"><a href="qft-exams/sigma-model.html">Symmetries of the \(\sigma\) model</a></td><td class="qft-exams-topic">Symmetries and Noether&#x27;s theorem</td></tr>
+      <tr id="pion-scattering"><td class="course-toc-num">18</td><td class="course-toc-topic"><a href="qft-exams/pion-scattering.html">Pion scattering</a></td><td class="qft-exams-topic">Symmetries and Noether&#x27;s theorem</td></tr>
+      <tr id="chiral-anomaly"><td class="course-toc-num">19</td><td class="course-toc-topic"><a href="qft-exams/chiral-anomaly.html">Spectral flow and the chiral anomaly in 1+1</a></td><td class="qft-exams-topic">Symmetries and Noether&#x27;s theorem</td></tr>
+      <tr id="kink-collisions"><td class="course-toc-num">20</td><td class="course-toc-topic"><a href="qft-exams/kink-collisions.html">Collisions of kinks</a></td><td class="qft-exams-topic">Solitons</td></tr>
+      <tr id="kink-fermion"><td class="course-toc-num">21</td><td class="course-toc-topic"><a href="qft-exams/kink-fermion.html">A fermion on a kink</a></td><td class="qft-exams-topic">Solitons</td></tr>
+      <tr id="casimir"><td class="course-toc-num">22</td><td class="course-toc-topic"><a href="qft-exams/casimir.html">The Casimir effect</a></td><td class="qft-exams-topic">Vacuum effects and boundaries</td></tr>
+      <tr id="dynamical-casimir"><td class="course-toc-num">23</td><td class="course-toc-topic"><a href="qft-exams/dynamical-casimir.html">The dynamical Casimir effect</a></td><td class="qft-exams-topic">Vacuum effects and boundaries</td></tr>
+      <tr id="diffraction"><td class="course-toc-num">24</td><td class="course-toc-topic"><a href="qft-exams/diffraction.html">Diffraction by an aperture</a></td><td class="qft-exams-topic">Green&#x27;s functions and wave problems</td></tr>
+      <tr id="attraction"><td class="course-toc-num">25</td><td class="course-toc-topic"><a href="qft-exams/attraction.html">Why charges attract</a></td><td class="qft-exams-topic">Green&#x27;s functions and wave problems</td></tr>
+      <tr id="tachyon"><td class="course-toc-num">26</td><td class="course-toc-topic"><a href="qft-exams/tachyon.html">The tachyon</a></td><td class="qft-exams-topic">Causality and dispersion</td></tr>
+      <tr id="relativistic-train"><td class="course-toc-num">27</td><td class="course-toc-topic"><a href="qft-exams/relativistic-train.html">What a relativistic train looks like</a></td><td class="qft-exams-topic">Relativity</td></tr>
+      <tr id="berry-phase"><td class="course-toc-num">28</td><td class="course-toc-topic"><a href="qft-exams/berry-phase.html">The Berry phase</a></td><td class="qft-exams-topic">Geometric effects</td></tr>
+      <tr id="landau-levels"><td class="course-toc-num">29</td><td class="course-toc-topic"><a href="qft-exams/landau-levels.html">Landau levels: from nonrelativistic particles to graphene</a></td><td class="qft-exams-topic">Gauge fields and quantization of motion</td></tr>
+      <tr id="aharonov-bohm"><td class="course-toc-num">30</td><td class="course-toc-topic"><a href="qft-exams/aharonov-bohm.html">The Aharonov–Bohm effect and gauge invariance</a></td><td class="qft-exams-topic">Gauge fields and quantization of motion</td></tr>
     </tbody>
   </table>
-  <h2 id="spring" class="course-page-section">Spring term · 18 projects</h2>
+  <h2 id="spring" class="course-page-section">Spring term · 30 projects</h2>
   <p class="course-page-summary qft-exams-season-lead">QED, the Standard Model, neutrinos and cosmology: the second term of the course.</p>
   <table class="course-toc course-toc-full qft-exams-toc">
     <thead><tr><th class="course-toc-num">No.</th><th>Project</th></tr></thead>
@@ -67,6 +77,18 @@ include-in-header:
       <tr id="grand-unification"><td class="course-toc-num">16</td><td class="course-toc-topic"><a href="qft-exams/grand-unification.html">Grand Unified Theories</a></td></tr>
       <tr id="unstable-particles"><td class="course-toc-num">17</td><td class="course-toc-topic"><a href="qft-exams/unstable-particles.html">Widths of unstable particles</a></td></tr>
       <tr id="polarizing-glasses"><td class="course-toc-num">18</td><td class="course-toc-topic"><a href="qft-exams/polarizing-glasses.html">Polarizing glasses and QED</a></td></tr>
+      <tr id="proton-radius"><td class="course-toc-num">19</td><td class="course-toc-topic"><a href="qft-exams/proton-radius.html">The proton radius from muonic hydrogen</a></td></tr>
+      <tr id="build-your-sm"><td class="course-toc-num">20</td><td class="course-toc-topic"><a href="qft-exams/build-your-sm.html">Build your own Standard Model</a></td></tr>
+      <tr id="higgs-diphoton"><td class="course-toc-num">21</td><td class="course-toc-topic"><a href="qft-exams/higgs-diphoton.html">What the \(H\to\gamma\gamma\) loop sees</a></td></tr>
+      <tr id="lattice-confinement"><td class="course-toc-num">22</td><td class="course-toc-topic"><a href="qft-exams/lattice-confinement.html">Confinement on a laptop</a></td></tr>
+      <tr id="gamma-horizon"><td class="course-toc-num">23</td><td class="course-toc-topic"><a href="qft-exams/gamma-horizon.html">The horizon of the gamma-ray Universe</a></td></tr>
+      <tr id="cevns"><td class="course-toc-num">24</td><td class="course-toc-topic"><a href="qft-exams/cevns.html">A neutrino pushes the whole nucleus</a></td></tr>
+      <tr id="muon-decay-parity"><td class="course-toc-num">25</td><td class="course-toc-topic"><a href="qft-exams/muon-decay-parity.html">Measure parity violation</a></td></tr>
+      <tr id="higgs-vortex"><td class="course-toc-num">26</td><td class="course-toc-topic"><a href="qft-exams/higgs-vortex.html">The Higgs vortex</a></td></tr>
+      <tr id="w-transverse-mass"><td class="course-toc-num">27</td><td class="course-toc-topic"><a href="qft-exams/w-transverse-mass.html">Find the \(W\)</a></td></tr>
+      <tr id="vacuum-stability"><td class="course-toc-num">28</td><td class="course-toc-topic"><a href="qft-exams/vacuum-stability.html">Is our vacuum stable?</a></td></tr>
+      <tr id="lpm"><td class="course-toc-num">29</td><td class="course-toc-topic"><a href="qft-exams/lpm.html">The Landau–Pomeranchuk–Migdal effect</a></td></tr>
+      <tr id="two-photon"><td class="course-toc-num">30</td><td class="course-toc-topic"><a href="qft-exams/two-photon.html">The second photon (*)</a></td></tr>
     </tbody>
   </table>
   <h2 id="how" class="course-page-section">How a project is organized</h2>

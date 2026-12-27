@@ -1,0 +1,79 @@
+---
+pagetitle: "An electron in a laser wave — Examination projects"
+lang: en-US
+description: "An electron in a laser wave: examination projects — autumn."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Autumn · project 12 of 30</span>
+    <h1>An electron in a laser wave</h1>
+    <p class="course-toc-meta">Topic: Strong external fields</p>
+  </header>
+```
+
+::: {.qft-exam-body}
+In a weak wave an electron scatters a single photon. In the field of a powerful laser it can absorb two, three or four photons at once and emit one hard photon. The Volkov solution from the book describes such an electron exactly, without an expansion in the field. What are the energies of the scattered electrons, how often are $n$ photons absorbed, and is it true that the electron becomes heavier in the wave?
+
+Let $k$ be the wave vector of the wave, $k^2=0$, $k\cdot A=0$, and let the charge of the electron be $-e$. The intensity of the wave is set by the dimensionless quantity $$\eta^2=-\frac{e^2\langle A^2\rangle}{m^2},$$ where the brackets denote an average over the period. Watch the definition: the literature often uses the amplitude $a_0$ instead of $\eta$.
+
+## Theory {#theory .unnumbered}
+
+1.  Solve the classical equations of motion in the plane wave $A^\mu(k\cdot x)$. Show that $k\cdot p$ is conserved, and find the momentum in the wave in terms of the momentum $p$ before its arrival. Where has this quantity already appeared in the Volkov solution?
+
+2.  Average the momentum over the period and obtain the quasimomentum $$q^\mu=p^\mu+\frac{\eta^2m^2}{2\,k\cdot p}\,k^\mu,\qquad q^2=m_*^2=m^2(1+\eta^2).$$ Express $m_*$ in terms of the amplitude $a_0=ea/m$ for the linear wave $A=a\,\varepsilon\cos\varphi$ and for the circular one $A=a(\varepsilon_1\cos\varphi+\varepsilon_2\sin\varphi)$. Why are the answers different?
+
+3.  Consider the transition between two Volkov states with the emission of a photon $k'$. Show that $q+nk=q'+k'$ with integer $n$. Where does an integer number of photons come from if the wave is classical?
+
+4.  An electron with energy $E\gg m$ flies toward the laser at an angle $\alpha$ to the exact head-on direction. Obtain the minimum energy of the electron after the absorption of $n$ photons: $$E'_{\min}(n)=\frac{E}{1+2n\,k\cdot p/m_*^2},\qquad k\cdot p\simeq E\omega(1+\cos\alpha).$$ Which way does the edge move as $\eta$ grows?
+
+5.  (\*) For a circular wave expand the amplitude in Bessel functions and obtain the distribution in $u=k\cdot k'/k\cdot p'$, summed over spins and polarizations: $$\frac{dW_n}{du}\propto\frac{1}{(1+u)^2}\left\{-4J_n^2(z)+\eta^2\left(2+\frac{u^2}{1+u}\right)\left[J_{n-1}^2(z)+J_{n+1}^2(z)-2J_n^2(z)\right]\right\},$$ $$z=\frac{2n\eta}{\sqrt{1+\eta^2}}\sqrt{\frac{u}{u_n}\left(1-\frac{u}{u_n}\right)},\qquad u_n=\frac{2n\,k\cdot p}{m_*^2}.$$
+
+## Calculation {#calculation .unnumbered}
+
+1.  Integrate the equations of motion numerically for both polarizations with the wave switched on smoothly. Check $k\cdot p$, the quasimomentum and $m_*$.
+
+2.  For the E144 experiment at SLAC $E=46.6$ GeV, $\alpha=17^\circ$, and the wavelengths are $1053$ and $527$ nm. Compute the edges for $n=1,\ldots,4$ as $\eta\to0$ and for $\eta=0.322$ (infrared light) and $0.227$ (green).
+
+3.  Check the formula for the yield in two limits: as $\eta\to0$ it gives the Compton cross section, and for $k\cdot p\ll m^2$ the sum over $n$ gives the power of classical radiation.
+
+4.  Plot the electron spectra for $n=1,\ldots,4$. How does the ratio of the yields for $n$ and $1$ depend on $\eta$?
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+The first observation is described in [\[1\]](#ref-1); the data tables are in [\[2\]](#ref-2).
+
+1.  Compare the edges with Table 2 of [\[2\]](#ref-2).
+
+2.  Tables 7 and 8 give the yield of electrons with a given momentum as a function of the laser intensity. Fit a power law $I^b$ and compare $b$ with the expected $n-1$ and with Table 9. Why is the exponent one less than the number of absorbed photons? For which points is the agreement poor?
+
+3.  (\*) Compare the shape of the spectrum with Table 5. Average the yield over a Gaussian profile of the pulse: scattering with the absorption of $n$ photons takes place mostly where the field is stronger. What is still missing in such a calculation close to the edges?
+
+4.  Can these data prove that the mass of the electron grows in the wave? Compare the shift of the edge with the resolution of the setup and read what [\[2\]](#ref-2) says about it.
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Why does the edge for two infrared photons coincide with the edge for one green photon?
+
+2.  The electron has left the wave. What is its mass?
+
+3.  Why does the Volkov solution not allow a free electron simply to absorb a photon?
+
+4.  The laser intensity is doubled. By what factor does the number of electrons with $n=3$ per emitted photon grow?
+
+## References
+
+[1]{#ref-1} Bula, C., McDonald, K. T., Prebys, E. J. et al., *Observation of nonlinear effects in Compton scattering*, Physical Review Letters **76** 3116–3119 (1996) <https://www.slac.stanford.edu/pubs/slacpubs/7000/slac-pub-7221.pdf>\
+[2]{#ref-2} Bamber, C., Boege, S. J., Koffas, T. et al., *Studies of nonlinear QED in collisions of 46.6 GeV electrons with intense laser pulses*, Physical Review D **60** 092004 (1999) <https://www.slac.stanford.edu/pubs/slacpubs/8000/slac-pub-8063.pdf>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="supercritical-atom.html"><span>← Previous</span>An atom with \(Z&gt;137\)</a><a class="qft-exam-next" href="schwinger-pairs.html"><span>Next →</span>Pair creation by a constant field</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
+</article>
+```

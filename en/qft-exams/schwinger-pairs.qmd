@@ -1,0 +1,85 @@
+---
+pagetitle: "Pair creation by a constant field — Examination projects"
+lang: en-US
+description: "Pair creation by a constant field: examination projects — autumn."
+toc: false
+---
+
+```{=html}
+<article class="course-page qft-exam-page">
+  <nav class="course-crumbs" aria-label="breadcrumbs"><a href="../index.html">NeutrinoHit</a><span>›</span><a href="../education.html">Lecture courses</a><span>›</span><a href="../qft-exams.html">Examination projects</a><span>›</span><a href="../qft-exams.html#autumn">Autumn</a></nav>
+  <header class="course-page-head">
+    <span class="course-tile-status is-ready">Autumn · project 13 of 30</span>
+    <h1>Pair creation by a constant field</h1>
+    <p class="course-toc-meta">Topic: Strong external fields</p>
+  </header>
+```
+
+::: {.qft-exam-body}
+In the project "The Klein paradox" a particle met an abrupt potential step, and states with negative energy were found behind it. Let us make the step gentle. We get a constant electric field $E$, and the paradox turns into a prediction: the field itself creates electron--positron pairs from the vacuum [\[1\]](#ref-1). Nobody has seen this in empty space. What field does it take, how far from it are lasers, and what exactly was seen in graphene?
+
+We use units $\hbar=c=1$, $e>0$; the charge of the electron is $-e$.
+
+## Theory {#theory .unnumbered}
+
+1.  **Estimate.** Over what distance does the field $E$ do the work $2m$ on a charge? Equate it in order of magnitude to the Compton wavelength and obtain the critical field. Express $E_c=m^2/e$ in V/m and compare it with the field of a proton at the distance $1/m$.
+
+2.  **Tunneling.** Draw the levels $\pm m$ in the potential of a uniform field and the trajectory of an electron going under the barrier from the sea of negative energies. Compute the probability in the semiclassical approximation: $$N\simeq\exp\left(-2\int|p(x)|\,dx\right),\qquad p^2(x)=(eEx)^2-m^2-p_\perp^2 .$$ How does the transverse momentum $p_\perp$ change the exponent? Why can the answer not be obtained at any order of perturbation theory in $e$?
+
+3.  **Exact solution.** Choose the gauge in which the potential depends only on time. Show that the Dirac equation in $1+1$ dimensions reduces to the problem of two crossing levels: $$i\frac{d\psi}{dt}=\left[\Pi(t)\,\sigma_x+m\,\sigma_z\right]\psi,\qquad \Pi(t)=p+eEt .$$ Use the Landau--Zener formula to find the mean number of pairs $N$ in the mode with momentum $p$. How accurate was the semiclassical result?
+
+4.  **Creation rate.** Modes with different $p$ pass the crossing point at different times. Find the number of pairs per unit length and time in $1+1$ dimensions, then integrate over $p_\perp$ and take the spin into account. Obtain the rate $\Gamma$ per unit volume in three-dimensional space.
+
+5.  (\*) The probability that the vacuum remains the vacuum is the product of $(1-N)$ over all modes. Obtain the Schwinger series for $1+1$ dimensions. Why is its sum not equal to the number of created pairs [\[2\]](#ref-2)? How does the answer for bosons differ from the answer for fermions?
+
+## Calculation {#calculation .unnumbered}
+
+1.  Solve numerically the equation for $\psi(t)$ in the Sauter pulse $E(t)=E_0/\cosh^2(t/\tau)$. Start in a state with negative energy and find the probability of ending up in a state with positive energy. Monitor the norm of $\psi$.
+
+2.  Compare the result with $e^{-\pi m^2/eE_0}$ for $m\tau=10,\,3,\,1$ and different $E_0$. Does a short pulse create more pairs or fewer? Why?
+
+3.  Integrate $N(p)$ over momenta and check the formula for the rate as $\tau$ grows.
+
+4.  **A bridge to the Klein paradox.** Solve the stationary Dirac equation for the step $V(x)=\frac{V_0}{2}\left(1+\tanh\frac{x}{w}\right)$ with $V_0=4m$. Choose the transmitted wave by the sign of its group velocity. Check current conservation. Follow how the transmission coefficient changes from $w\to0$ (the Klein paradox) to $w\gg1/m$ (a constant field). Compare with the exact formula [\[3\]](#ref-3), Eq. (9.4).
+
+## Comparison with experiment {#comparison-with-experiment .unnumbered}
+
+1.  **Laser.** The record intensity $(1.1\pm0.2)\cdot10^{23}$ W/cm$^2$ was obtained in a pulse of $19.6$ fs focused to a spot of $1.1$ $\mu$m [\[4\]](#ref-4). Find the field, the ratio $E/E_c$ and the number of pairs per pulse. What field is needed for one pair in this volume? By what factor must the intensity be raised? Why does a single plane wave create no pairs at any intensity?
+
+2.  **Graphene.** Electrons in graphene are described by the Dirac equation with the velocity $v_F\simeq10^6$ m/s instead of $c$. In [\[5\]](#ref-5) a gap $\Delta_S$ arises for electrons with transverse momentum, the field $E_S=\Delta_S^2/e\hbar v_F$ becomes accessible, and the pairs contribute to the conductance. For a voltage $V$ across a segment of length $\Lambda$ the paper uses the current $$I=A\,g_sg_v\frac{e^2}{h}\,V\ln\frac{1}{1-e^{-\pi V_S/V}},\qquad V_S=E_S\Lambda,\quad g_s=g_v=2,\quad A=4 .$$
+
+    1.  Plot $dI/dV$, find the inflection point and the tangent at it. Compare the intercept $G_0$ cut off by the tangent with the measured value $0.18\pm0.02$ mS.
+
+    2.  The files `graphene_GrS3.csv` and `graphene_AuS2.csv` contain part of the published data [\[6\]](#ref-6). Describe the conductance of the sample GrS3 at $V_g=3$ V in the window $1.1<V/V_g<1.7$. Do the data distinguish between the full series and its first term?
+
+    3.  (\*) Obtain the current from your own number of pairs: one pair carries the charge $e$ through the segment. What value of $A$ do you get? Compare it with $A=4$, with a fit in which $A$ is free, and with the limiting conductance of a single channel $e^2/h$. What follows from this?
+
+## Questions for understanding {#questions-for-understanding .unnumbered}
+
+1.  Why does $N$ never exceed one for electrons? Is this true for pions?
+
+2.  Where does the energy of the created pairs come from, and what happens to the field in time?
+
+3.  Does this phenomenon violate conservation of charge? Of momentum?
+
+4.  Why does a constant magnetic field of any strength create no pairs?
+
+5.  The same formula works in graphene and in the vacuum. What has been tested in the experiment with graphene, and what has not?
+
+## References
+
+[1]{#ref-1} Schwinger, Julian, *On Gauge Invariance and Vacuum Polarization*, Physical Review **82** 664–679 (1951) <https://doi.org/10.1103/PhysRev.82.664>\
+[2]{#ref-2} Cohen, T. D., McGady, D. A., *Schwinger mechanism revisited*, Physical Review D **78** 036008 (2008) <https://arxiv.org/abs/0807.1117>\
+[3]{#ref-3} Gavrilov, S. P., Gitman, D. M., *Quantization of charged fields in the presence of critical potential steps*, Physical Review D **93** 045002 (2016) <https://arxiv.org/abs/1506.01156>\
+[4]{#ref-4} Yoon, J. W., Kim, Y. G., Choi, I. W. et al., *Realization of laser intensity over $10^{23}$ W/cm$^2$*, Optica **8** 630–635 (2021) <https://doi.org/10.1364/OPTICA.420520>\
+[5]{#ref-5} Schmitt, A., Vallet, P., Mele, D. et al., *Mesoscopic Klein-Schwinger effect in graphene*, Nature Physics **19** 830–835 (2023) <https://arxiv.org/abs/2207.13400>\
+[6]{#ref-6} Schmitt, A. et al., *Experimental data of ``Mesoscopic Klein-Schwinger effect in graphene''*, Zenodo (2022) <https://doi.org/10.5281/zenodo.7104630>
+
+:::
+
+```{=html}
+  <div class="lecture-course-actions qft-exam-actions"><a class="lecture-action-primary" href="../../assets/qft-exams/schwinger-pairs-data.zip" download>Data: conductance of graphene (ZIP)</a><a href="../../assets/qft-exams/qft-exams-autumn-en.pdf">Autumn: all projects, PDF</a></div>
+  <nav class="qft-exam-nav"><a class="qft-exam-prev" href="volkov-electron.html"><span>← Previous</span>An electron in a laser wave</a><a class="qft-exam-next" href="stern-gerlach.html"><span>Next →</span>The Stern–Gerlach experiment</a></nav>
+  <p class="course-page-back"><a href="../qft-exams.html#autumn">← All projects</a></p>
+</article>
+```
