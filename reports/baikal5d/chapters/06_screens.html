@@ -696,12 +696,10 @@ L_b=\frac{L_b^{meas}}{X} .
 <section id="sec-moving" class="level2" data-number="6.2">
 <h2 data-number="6.2" class="anchored" data-anchor-id="sec-moving"><span class="header-section-number">6.2</span> Сигнал при всех положениях экранов</h2>
 <p>До сих пор использован только свет за экраном. Скан содержит больше: положение каретки записано на каждом отсчёте, через 0.28 мм. Когда экран стоит рядом с осью, прямой свет открыт, а часть рассеянного закрыта. Чем дальше экран от оси, тем больше углы рассеяния света, который он перехватывает. Поэтому <strong>сигнал как функция положения экрана измеряет индикатрису.</strong></p>
-<div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../results/figures/moving_screen_frame.png" class="img-fluid figure-img"></p>
-<figcaption>Кадр анимации: край пластины 12×6 см в 12 мм от оси. Слева рассеянный свет в плоскости экранов, справа сигнал приёмника.</figcaption>
+<video controls="" loop="" muted="" playsinline="" preload="metadata" style="width:100%" poster="../results/figures/moving_screen_frame.png" src="https://neutrinohit.github.io/media-research/baikal5d-screens/film-ru-v1.mp4"></video>
+<figcaption>Анимация построена по расчёту. Слева рассеянный свет в плоскости экранов, логарифмическая шкала яркости. Пунктирные окружности: угол от оси, видимый из источника. Справа расчётный сигнал и данные июня 2025 года при 460 нм, показан каждый третий отсчёт. <a href="https://neutrinohit.github.io/media-research/baikal5d-screens/film-ru-v1.mp4">Открыть ролик отдельно</a>.</figcaption>
 </figure>
-</div>
 <section id="расчёт-сигнала" class="level3" data-number="6.2.1">
 <h3 data-number="6.2.1" class="anchored" data-anchor-id="расчёт-сигнала"><span class="header-section-number">6.2.1</span> Расчёт сигнала</h3>
 <p>Свет, рассеянный на угол <span class="math inline">\(\gamma\)</span> на высоте <span class="math inline">\(z\)</span> над источником, пересекает плоскость экранов на расстоянии <span class="math inline">\(\rho\)</span> от оси. Поток через единицу площади этой плоскости, делённый на прямой свет у приёмника, равен <span id="eq-halo"><span class="math display">\[
