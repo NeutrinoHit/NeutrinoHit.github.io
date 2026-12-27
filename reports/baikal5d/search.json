@@ -851,7 +851,7 @@
     "href": "chapters/13_code.html#как-повторить",
     "title": "13  Код",
     "section": "13.4 Как повторить",
-    "text": "13.4 Как повторить\nНужны Python 3.11 или новее и Quarto, для анимации ffmpeg.\npython -m pip install -e '.[test]'\nmake test\nmake analysis\nmake registry\nmake site\nmake analysis занимает несколько минут. Отдельный скрипт запускается из папки analysis/naumov, например python 05_models.py. Скрипты 10_exact_isotropic.py и 11_exact_emitter.py используют пакет LightHit, его папка должна лежать рядом.",
+    "text": "13.4 Как повторить\nНужны Python 3.11 или новее и Quarto, для анимации ffmpeg.\npython -m pip install -e '.[test]'\nmake test\nmake analysis\nmake registry\nmake site\nmake analysis занимает несколько минут. Отдельный скрипт запускается из папки analysis/naumov, например python 05_models.py. Скрипты 10_exact_isotropic.py и 11_exact_emitter.py используют опубликованный пакет LightHit, он устанавливается вместе с остальными.",
     "crumbs": [
       "Расчёт и выводы",
       "<span class='chapter-number'>13</span>  <span class='chapter-title'>Код</span>"
