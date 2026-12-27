@@ -1,0 +1,75 @@
+/* Additions of this report to the shared style: text margins, tables and chapter numbers. */
+
+main.content {
+  padding: 1.5rem 2rem 3rem;
+}
+
+.chapter-number,
+.sidebar-item .chapter-number,
+h1 .chapter-number {
+  display: inline !important;
+  margin-right: 0.35em;
+}
+
+/* The number of a chapter is as large as its title. */
+h1 .chapter-number {
+  font-size: 1em;
+  letter-spacing: 0;
+}
+
+main.content table {
+  width: auto;
+  max-width: 100%;
+  font-size: 0.92rem;
+}
+
+main.content table th,
+main.content table td {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
+
+main.content table th:not([style*="right"]),
+main.content table td:not([style*="right"]) {
+  text-align: left;
+}
+
+main.content table td[style*="right"] {
+  white-space: nowrap;
+}
+
+/* Column widths follow the text, so that dates and numbers stay on one line. */
+main.content table {
+  table-layout: auto;
+}
+
+main.content table col {
+  width: auto !important;
+}
+
+/* A table wider than the page scrolls inside its own frame. */
+main.content figure.quarto-float-tbl > div {
+  overflow-x: auto;
+}
+
+/* long Russian titles on a phone */
+@media (max-width: 600px) {
+  h1.title { font-size: 1.7rem; overflow-wrap: anywhere; hyphens: auto; }
+}
+
+/* A name with an explanation: see tips.html. */
+.tip {
+  cursor: help;
+  text-decoration: underline dotted;
+  text-underline-offset: 0.2em;
+}
+
+.tippy-box[data-theme~="tip-note"] {
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--book-line-strong);
+  background: var(--book-paper);
+  color: var(--book-ink);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}

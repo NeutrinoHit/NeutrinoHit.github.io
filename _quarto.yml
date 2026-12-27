@@ -7,6 +7,7 @@ project:
   resources:
     - "/assets/**"
     - "/qr/**"
+    - "/reports/**"
     - "/en/cv.pdf"
     - "/ru/cv.pdf"
     - "/yandex_96aa8df15be495cc.html"

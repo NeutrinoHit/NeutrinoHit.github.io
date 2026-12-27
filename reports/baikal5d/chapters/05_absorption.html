@@ -1,0 +1,1631 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5&nbsp; Поглощение – Вода Байкала по данным BAIKAL-5D</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/06_screens.html" rel="next">
+<link href="../chapters/04_models.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-5553d5711c76998bda8d8ddd367fab74.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Поиск не дал результатов",
+    "search-matching-documents-text": "Результаты поиска",
+    "search-copy-link-title": "Скопировать ссылку",
+    "search-hide-matches-text": "Скрыть дополнительные результаты",
+    "search-more-match-text": "дополнительный результат в этом документе",
+    "search-more-matches-text": "дополнительных результата(-ов) в этом документе",
+    "search-clear-button-title": "Очистить",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Отменить",
+    "search-submit-button-title": "Найти",
+    "search-label": "Поиск"
+  }
+}</script>
+<meta name="robots" content="noindex">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml-full.min.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../shared/site/book.css">
+<link rel="stylesheet" href="../shared/site/local.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/05_absorption.html">Измерения</a></li><li class="breadcrumb-item"><a href="../chapters/05_absorption.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Поглощение</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Поиск" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Вода Байкала по данным BAIKAL-5D</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Поиск"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Введение</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/notation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Обозначения</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Приборы, данные, модели</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01_instruments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Приборы и измеряемые величины</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02_data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Данные</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03_uncertainties.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Неопределённости</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04_models.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Модели воды</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Измерения</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05_absorption.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Поглощение</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06_screens.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Экраны</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07_narrow_beam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Узкий луч</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08_turned_emitter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Прибор №4 и рассеяние назад</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Расчёт и выводы</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09_calculation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Модели и измерения</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10_joint_fit.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Совместный анализ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11_gvd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Распространение света на 20–100 м</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12_open_questions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Нерешённые вопросы и задачи</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13_code.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Код</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14_registry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Реестр проверок</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Источники</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Содержание</h2>
+   
+  <ul class="collapse">
+  <li><a href="#метод" id="toc-метод" class="nav-link active" data-scroll-target="#метод"><span class="header-section-number">5.1</span> Метод</a></li>
+  <li><a href="#sec-line" id="toc-sec-line" class="nav-link" data-scroll-target="#sec-line"><span class="header-section-number">5.2</span> Измеренная длина поглощения</a></li>
+  <li><a href="#sec-slope-rte" id="toc-sec-slope-rte" class="nav-link" data-scroll-target="#sec-slope-rte"><span class="header-section-number">5.3</span> От измеренной длины к длине поглощения</a></li>
+  <li><a href="#sec-spectrum" id="toc-sec-spectrum" class="nav-link" data-scroll-target="#sec-spectrum"><span class="header-section-number">5.4</span> Спектр поглощения от 400 до 615 нм</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/05_absorption.html">Измерения</a></li><li class="breadcrumb-item"><a href="../chapters/05_absorption.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Поглощение</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Поглощение</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Измерение.</strong> Источник прибора №2 светит на приёмник без экрана. Приёмник отходит от источника с 1.5 до 7.5 м, на каждом из 25 расстояний записаны десять отсчётов, в марте расстояний 24. Всего одиннадцать серий: пять длин волн в июне 2025 года, пять в июне 2026 года и одна в марте 2026 года.</p>
+<p><strong>Что находим.</strong> Длину поглощения <span class="math inline">\(L_a\)</span>: на таком пути поглощается 63 % света.</p>
+<section id="метод" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="метод"><span class="header-section-number">5.1</span> Метод</h2>
+<p>Если рассеяния нет, сигнал на расстоянии <span class="math inline">\(R\)</span> равен <span id="eq-slope"><span class="math display">\[
+N(R)=N_0\,\frac{e^{-R/L_a}}{R^2}
+\quad\Rightarrow\quad
+\ln(NR^2)=\ln N_0-\frac{R}{L_a} .
+\tag{5.1}\]</span></span></p>
+<p>Зависимость <span class="math inline">\(\ln(NR^2)\)</span> от <span class="math inline">\(R\)</span> есть прямая, её наклон даёт длину. Байкальская вода рассеивает свет, поэтому найденная так длина немного отличается от <span class="math inline">\(L_a\)</span>. Она обозначена <span class="math inline">\(L_a^{meas}\)</span>. Переход к <span class="math inline">\(L_a\)</span> описан в разделе <a href="#sec-slope-rte" class="quarto-xref"><span>5.3</span></a>.</p>
+</section>
+<section id="sec-line" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="sec-line"><span class="header-section-number">5.2</span> Измеренная длина поглощения</h2>
+<div id="fig-absorption" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-absorption-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/absorption.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-absorption-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;5.1: Измерение поглощения. Слева <span class="math inline">\(\ln(NR^2)\)</span> в июне 2026 года и прямые, числа у прямых: длина волны. Справа отклонение отсчётов от прямой, среднее по пяти длинам волн, и кривые, которые дал бы общий сдвиг всех расстояний.
+</figcaption>
+</figure>
+</div>
+<div id="tbl-absorption" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-absorption-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;5.1: Длина <span class="math inline">\(L_a^{meas}\)</span>, м. Столбцы «прямая»: отсчёты дальше 1.4 и 3.5 м, ошибка только из разброса отсчётов. Последний столбец: все серии вместе с ошибками прибора. Скрипт <code>01_absorption.py</code>.
+</figcaption>
+<div aria-describedby="tbl-absorption-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>дата</th>
+<th style="text-align: right;">λ, нм</th>
+<th style="text-align: right;">прямая, <span class="math inline">\(R&gt;1.4\)</span> м</th>
+<th style="text-align: right;">прямая, <span class="math inline">\(R&gt;3.5\)</span> м</th>
+<th style="text-align: right;">разброс, %</th>
+<th style="text-align: right;">с неопределённостями</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2025-06-11</td>
+<td style="text-align: right;">405</td>
+<td style="text-align: right;">7.64 ± 0.04</td>
+<td style="text-align: right;">7.65 ± 0.08</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">7.8 ± 0.2</td>
+</tr>
+<tr class="even">
+<td>2025-06-11</td>
+<td style="text-align: right;">450</td>
+<td style="text-align: right;">15.5 ± 0.1</td>
+<td style="text-align: right;">15.6 ± 0.2</td>
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;">16.0 ± 0.6</td>
+</tr>
+<tr class="odd">
+<td>2025-06-11</td>
+<td style="text-align: right;">460</td>
+<td style="text-align: right;">17.2 ± 0.1</td>
+<td style="text-align: right;">17.7 ± 0.3</td>
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;">17.9 ± 0.7</td>
+</tr>
+<tr class="even">
+<td>2025-06-11</td>
+<td style="text-align: right;">490</td>
+<td style="text-align: right;">21.7 ± 0.3</td>
+<td style="text-align: right;">22.6 ± 0.6</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">22.9 ± 1.2</td>
+</tr>
+<tr class="odd">
+<td>2025-06-11</td>
+<td style="text-align: right;">532</td>
+<td style="text-align: right;">16.3 ± 0.1</td>
+<td style="text-align: right;">16.5 ± 0.2</td>
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;">17.0 ± 0.7</td>
+</tr>
+<tr class="even">
+<td>2026-06-10</td>
+<td style="text-align: right;">405</td>
+<td style="text-align: right;">7.90 ± 0.04</td>
+<td style="text-align: right;">7.99 ± 0.07</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">8.0 ± 0.2</td>
+</tr>
+<tr class="odd">
+<td>2026-06-10</td>
+<td style="text-align: right;">450</td>
+<td style="text-align: right;">16.0 ± 0.1</td>
+<td style="text-align: right;">15.8 ± 0.2</td>
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;">16.2 ± 0.6</td>
+</tr>
+<tr class="even">
+<td>2026-06-10</td>
+<td style="text-align: right;">460</td>
+<td style="text-align: right;">18.26 ± 0.09</td>
+<td style="text-align: right;">18.5 ± 0.2</td>
+<td style="text-align: right;">0.2</td>
+<td style="text-align: right;">18.5 ± 0.8</td>
+</tr>
+<tr class="odd">
+<td>2026-06-10</td>
+<td style="text-align: right;">490</td>
+<td style="text-align: right;">23.0 ± 0.3</td>
+<td style="text-align: right;">23.9 ± 0.7</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">23.5 ± 1.2</td>
+</tr>
+<tr class="even">
+<td>2026-06-10</td>
+<td style="text-align: right;">532</td>
+<td style="text-align: right;">17.0 ± 0.1</td>
+<td style="text-align: right;">17.2 ± 0.3</td>
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;">17.2 ± 0.7</td>
+</tr>
+<tr class="odd">
+<td>2026-03-14</td>
+<td style="text-align: right;">490</td>
+<td style="text-align: right;">23.3 ± 0.2</td>
+<td style="text-align: right;">22.6 ± 0.3</td>
+<td style="text-align: right;">0.3</td>
+<td style="text-align: right;">22.3 ± 1.1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Одиннадцать серий подогнаны вместе по правилам <a href="../chapters/03_uncertainties.html#sec-method">главы «Неопределённости»</a>, <span class="math inline">\(\chi^2/\mathrm{ndf}=244/250\)</span>.</p>
+<ul>
+<li><strong>Ошибка</strong> при 460 нм возросла с 0.1 до 0.8 м, то есть до 4 %.</li>
+<li><strong>Значения</strong> сместились: в июне длины стали больше на 1–6 %, в марте меньше на 4 %. Причина в отдельных положениях приёмника. Отклонения от прямой (<a href="#fig-absorption" class="quarto-xref">Рисунок&nbsp;<span>5.1</span></a>, справа) повторяются на пяти длинах волн: при 2.5 м они равны −0.9 % в 2025 году и −0.6 % в 2026 году. Такое отклонение дала бы ошибка положения около 1 см. Отсчёты с общими отклонениями получили меньший вес.</li>
+<li><strong>Общий сдвиг расстояний</strong> ограничен формой кривой: он изгибает прямую на малых расстояниях, а данные такого изгиба не показывают.</li>
+</ul>
+<section id="из-чего-складывается-ошибка" class="level3" data-number="5.2.1">
+<h3 data-number="5.2.1" class="anchored" data-anchor-id="из-чего-складывается-ошибка"><span class="header-section-number">5.2.1</span> Из чего складывается ошибка</h3>
+<div id="tbl-absorption-errors" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-absorption-errors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;5.2: Вклад каждого источника ошибки в <span class="math inline">\(L_a^{meas}\)</span>, %, июнь 2026 года. Рядом с источником указан его принятый размер. Скрипт <code>01_absorption.py</code>.
+</figcaption>
+<div aria-describedby="tbl-absorption-errors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>источник</th>
+<th style="text-align: right;">405 нм</th>
+<th style="text-align: right;">450 нм</th>
+<th style="text-align: right;">460 нм</th>
+<th style="text-align: right;">490 нм</th>
+<th style="text-align: right;">532 нм</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>разброс отсчётов</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">0.6</td>
+</tr>
+<tr class="even">
+<td>сдвиг <span class="math inline">\(R\)</span>, 1 см</td>
+<td style="text-align: right;">0.3</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">0.6</td>
+<td style="text-align: right;">0.9</td>
+<td style="text-align: right;">0.6</td>
+</tr>
+<tr class="odd">
+<td>отдельные положения, 5 мм</td>
+<td style="text-align: right;">0.3</td>
+<td style="text-align: right;">0.6</td>
+<td style="text-align: right;">0.7</td>
+<td style="text-align: right;">0.9</td>
+<td style="text-align: right;">0.6</td>
+</tr>
+<tr class="even">
+<td>масштаб <span class="math inline">\(R\)</span>, 1 %</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">1.0</td>
+</tr>
+<tr class="odd">
+<td>нелинейность счёта, 1 %</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">1.2</td>
+<td style="text-align: right;">0.9</td>
+</tr>
+<tr class="even">
+<td>дрейф яркости, 1 %</td>
+<td style="text-align: right;">1.4</td>
+<td style="text-align: right;">2.8</td>
+<td style="text-align: right;">3.2</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">3.0</td>
+</tr>
+<tr class="odd">
+<td>фон, 2 Гц</td>
+<td style="text-align: right;">0.2</td>
+<td style="text-align: right;">0.0</td>
+<td style="text-align: right;">0.1</td>
+<td style="text-align: right;">0.3</td>
+<td style="text-align: right;">0.1</td>
+</tr>
+<tr class="even">
+<td>длина волны, 1 нм</td>
+<td style="text-align: right;">0.2</td>
+<td style="text-align: right;">1.1</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">0.1</td>
+<td style="text-align: right;">0.9</td>
+</tr>
+<tr class="odd">
+<td><strong>вместе</strong></td>
+<td style="text-align: right;">2.1</td>
+<td style="text-align: right;">3.8</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">4.0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Наибольший вклад даёт возможное изменение яркости источника на 1 % за серию. Время отсчётов в файлах не записано. Принято, что приёмник проходит расстояния по порядку: тогда медленное изменение яркости неотличимо от поглощения. Проверить его можно без нового прибора: пройти те же расстояния в обратном порядке.</p>
+</section>
+<section id="sec-years" class="level3" data-number="5.2.2">
+<h3 data-number="5.2.2" class="anchored" data-anchor-id="sec-years"><span class="header-section-number">5.2.2</span> Сравнение 2025 и 2026 годов</h3>
+<div id="tbl-absorption-change" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-absorption-change-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;5.3: Насколько <span class="math inline">\(L_a^{meas}\)</span> в июне 2026 года больше, чем в июне 2025 года. Скрипт <code>01_absorption.py</code>.
+</figcaption>
+<div aria-describedby="tbl-absorption-change-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>λ, нм</th>
+<th style="text-align: right;">прямые, м</th>
+<th style="text-align: right;">с ошибками прибора, м</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>405</td>
+<td style="text-align: right;">0.3 ± 0.1</td>
+<td style="text-align: right;">0.2 ± 0.2</td>
+</tr>
+<tr class="even">
+<td>450</td>
+<td style="text-align: right;">0.6 ± 0.2</td>
+<td style="text-align: right;">0.2 ± 0.8</td>
+</tr>
+<tr class="odd">
+<td>460</td>
+<td style="text-align: right;">1.1 ± 0.2</td>
+<td style="text-align: right;">0.6 ± 0.9</td>
+</tr>
+<tr class="even">
+<td>490</td>
+<td style="text-align: right;">1.5 ± 0.5</td>
+<td style="text-align: right;">0.5 ± 1.5</td>
+</tr>
+<tr class="odd">
+<td>532</td>
+<td style="text-align: right;">0.7 ± 0.2</td>
+<td style="text-align: right;">0.2 ± 0.8</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>По прямым вода в 2026 году прозрачнее на всех пяти длинах волн, в среднем на <span class="math inline">\(4.3\pm0.5\)</span> %. Но такую же разность даёт изменение яркости источника на 1–2 % за серию. С ошибками прибора она равна <span class="math inline">\(2\pm4\)</span> %. <strong>Изменение воды за год не доказано.</strong> Для вывода требуется измерение, в котором яркость источника контролируется.</p>
+<p>При 490 нм в марте 2026 года на глубине 1000 м получено <span class="math inline">\(22.3\pm1.1\)</span> м, в июне 2026 года <span class="math inline">\(23.5\pm1.2\)</span> м. Значения совпадают в пределах ошибок.</p>
+</section>
+</section>
+<section id="sec-slope-rte" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="sec-slope-rte"><span class="header-section-number">5.3</span> От измеренной длины к длине поглощения</h2>
+<p>Рассеянный свет сдвигает наклон прямой. Чтобы понять, в какую сторону и насколько, нужно различать три величины. Все они описывают свет на расстоянии <span class="math inline">\(R\)</span> от источника (<a href="#fig-three-lights" class="quarto-xref">Рисунок&nbsp;<span>5.2</span></a>).</p>
+<ul>
+<li><strong><span class="math inline">\(E_0\)</span>: свет со всех сторон.</strong> Он проходит через маленький шар, направление лучей не важно. Поглощение отбирает долю именно этого света: вода поглощает фотон одинаково, откуда бы он ни летел.</li>
+<li><strong><span class="math inline">\(F\)</span>: поток.</strong> Свет через площадку, обращённую к источнику: идущий от источника со знаком плюс, идущий назад со знаком минус. Наклонный луч учтён с косинусом угла. Поток показывает, сколько света уходит от источника дальше <span class="math inline">\(R\)</span>.</li>
+<li><strong><span class="math inline">\(F_+\)</span>: свет в окно прибора.</strong> То же, что <span class="math inline">\(F\)</span>, но без обратного света: окно открыто только в сторону источника. Эту величину измеряет прибор.</li>
+</ul>
+<div id="fig-three-lights" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-three-lights-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/scheme_three_lights.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-three-lights-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;5.2: Одни и те же четыре луча в трёх величинах. Синие лучи идут от источника, красный рассеян назад.
+</figcaption>
+</figure>
+</div>
+<p>Если рассеяния нет, все лучи идут прямо от источника, и три величины равны. Рассеяние их разделяет.</p>
+<p>Для точечного источника, который светит во все стороны, баланс света в шаровом слое записывается точно: <span id="eq-balance"><span class="math display">\[
+\frac{d}{dR}\left(R^2F\right)=-\frac{R^2E_0}{L_a} .
+\tag{5.2}\]</span></span></p>
+<p>Слева убыль потока, справа поглощённый свет. Рассеяние в равенство не входит: оно меняет направление фотонов и сохраняет их число. Если бы <span class="math inline">\(E_0=F=F_+\)</span>, получилась бы точная формула (<a href="#eq-slope" class="quarto-xref"><span>5.1</span></a>). Рассеяние нарушает её двумя способами:</p>
+<ul>
+<li>наклонные лучи идут более длинным путём, поэтому <span class="math inline">\(E_0&gt;F\)</span> и поток убывает быстрее, чем <span class="math inline">\(e^{-R/L_a}\)</span>. Измеренная длина становится меньше;</li>
+<li>окно не вычитает обратный свет, <span class="math inline">\(F_+&gt;F\)</span>. Измеренная длина становится больше.</li>
+</ul>
+<section id="sec-slope-exact" class="level3" data-number="5.3.1">
+<h3 data-number="5.3.1" class="anchored" data-anchor-id="sec-slope-exact"><span class="header-section-number">5.3.1</span> Источник, который светит во все стороны</h3>
+<p>Сначала рассмотрен простой источник, одинаковый во всех направлениях. Для него пакет <a href="https://github.com/NeutrinoHit/LightHit">LightHit</a> решает уравнение переноса с рассеянием и поглощением. Решение содержит все порядки рассеяния.</p>
+<div id="tbl-slope-exact" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-slope-exact-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;5.4: Насколько поглощение, найденное по прямой, больше заданного, %. Источник светит во все стороны, расстояния 1.5–7.5 м, <span class="math inline">\(L_a=18.2\)</span> м. Столбцы: если измерять <span class="math inline">\(E_0\)</span>, <span class="math inline">\(F\)</span> или <span class="math inline">\(F_+\)</span>; для <span class="math inline">\(F_+\)</span> добавлены расчёт с одним рассеянием и независимый расчёт Монте-Карло. Скрипт <code>10_exact_isotropic.py</code>.
+</figcaption>
+<div aria-describedby="tbl-slope-exact-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>вода</th>
+<th style="text-align: right;"><span class="math inline">\(E_0\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(F\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(F_+\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(F_+\)</span>, 1-й порядок</th>
+<th style="text-align: right;"><span class="math inline">\(F_+\)</span>, Монте-Карло</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>модель Рябова</td>
+<td style="text-align: right;">−3.35</td>
+<td style="text-align: right;">+1.91</td>
+<td style="text-align: right;">+0.85</td>
+<td style="text-align: right;">+0.84</td>
+<td style="text-align: right;">0.85 ± 0.01</td>
+</tr>
+<tr class="even">
+<td>вода + Петцольд</td>
+<td style="text-align: right;">−3.09</td>
+<td style="text-align: right;">+1.64</td>
+<td style="text-align: right;">+0.81</td>
+<td style="text-align: right;">+0.81</td>
+<td style="text-align: right;">0.81 ± 0.01</td>
+</tr>
+<tr class="odd">
+<td>вода + ФФ (1.22; 3.55)</td>
+<td style="text-align: right;">−3.93</td>
+<td style="text-align: right;">+2.04</td>
+<td style="text-align: right;">+1.05</td>
+<td style="text-align: right;">+1.05</td>
+<td style="text-align: right;">1.04 ± 0.01</td>
+</tr>
+<tr class="even">
+<td>вода + ФФ + пик</td>
+<td style="text-align: right;">−3.49</td>
+<td style="text-align: right;">+1.84</td>
+<td style="text-align: right;">+0.92</td>
+<td style="text-align: right;">+0.92</td>
+<td style="text-align: right;">0.92 ± 0.01</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Прямая по <span class="math inline">\(F_+\)</span> завышает поглощение на 1 %. Точное решение, расчёт с одним рассеянием и Монте-Карло совпадают.</p>
+<div id="fig-slope-exact" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-slope-exact-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/exact_isotropic.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-slope-exact-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;5.3: До каких расстояний верна формула (<a href="#eq-slope" class="quarto-xref"><span>5.1</span></a>). Источник светит во все стороны, приёмник есть плоское окно, <span class="math inline">\(L_a=18.2\)</span> м, индикатриса вода + ФФ + пик. Слева: на сколько процентов сигнал отличается от формулы, то есть от света без рассеяния. Справа: ошибка длины поглощения, найденной по наклону в точке <span class="math inline">\(R\)</span>. Четыре кривые отвечают четырём длинам рассеяния <span class="math inline">\(L_b\)</span>. Толстая кривая: <span class="math inline">\(L_b=39\)</span> м, как в Байкале, остальные показывают воду чище и мутнее. Точки: независимый расчёт Монте-Карло для <span class="math inline">\(L_b=39\)</span> м. Серая полоса: расстояния прибора.
+</figcaption>
+</figure>
+</div>
+<p><strong>На расстояниях прибора формула для такого источника применима.</strong> С расстоянием и рассеянием ошибка растёт (<a href="#fig-slope-exact" class="quarto-xref">Рисунок&nbsp;<span>5.3</span></a>):</p>
+<ul>
+<li>в байкальской воде сигнал ниже формулы на 1 % при 13 м, на 5 % при 30 м и на 10 % при 47 м, наклон завышен на 5 % при 28 м;</li>
+<li>на расстояниях прибора ошибка пропорциональна рассеянию. При длине рассеяния 10 м она равна 4 %.</li>
+</ul>
+</section>
+<section id="sec-slope-instrument" class="level3" data-number="5.3.2">
+<h3 data-number="5.3.2" class="anchored" data-anchor-id="sec-slope-instrument"><span class="header-section-number">5.3.2</span> Излучатель прибора</h3>
+<p>Излучатель прибора светит вперёд, в конус ±70°. Назад он не светит, поэтому свет, рассеянный назад, почти не восполняется: прибор считает его поглощённым. Поглощение завышено сильнее, на 3–6 %.</p>
+<p>В статье <span class="citation" data-cites="avrorin2025">(<a href="references.html#ref-avrorin2025" role="doc-biblioref"><span class="nocase">Аврорин и др.</span> 2025 г.</a>)</span> для этого введена поправка <span id="eq-correction"><span class="math display">\[
+a=a_{meas}-1.4\,\frac{b}{K+1} ,
+\tag{5.3}\]</span></span></p>
+<p>где <span class="math inline">\(a=1/L_a\)</span>, <span class="math inline">\(a_{meas}=1/L_a^{meas}\)</span>, а <span class="math inline">\(b/(K+1)=1/L_b(&gt;90°)\)</span> есть рассеяние в заднюю полусферу. Насколько она точна, показывает расчёт: поглощение задано, сигнал прибора вычислен со всеми порядками рассеяния, по нему найдена прямая.</p>
+<div id="tbl-emitter" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[24,8,14,16,12,13,13]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-emitter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;5.5: Проверка поправки (<a href="#eq-correction" class="quarto-xref"><span>5.3</span></a>) расчётом с заданной длиной <span class="math inline">\(L_a\)</span>, приёмник на 1.5–7.5 м. Все проценты взяты от заданного поглощения. Завышение вычислено двумя независимыми способами. «Точный коэффициент»: число, которое должно стоять вместо 1.4. Последний столбец: какая ошибка остаётся, если применить поправку с 1.4. Скрипт <code>11_exact_emitter.py</code>.
+</figcaption>
+<div aria-describedby="tbl-emitter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 8%">
+<col style="width: 14%">
+<col style="width: 16%">
+<col style="width: 12%">
+<col style="width: 13%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>вода</th>
+<th style="text-align: right;"><span class="math inline">\(L_a\)</span>, м</th>
+<th style="text-align: right;">завышение <span class="math inline">\(a\)</span>, LightHit, %</th>
+<th style="text-align: right;">завышение <span class="math inline">\(a\)</span>, Монте-Карло, %</th>
+<th style="text-align: right;">поправка с 1.4, %</th>
+<th style="text-align: right;">точный коэффициент</th>
+<th style="text-align: right;">ошибка <span class="math inline">\(a\)</span> после поправки, %</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>модель Рябова, 470&nbsp;нм</td>
+<td style="text-align: right;">18.2</td>
+<td style="text-align: right;">4.52</td>
+<td style="text-align: right;">4.53 ± 0.02</td>
+<td style="text-align: right;">5.6</td>
+<td style="text-align: right;">1.13</td>
+<td style="text-align: right;">−1.1</td>
+</tr>
+<tr class="even">
+<td>вода + Петцольд, 470&nbsp;нм</td>
+<td style="text-align: right;">18.2</td>
+<td style="text-align: right;">4.29</td>
+<td style="text-align: right;">4.28 ± 0.01</td>
+<td style="text-align: right;">4.6</td>
+<td style="text-align: right;">1.31</td>
+<td style="text-align: right;">−0.3</td>
+</tr>
+<tr class="odd">
+<td>вода + ФФ (1.22; 3.55), 470&nbsp;нм</td>
+<td style="text-align: right;">18.2</td>
+<td style="text-align: right;">5.50</td>
+<td style="text-align: right;">5.47 ± 0.02</td>
+<td style="text-align: right;">5.7</td>
+<td style="text-align: right;">1.36</td>
+<td style="text-align: right;">−0.2</td>
+</tr>
+<tr class="even">
+<td>вода + ФФ + пик, 470&nbsp;нм</td>
+<td style="text-align: right;">18.2</td>
+<td style="text-align: right;">4.85</td>
+<td style="text-align: right;">4.83 ± 0.01</td>
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1.31</td>
+<td style="text-align: right;">−0.3</td>
+</tr>
+<tr class="odd">
+<td>модель Рябова, 405&nbsp;нм</td>
+<td style="text-align: right;">7.7</td>
+<td style="text-align: right;">3.27</td>
+<td style="text-align: right;">3.27 ± 0.01</td>
+<td style="text-align: right;">3.8</td>
+<td style="text-align: right;">1.22</td>
+<td style="text-align: right;">−0.5</td>
+</tr>
+<tr class="even">
+<td>модель Рябова, 520&nbsp;нм</td>
+<td style="text-align: right;">16.9</td>
+<td style="text-align: right;">2.83</td>
+<td style="text-align: right;">2.82 ± 0.01</td>
+<td style="text-align: right;">3.5</td>
+<td style="text-align: right;">1.14</td>
+<td style="text-align: right;">−0.6</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Как читать таблицу.</strong> Для модели Рябова при 470 нм прибор завышает поглощение на 4.5 %. Точный коэффициент 1.13 меньше 1.4 на четверть, поэтому поправка снимает 5.6 % вместо 4.5 %. Остаётся разность −1.1 %. Коэффициент ошибается сильно, но сама поправка мала, и поглощение меняется всего на 1 %.</p>
+<div id="fig-emitter" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-emitter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/exact_emitter.png" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-emitter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;5.4: Завышение поглощения в зависимости от рассеяния назад. Точки: точный расчёт для разных индикатрис. Прямая: поправка с коэффициентом 1.4.
+</figcaption>
+</figure>
+</div>
+<p><strong>Поправка (<a href="#eq-correction" class="quarto-xref"><span>5.3</span></a>) приближённая.</strong> Знак и порядок величины у неё верные, а постоянного коэффициента не существует:</p>
+<ul>
+<li>он зависит от индикатрисы, от 1.13 до 1.36 для рассмотренных моделей;</li>
+<li>при том же рассеянии он растёт с поглощением: от 1.09–1.26 при <span class="math inline">\(L_a=33\)</span> м до 1.22–1.45 при <span class="math inline">\(L_a=8\)</span> м.</li>
+</ul>
+<p><strong>В этом отчёте поправка не используется.</strong> Разность <span class="math inline">\(1/L_a^{meas}-1/L_a\)</span> вычислена прямо, для индикатрисы из <a href="../chapters/10_joint_fit.html">совместного анализа</a> и настоящих расстояний прибора. При 460 нм она равна <span class="math inline">\(5.0\pm0.4\)</span> % поглощения.</p>
+<p><strong>Рекомендация.</strong> Если индикатриса известна, разность следует считать прямо, программой из <a href="../chapters/13_code.html">главы 13</a>. Для быстрой оценки достаточно коэффициента 1.3 и измеренного <span class="math inline">\(L_b(&gt;90°)\)</span>: ошибка поглощения будет около 1 %.</p>
+</section>
+</section>
+<section id="sec-spectrum" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="sec-spectrum"><span class="header-section-number">5.4</span> Спектр поглощения от 400 до 615 нм</h2>
+<p>В июне 2025 года длина волны плавно перестраивалась при двух расстояниях, <span class="math inline">\(R_1=1.525\)</span> м и <span class="math inline">\(R_2=7.186\)</span> м. Два расстояния дают наклон для каждой длины волны: <span id="eq-spectrum"><span class="math display">\[
+\frac{1}{L_a^{meas}(\lambda)}=\frac{1}{R_2-R_1}\,\ln\frac{N(R_1,\lambda)\,R_1^2}{N(R_2,\lambda)\,R_2^2} .
+\tag{5.4}\]</span></span></p>
+<p>Между двумя сканами могла измениться яркость источника, а длина волны каждый раз устанавливается заново. Поэтому кривая привязана к пяти значениям того же дня, измеренным на 25 расстояниях (<a href="#tbl-absorption" class="quarto-xref">Таблица&nbsp;<span>5.1</span></a>). Привязка потребовала изменения яркости на 2 % и сдвига длины волны между сканами на 0.11 нм, <span class="math inline">\(\chi^2/\mathrm{ndf}=5.3/3\)</span>. Затем, как и выше, вычтен вклад рассеяния.</p>
+<div id="fig-spectrum" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-spectrum-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/spectrum.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-spectrum-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;5.5: Длина поглощения, июнь 2025 года. Слева: синяя кривая есть измерение на двух расстояниях, полоса есть его полная ошибка; чёрные точки есть измерение на 25 расстояниях; фиолетовая кривая есть модель (<a href="04_models.html#eq-yellow" class="quarto-xref"><span>4.7</span></a>), вода при 3.4 °C и растворённые примеси; пунктир есть чистая вода при 3.4 °C без примесей. Справа: отличие измеренного поглощения от модели в красной области, если взять воду лаборатории, 22 °C, или воду озера, 3.4 °C.
+</figcaption>
+</figure>
+</div>
+<div id="tbl-spectrum" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-spectrum-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;5.6: Длина поглощения <span class="math inline">\(L_a\)</span> по спектру, м. Последний столбец: какую долю поглощения даёт чистая вода, остальное дают примеси. Скрипт <code>08_water.py</code>.
+</figcaption>
+<div aria-describedby="tbl-spectrum-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>λ, нм</th>
+<th style="text-align: right;"><span class="math inline">\(L_a\)</span>, два расстояния</th>
+<th style="text-align: right;"><span class="math inline">\(L_a\)</span>, 25 расстояний</th>
+<th style="text-align: right;"><span class="math inline">\(L_a\)</span>, чистая вода 3.4 °C</th>
+<th style="text-align: right;">доля воды в поглощении, %</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>410</td>
+<td style="text-align: right;">8.5 ± 0.2</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">211</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="even">
+<td>420</td>
+<td style="text-align: right;">10.1 ± 0.5</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">220</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td>430</td>
+<td style="text-align: right;">12.2 ± 0.5</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">202</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td>440</td>
+<td style="text-align: right;">14.2 ± 0.6</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">157</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr class="odd">
+<td>450</td>
+<td style="text-align: right;">16.8 ± 0.9</td>
+<td style="text-align: right;">16.7 ± 0.7</td>
+<td style="text-align: right;">108</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr class="even">
+<td>460</td>
+<td style="text-align: right;">18.7 ± 0.9</td>
+<td style="text-align: right;">18.8 ± 0.8</td>
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr class="odd">
+<td>470</td>
+<td style="text-align: right;">20.5 ± 1.1</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr class="even">
+<td>480</td>
+<td style="text-align: right;">23.4 ± 1.5</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td>490</td>
+<td style="text-align: right;">23.1 ± 1.5</td>
+<td style="text-align: right;">24.1 ± 1.3</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">35</td>
+</tr>
+<tr class="even">
+<td>500</td>
+<td style="text-align: right;">23.2 ± 1.4</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">49.0</td>
+<td style="text-align: right;">47</td>
+</tr>
+<tr class="odd">
+<td>520</td>
+<td style="text-align: right;">18.9 ± 0.9</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">25.6</td>
+<td style="text-align: right;">74</td>
+</tr>
+<tr class="even">
+<td>540</td>
+<td style="text-align: right;">16.6 ± 0.7</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">21.1</td>
+<td style="text-align: right;">79</td>
+</tr>
+<tr class="odd">
+<td>560</td>
+<td style="text-align: right;">13.8 ± 0.5</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">16.2</td>
+<td style="text-align: right;">85</td>
+</tr>
+<tr class="even">
+<td>580</td>
+<td style="text-align: right;">9.9 ± 0.3</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">11.6</td>
+<td style="text-align: right;">85</td>
+</tr>
+<tr class="odd">
+<td>600</td>
+<td style="text-align: right;">4.9 ± 0.1</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">5.0</td>
+<td style="text-align: right;">98</td>
+</tr>
+<tr class="even">
+<td>610</td>
+<td style="text-align: right;">4.32 ± 0.09</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">106</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Модель имеет два параметра, найденные по длинам волн до 540 нм: поглощение примесей при 390 нм <span class="math inline">\(a_y=0.158\)</span> м<sup>−1</sup>, то есть длина 6.3 м, и скорость его убывания <span class="math inline">\(S_y=0.018\)</span> нм<sup>−1</sup>. На каждые 55 нм примеси поглощают слабее в <span class="math inline">\(e\)</span> раз.</p>
+<ul>
+<li><strong>Самая прозрачная область</strong> лежит при 480–500 нм, <span class="math inline">\(L_a\approx23\)</span> м. Слева от неё поглощают примеси, справа сама вода.</li>
+<li><strong>Синяя область.</strong> При 410 нм длина поглощения в 25 раз меньше, чем у чистой воды. Почти всё поглощение создано примесями.</li>
+<li><strong>Красная область.</strong> После 590 нм поглощает почти только вода, и здесь видна её температура.</li>
+</ul>
+<section id="sec-temperature" class="level3" data-number="5.4.1">
+<h3 data-number="5.4.1" class="anchored" data-anchor-id="sec-temperature"><span class="header-section-number">5.4.1</span> Температура воды</h3>
+<p>Таблица поглощения чистой воды измерена при 22 °C. Глубокая вода Байкала имеет 3.4 °C. В холодной воде поглощение около 600 нм слабее: разность 19 °C меняет его на 0.020 м<sup>−1</sup>, то есть на 9 %.</p>
+<div id="tbl-temperature" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-temperature-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;5.7: Измеренная длина поглощения и модель «вода и примеси» при двух температурах воды, м. Столбцы «отличие»: насколько измеренное поглощение больше или меньше модели. Последний столбец: ошибка измерения и температурной поправки. Скрипт <code>08_water.py</code>.
+</figcaption>
+<div aria-describedby="tbl-temperature-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 11%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>λ, нм</th>
+<th style="text-align: right;"><span class="math inline">\(L_a\)</span>, измерено</th>
+<th style="text-align: right;">расчёт, 22 °C</th>
+<th style="text-align: right;">расчёт, 3.4 °C</th>
+<th style="text-align: right;"><span class="math inline">\(a\)</span>: отличие при 22 °C, %</th>
+<th style="text-align: right;"><span class="math inline">\(a\)</span>: отличие при 3.4 °C, %</th>
+<th style="text-align: right;">ошибка, %</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>580</td>
+<td style="text-align: right;">9.9 ± 0.3</td>
+<td style="text-align: right;">10.6</td>
+<td style="text-align: right;">11.0</td>
+<td style="text-align: right;">+7</td>
+<td style="text-align: right;">+11</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="even">
+<td>590</td>
+<td style="text-align: right;">7.2 ± 0.2</td>
+<td style="text-align: right;">7.2</td>
+<td style="text-align: right;">7.7</td>
+<td style="text-align: right;">+0</td>
+<td style="text-align: right;">+8</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="odd">
+<td>596</td>
+<td style="text-align: right;">5.9 ± 0.1</td>
+<td style="text-align: right;">5.5</td>
+<td style="text-align: right;">6.1</td>
+<td style="text-align: right;">−6</td>
+<td style="text-align: right;">+4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td>600</td>
+<td style="text-align: right;">4.9 ± 0.1</td>
+<td style="text-align: right;">4.4</td>
+<td style="text-align: right;">4.9</td>
+<td style="text-align: right;">−9</td>
+<td style="text-align: right;">−0</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="odd">
+<td>604</td>
+<td style="text-align: right;">4.35 ± 0.10</td>
+<td style="text-align: right;">3.9</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">−10</td>
+<td style="text-align: right;">−3</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>610</td>
+<td style="text-align: right;">4.32 ± 0.09</td>
+<td style="text-align: right;">3.7</td>
+<td style="text-align: right;">4.0</td>
+<td style="text-align: right;">−13</td>
+<td style="text-align: right;">−7</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td>616</td>
+<td style="text-align: right;">4.15 ± 0.10</td>
+<td style="text-align: right;">3.7</td>
+<td style="text-align: right;">3.9</td>
+<td style="text-align: right;">−11</td>
+<td style="text-align: right;">−7</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<ul>
+<li><strong>При 600 нм температура объясняет всё отличие</strong>: с водой лаборатории оно равно −9 %, с водой озера исчезает.</li>
+<li><strong>При 610 нм она объясняет половину</strong>: остаётся <span class="math inline">\(-7\pm2\)</span> %, вода прозрачнее, чем должна быть.</li>
+<li><strong>При 580–590 нм знак обратный</strong>, +8–11 %. Там поглощение быстро растёт с длиной волны, и ошибка шкалы в 1 нм даёт несколько процентов.</li>
+</ul>
+<p>Чтобы понять остаток, вся кривая от 402 до 616 нм описана моделью, в которой шкала длин волн может быть сдвинута, а в луче может быть посторонний свет других длин волн:</p>
+<div id="tbl-monochromator" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-monochromator-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;5.8: Описание всей кривой, 108 длин волн от 402 до 616 нм. Принятая ошибка шкалы 1 нм. Скрипт <code>08_water.py</code>.
+</figcaption>
+<div aria-describedby="tbl-monochromator-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>вода</th>
+<th style="text-align: right;">сдвиг шкалы, нм</th>
+<th style="text-align: right;">посторонний свет, %</th>
+<th style="text-align: right;"><span class="math inline">\(\chi^2\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>22 °C</td>
+<td style="text-align: right;">−0.9</td>
+<td style="text-align: right;">нет</td>
+<td style="text-align: right;">378</td>
+</tr>
+<tr class="even">
+<td>22 °C</td>
+<td style="text-align: right;">+1.4</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">92</td>
+</tr>
+<tr class="odd">
+<td>3.4 °C</td>
+<td style="text-align: right;">+0.9</td>
+<td style="text-align: right;">нет</td>
+<td style="text-align: right;">130</td>
+</tr>
+<tr class="even">
+<td>3.4 °C</td>
+<td style="text-align: right;">+2.2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">60</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Без постороннего света вода озера описывает кривую намного лучше воды лаборатории при том же сдвиге шкалы. Остаток исчезает, если 4 % света источника приходит на других длинах волн: такой свет поглощается слабее красного и доходит до дальнего приёмника. Сдвиг 2.2 нм при этом вдвое больше принятой ошибки шкалы. Был ли посторонний свет, по этим данным установить нельзя, нужно отдельное измерение (<a href="../chapters/12_open_questions.html#sec-task-red">задача</a>).</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-avrorin2025" class="csl-entry" role="listitem">
+<span class="nocase">Аврорин, А. В., А. Д. Аврорин, В. М. Айнутдинов, и др.</span> 2025 г. <span>«Приборы и методы долговременного мониторинга гидрооптических характеристик глубинных вод оз. Байкал»</span>. <em>Оптика атмосферы и океана</em> 38 (5): 367–75. <a href="https://doi.org/10.15372/AOO20250506">https://doi.org/10.15372/AOO20250506</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Explanations of the elements with the class "tip": on hover, on keyboard focus and on touch.
+// Without the script the browser shows the attribute title itself.
+document.addEventListener("DOMContentLoaded", function () {
+  if (typeof window.tippy !== "function") return;
+  document.querySelectorAll(".tip[title]").forEach(function (element) {
+    const text = element.getAttribute("title");
+    element.removeAttribute("title");
+    window.tippy(element, {
+      content: text,
+      appendTo: document.body,
+      maxWidth: 340,
+      placement: "top-start",
+      trigger: "mouseenter focus click",
+      theme: "light-border tip-note"
+    });
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Скопировано");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Скопировано");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/04_models.html" class="pagination-link" aria-label="Модели воды">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Модели воды</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/06_screens.html" class="pagination-link" aria-label="Экраны">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Экраны</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© Дмитрий В. Наумов, Даниил Кучеров</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>NeutrinoHit</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

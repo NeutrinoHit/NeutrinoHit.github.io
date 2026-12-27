@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Обозначения – Вода Байкала по данным BAIKAL-5D</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/01_instruments.html" rel="next">
+<link href="../index.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-5553d5711c76998bda8d8ddd367fab74.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Поиск не дал результатов",
+    "search-matching-documents-text": "Результаты поиска",
+    "search-copy-link-title": "Скопировать ссылку",
+    "search-hide-matches-text": "Скрыть дополнительные результаты",
+    "search-more-match-text": "дополнительный результат в этом документе",
+    "search-more-matches-text": "дополнительных результата(-ов) в этом документе",
+    "search-clear-button-title": "Очистить",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Отменить",
+    "search-submit-button-title": "Найти",
+    "search-label": "Поиск"
+  }
+}</script>
+<meta name="robots" content="noindex">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml-full.min.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../shared/site/book.css">
+<link rel="stylesheet" href="../shared/site/local.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/notation.html">Обозначения</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Поиск" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Вода Байкала по данным BAIKAL-5D</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Поиск"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Введение</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/notation.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Обозначения</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Приборы, данные, модели</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01_instruments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Приборы и измеряемые величины</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02_data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Данные</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03_uncertainties.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Неопределённости</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04_models.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Модели воды</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Измерения</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05_absorption.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Поглощение</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06_screens.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Экраны</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07_narrow_beam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Узкий луч</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08_turned_emitter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Прибор №4 и рассеяние назад</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Расчёт и выводы</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09_calculation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Модели и измерения</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10_joint_fit.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Совместный анализ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11_gvd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Распространение света на 20–100 м</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12_open_questions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Нерешённые вопросы и задачи</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13_code.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Код</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14_registry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Реестр проверок</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Источники</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Содержание</h2>
+   
+  <ul class="collapse">
+  <li><a href="#вода" id="toc-вода" class="nav-link active" data-scroll-target="#вода">Вода</a></li>
+  <li><a href="#измерения" id="toc-измерения" class="nav-link" data-scroll-target="#измерения">Измерения</a></li>
+  <li><a href="#модели-воды" id="toc-модели-воды" class="nav-link" data-scroll-target="#модели-воды">Модели воды</a></li>
+  <li><a href="#неопределённости" id="toc-неопределённости" class="nav-link" data-scroll-target="#неопределённости">Неопределённости</a></li>
+  <li><a href="#sec-dictionary" id="toc-sec-dictionary" class="nav-link" data-scroll-target="#sec-dictionary">Словарь: статья и доклады Е. В. Рябова</a></li>
+  <li><a href="#приборы" id="toc-приборы" class="nav-link" data-scroll-target="#приборы">Приборы</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Обозначения</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Результаты даны в виде длин, в метрах. В формулах стоят обратные величины <span class="math inline">\(a=1/L_a\)</span> и <span class="math inline">\(b=1/L_b\)</span>: при нескольких процессах складываются именно они.</p>
+<p>Номер в последнем столбце ведёт к формуле. При наведении на номер формула показывается на месте.</p>
+<section id="вода" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="вода">Вода</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>обозначение</th>
+<th>смысл</th>
+<th>единица</th>
+<th style="text-align: right;">формула</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(L_a=1/a\)</span></td>
+<td>длина поглощения: на этом пути поглощается 63 % света</td>
+<td>м</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(L_b=1/b\)</span></td>
+<td>длина рассеяния на все углы: средний путь до рассеяния</td>
+<td>м</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(L_b(&gt;\theta)\)</span></td>
+<td>длина рассеяния на углы больше <span class="math inline">\(\theta\)</span></td>
+<td>м</td>
+<td style="text-align: right;"><a href="01_instruments.html#eq-above" class="quarto-xref"><span>1.3</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(L_{tr}\)</span></td>
+<td>транспортная длина рассеяния: путь, на котором свет забывает направление</td>
+<td>м</td>
+<td style="text-align: right;"><a href="01_instruments.html#eq-transport" class="quarto-xref"><span>1.5</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span></td>
+<td>показатели поглощения и рассеяния</td>
+<td>м<sup>−1</sup></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(c=a+b\)</span></td>
+<td>показатель ослабления</td>
+<td>м<sup>−1</sup></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\gamma\)</span></td>
+<td>угол рассеяния</td>
+<td>рад или °</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(p(\gamma)\)</span></td>
+<td>индикатриса, интеграл по всем направлениям равен 1</td>
+<td>ср<sup>−1</sup></td>
+<td style="text-align: right;"><a href="01_instruments.html#eq-norm" class="quarto-xref"><span>1.1</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\beta(\gamma)=b\,p(\gamma)\)</span></td>
+<td>рассеяние на единицу пути и единицу телесного угла</td>
+<td>м<sup>−1</sup> ср<sup>−1</sup></td>
+<td style="text-align: right;"><a href="01_instruments.html#eq-beta" class="quarto-xref"><span>1.2</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(g\)</span></td>
+<td>средний косинус угла рассеяния</td>
+<td></td>
+<td style="text-align: right;"><a href="01_instruments.html#eq-g" class="quarto-xref"><span>1.4</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(K\)</span></td>
+<td>отношение рассеяния вперёд (<span class="math inline">\(\gamma&lt;90°\)</span>) к рассеянию назад (<span class="math inline">\(\gamma&gt;90°\)</span>)</td>
+<td></td>
+<td style="text-align: right;"><a href="01_instruments.html#eq-ratio" class="quarto-xref"><span>1.6</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(1/(K+1)\)</span></td>
+<td>доля рассеяния назад; при <span class="math inline">\(K=9\)</span> равна 10 %</td>
+<td></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="измерения" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="измерения">Измерения</h2>
+<p>Индекс <span class="math inline">\(meas\)</span> (measured) отмечает величину, полученную прямо из показаний прибора, до поправок.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>обозначение</th>
+<th>смысл</th>
+<th>единица</th>
+<th style="text-align: right;">формула</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(R\)</span></td>
+<td>расстояние от источника до приёмника</td>
+<td>м</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(N_{open}\)</span>, <span class="math inline">\(N_{close}\)</span></td>
+<td>счёт без экрана и с экраном, закрывающим прямой свет</td>
+<td>Гц</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(L_a^{meas}\)</span></td>
+<td>длина поглощения по наклону прямой; меньше <span class="math inline">\(L_a\)</span> на 3–6 %</td>
+<td>м</td>
+<td style="text-align: right;"><a href="05_absorption.html#eq-slope" class="quarto-xref"><span>5.1</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(L_b^{meas}(1°)\)</span></td>
+<td>длина рассеяния по сигналу за экраном с углом тени 1°; больше <span class="math inline">\(L_b\)</span></td>
+<td>м</td>
+<td style="text-align: right;"><a href="06_screens.html#eq-screen" class="quarto-xref"><span>6.1</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(X=L_b^{meas}(1°)/L_b\)</span></td>
+<td>множитель перехода к полному рассеянию, зависит от индикатрисы</td>
+<td></td>
+<td style="text-align: right;"><a href="06_screens.html#eq-factor" class="quarto-xref"><span>6.2</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\alpha\)</span></td>
+<td>угол между узким лучом и направлением на приёмник; у прибора №4 угол поворота излучателя</td>
+<td>°</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(N(\alpha)\)</span></td>
+<td>счёт при повороте узкого луча</td>
+<td>Гц</td>
+<td style="text-align: right;"><a href="07_narrow_beam.html#eq-beam" class="quarto-xref"><span>7.1</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(N_A\)</span>, <span class="math inline">\(N_C\)</span></td>
+<td>счёт прибора №4: излучатель направлен на приёмник, прямой свет закрыт (A); излучатель повёрнут на 95–155° (C)</td>
+<td>Гц</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(K_1=N_A/N_C\)</span></td>
+<td>измеряемое отношение; в рассмотренных моделях больше <span class="math inline">\(K\)</span> в 8–10 раз</td>
+<td></td>
+<td style="text-align: right;"><a href="08_turned_emitter.html#eq-rotating" class="quarto-xref"><span>8.1</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(E_0\)</span></td>
+<td>свет, проходящий через маленький шар со всех сторон</td>
+<td></td>
+<td style="text-align: right;"><a href="05_absorption.html#eq-balance" class="quarto-xref"><span>5.2</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(F\)</span></td>
+<td>поток через площадку: свет от источника минус свет назад</td>
+<td></td>
+<td style="text-align: right;"><a href="05_absorption.html#eq-balance" class="quarto-xref"><span>5.2</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(F_+\)</span></td>
+<td>свет, входящий в плоское окно, обращённое к источнику; его измеряет прибор</td>
+<td></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(u\)</span></td>
+<td>положение оси от края пластины 12×6 см; при <span class="math inline">\(u&lt;0\)</span> ось закрыта пластиной</td>
+<td>мм</td>
+<td style="text-align: right;"><a href="06_screens.html#eq-moving" class="quarto-xref"><span>6.4</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(D(\rho)\)</span></td>
+<td>рассеянный свет через единицу площади плоскости экранов на расстоянии <span class="math inline">\(\rho\)</span> от оси, делённый на прямой</td>
+<td>м<sup>−2</sup></td>
+<td style="text-align: right;"><a href="06_screens.html#eq-halo" class="quarto-xref"><span>6.3</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(e\)</span>, <span class="math inline">\(L\)</span></td>
+<td>наибольшая доля добавочного света и расстояние, на котором он нарастает</td>
+<td>%, мм</td>
+<td style="text-align: right;"><a href="10_joint_fit.html#eq-light" class="quarto-xref"><span>10.1</span></a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="модели-воды" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="модели-воды">Модели воды</h2>
+<p>Формулы и графики приведены в <a href="../chapters/04_models.html">главе «Модели воды»</a>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>обозначение</th>
+<th>смысл</th>
+<th>единица</th>
+<th style="text-align: right;">формула</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ФФ</td>
+<td>формула Фурнье–Форана для рассеяния на частицах</td>
+<td></td>
+<td style="text-align: right;"><a href="04_models.html#eq-ff" class="quarto-xref"><span>4.2</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(n\)</span></td>
+<td>показатель преломления частиц относительно воды</td>
+<td></td>
+<td style="text-align: right;"><a href="04_models.html#eq-ff" class="quarto-xref"><span>4.2</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\mu\)</span></td>
+<td>показатель степени распределения частиц по размерам</td>
+<td></td>
+<td style="text-align: right;"><a href="04_models.html#eq-ff" class="quarto-xref"><span>4.2</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(s\)</span></td>
+<td>крутизна узкого пика <span class="math inline">\(e^{-s\gamma}\)</span></td>
+<td>рад<sup>−1</sup></td>
+<td style="text-align: right;"><a href="04_models.html#eq-peak" class="quarto-xref"><span>4.3</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(f\)</span></td>
+<td>доля пика в рассеянии на частицах</td>
+<td></td>
+<td style="text-align: right;"><a href="04_models.html#eq-mixture" class="quarto-xref"><span>4.4</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(b_w\)</span>, <span class="math inline">\(p_w\)</span></td>
+<td>рассеяние чистой воды и его индикатриса</td>
+<td>м<sup>−1</sup>, ср<sup>−1</sup></td>
+<td style="text-align: right;"><a href="04_models.html#eq-water" class="quarto-xref"><span>4.1</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(q(\gamma)\)</span></td>
+<td>рассеяние на частицах при 460 нм без заданной формулы</td>
+<td>м<sup>−1</sup> ср<sup>−1</sup></td>
+<td style="text-align: right;"><a href="04_models.html#eq-free" class="quarto-xref"><span>4.6</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\kappa\)</span></td>
+<td>рассеяние на частицах меняется как <span class="math inline">\(\lambda^{-\kappa}\)</span></td>
+<td></td>
+<td style="text-align: right;"><a href="04_models.html#eq-free" class="quarto-xref"><span>4.6</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(a_w(T)\)</span></td>
+<td>поглощение чистой воды при температуре <span class="math inline">\(T\)</span></td>
+<td>м<sup>−1</sup></td>
+<td style="text-align: right;"><a href="04_models.html#eq-yellow" class="quarto-xref"><span>4.7</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(a_y\)</span>, <span class="math inline">\(S_y\)</span></td>
+<td>поглощение примесей при 390 нм и скорость его убывания с длиной волны</td>
+<td>м<sup>−1</sup>, нм<sup>−1</sup></td>
+<td style="text-align: right;"><a href="04_models.html#eq-yellow" class="quarto-xref"><span>4.7</span></a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="неопределённости" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="неопределённости">Неопределённости</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>обозначение</th>
+<th>смысл</th>
+<th>единица</th>
+<th style="text-align: right;">формула</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(\sigma_j\)</span></td>
+<td>принятый размер ошибки номер <span class="math inline">\(j\)</span></td>
+<td>разная</td>
+<td style="text-align: right;"><a href="03_uncertainties.html#eq-shift" class="quarto-xref"><span>3.1</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(\xi_j\)</span></td>
+<td>отклонение прибора от описания в единицах <span class="math inline">\(\sigma_j\)</span></td>
+<td></td>
+<td style="text-align: right;"><a href="03_uncertainties.html#eq-shift" class="quarto-xref"><span>3.1</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\chi^2\)</span></td>
+<td>мера отличия расчёта от данных вместе с ошибками приборов</td>
+<td></td>
+<td style="text-align: right;"><a href="03_uncertainties.html#eq-chi" class="quarto-xref"><span>3.2</span></a></td>
+</tr>
+<tr class="even">
+<td>ndf</td>
+<td>число степеней свободы: число данных минус число найденных по ним величин</td>
+<td></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\chi^2_{PG}\)</span></td>
+<td>мера расхождения наборов данных между собой</td>
+<td></td>
+<td style="text-align: right;"><a href="10_joint_fit.html#eq-pg" class="quarto-xref"><span>10.2</span></a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-dictionary" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="sec-dictionary">Словарь: статья и доклады Е. В. Рябова</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>у Рябова</th>
+<th>в отчёте</th>
+<th>на что обратить внимание</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(a_{mes}\)</span></td>
+<td><span class="math inline">\(1/L_a^{meas}\)</span></td>
+<td>наклон прямой, без поправки</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(a\)</span>, <span class="math inline">\(L_a\)</span></td>
+<td><span class="math inline">\(1/L_a\)</span>, <span class="math inline">\(L_a\)</span></td>
+<td>в статье 2025 года и докладах 2026 года с поправкой <span class="math inline">\(1.4\,b/(K+1)\)</span>, в статье 2023 года без неё</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(b_{mes}\)</span>, <span class="math inline">\(b_{fwd}^{1°}\)</span>, <span class="math inline">\(b_{изм}\)</span></td>
+<td><span class="math inline">\(1/L_b^{meas}(1°)\)</span></td>
+<td>рассеяние по экрану 1°, без множителя <span class="math inline">\(X\)</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(b_{fwd}^{2°}\)</span></td>
+<td><span class="math inline">\(1/L_b^{meas}(2°)\)</span></td>
+<td>то же по экрану 2°</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(L_b\)</span></td>
+<td><span class="math inline">\(L_b\)</span> или <span class="math inline">\(L_b^{meas}(1°)\)</span></td>
+<td>в статье 2025 года и докладах 2026 года с множителем <span class="math inline">\(X\)</span>; в работе 2023 года и докладе 2024 года без него, тогда это <span class="math inline">\(L_b^{meas}(1°)\)</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(X\)</span></td>
+<td><span class="math inline">\(X\)</span></td>
+<td>1.72, 1.65 и 1.6 в статье для однократного рассеяния; со всеми порядками 1.5</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(\chi(\gamma)\)</span>, <span class="math inline">\(\chi_M(\gamma, A, s)\)</span></td>
+<td><span class="math inline">\(p(\gamma)\)</span></td>
+<td>у Рябова нормировка произвольная, у <span class="math inline">\(p\)</span> интеграл равен 1</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(K\)</span>, «коэффициент асимметрии»</td>
+<td><span class="math inline">\(K\)</span></td>
+<td>одно и то же</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(K_1=A/C\)</span></td>
+<td><span class="math inline">\(K_1=N_A/N_C\)</span></td>
+<td>одно и то же</td>
+</tr>
+<tr class="even">
+<td>алгоритм A1</td>
+<td>прямая по многим расстояниям</td>
+<td><a href="../chapters/05_absorption.html#sec-line">раздел «Измеренная длина поглощения»</a></td>
+</tr>
+<tr class="odd">
+<td>алгоритм A2</td>
+<td>скан длины волны на двух расстояниях</td>
+<td><a href="../chapters/05_absorption.html#sec-spectrum">раздел «Спектр поглощения»</a></td>
+</tr>
+<tr class="even">
+<td>алгоритмы S1, S2</td>
+<td>сигнал за экраном при одной длине волны и по спектру</td>
+<td>в отчёте использован полный скан экранов</td>
+</tr>
+<tr class="odd">
+<td>экраны 4.1, 4.2</td>
+<td>диски 1° и 2°</td>
+<td>4.3 есть экран поворотного излучателя прибора №4</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="приборы" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="приборы">Приборы</h2>
+<p>BAIKAL-5D есть серия из четырёх приборов. Номера присвоены Е. В. Рябовым, глубины и даты приведены по его докладу от 2 декабря 2026 года.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 30%">
+<col style="width: 23%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>прибор</th>
+<th>установлен</th>
+<th style="text-align: right;">глубина, м</th>
+<th>данные в отчёте</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>№1</td>
+<td>март 2020</td>
+<td style="text-align: right;">1250</td>
+<td>файлы не передавались</td>
+</tr>
+<tr class="even">
+<td>№2</td>
+<td>март 2021</td>
+<td style="text-align: right;">1180</td>
+<td>поглощение, экраны, узкий луч</td>
+</tr>
+<tr class="odd">
+<td>№3</td>
+<td>март 2023</td>
+<td style="text-align: right;">1100</td>
+<td>файлы не передавались</td>
+</tr>
+<tr class="even">
+<td>№4</td>
+<td>март 2026</td>
+<td style="text-align: right;">700</td>
+<td>поворотный излучатель, измерен на глубинах 700, 1000 и 1200 м</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+// Explanations of the elements with the class "tip": on hover, on keyboard focus and on touch.
+// Without the script the browser shows the attribute title itself.
+document.addEventListener("DOMContentLoaded", function () {
+  if (typeof window.tippy !== "function") return;
+  document.querySelectorAll(".tip[title]").forEach(function (element) {
+    const text = element.getAttribute("title");
+    element.removeAttribute("title");
+    window.tippy(element, {
+      content: text,
+      appendTo: document.body,
+      maxWidth: 340,
+      placement: "top-start",
+      trigger: "mouseenter focus click",
+      theme: "light-border tip-note"
+    });
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Скопировано");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Скопировано");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../index.html" class="pagination-link" aria-label="Введение">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Введение</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/01_instruments.html" class="pagination-link" aria-label="Приборы и измеряемые величины">
+        <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Приборы и измеряемые величины</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© Дмитрий В. Наумов, Даниил Кучеров</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>NeutrinoHit</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

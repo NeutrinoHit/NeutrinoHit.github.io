@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2&nbsp; Данные – Вода Байкала по данным BAIKAL-5D</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/03_uncertainties.html" rel="next">
+<link href="../chapters/01_instruments.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-5553d5711c76998bda8d8ddd367fab74.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Поиск не дал результатов",
+    "search-matching-documents-text": "Результаты поиска",
+    "search-copy-link-title": "Скопировать ссылку",
+    "search-hide-matches-text": "Скрыть дополнительные результаты",
+    "search-more-match-text": "дополнительный результат в этом документе",
+    "search-more-matches-text": "дополнительных результата(-ов) в этом документе",
+    "search-clear-button-title": "Очистить",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Отменить",
+    "search-submit-button-title": "Найти",
+    "search-label": "Поиск"
+  }
+}</script>
+<meta name="robots" content="noindex">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml-full.min.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../shared/site/book.css">
+<link rel="stylesheet" href="../shared/site/local.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01_instruments.html">Приборы, данные, модели</a></li><li class="breadcrumb-item"><a href="../chapters/02_data.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Данные</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Поиск" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Вода Байкала по данным BAIKAL-5D</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Поиск"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Введение</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/notation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Обозначения</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Приборы, данные, модели</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01_instruments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Приборы и измеряемые величины</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02_data.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Данные</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03_uncertainties.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Неопределённости</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04_models.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Модели воды</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Измерения</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05_absorption.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Поглощение</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06_screens.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Экраны</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07_narrow_beam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Узкий луч</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08_turned_emitter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Прибор №4 и рассеяние назад</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Расчёт и выводы</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09_calculation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Модели и измерения</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10_joint_fit.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Совместный анализ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11_gvd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Распространение света на 20–100 м</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12_open_questions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Нерешённые вопросы и задачи</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13_code.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Код</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14_registry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Реестр проверок</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Источники</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Содержание</h2>
+   
+  <ul class="collapse">
+  <li><a href="#состав" id="toc-состав" class="nav-link active" data-scroll-target="#состав"><span class="header-section-number">2.1</span> Состав</a></li>
+  <li><a href="#таблицы" id="toc-таблицы" class="nav-link" data-scroll-target="#таблицы"><span class="header-section-number">2.2</span> Таблицы</a></li>
+  <li><a href="#вид-исходных-файлов" id="toc-вид-исходных-файлов" class="nav-link" data-scroll-target="#вид-исходных-файлов"><span class="header-section-number">2.3</span> Вид исходных файлов</a></li>
+  <li><a href="#длина-волны" id="toc-длина-волны" class="nav-link" data-scroll-target="#длина-волны"><span class="header-section-number">2.4</span> Длина волны</a></li>
+  <li><a href="#фон" id="toc-фон" class="nav-link" data-scroll-target="#фон"><span class="header-section-number">2.5</span> Фон</a></li>
+  <li><a href="#sec-monitors" id="toc-sec-monitors" class="nav-link" data-scroll-target="#sec-monitors"><span class="header-section-number">2.6</span> Стабильность отсчётов</a></li>
+  <li><a href="#выбросы" id="toc-выбросы" class="nav-link" data-scroll-target="#выбросы"><span class="header-section-number">2.7</span> Выбросы</a></li>
+  <li><a href="#отсутствующие-сведения" id="toc-отсутствующие-сведения" class="nav-link" data-scroll-target="#отсутствующие-сведения"><span class="header-section-number">2.8</span> Отсутствующие сведения</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01_instruments.html">Приборы, данные, модели</a></li><li class="breadcrumb-item"><a href="../chapters/02_data.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Данные</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Данные</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="состав" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="состав"><span class="header-section-number">2.1</span> Состав</h2>
+<ul>
+<li><code>data/raw</code>: файлы Е. В. Рябова без изменений.</li>
+<li><code>data/tables</code>: те же отсчёты в формате CSV с именами столбцов и единицами.</li>
+<li><code>scripts/convert_data.py</code>: преобразование исходных файлов в таблицы.</li>
+</ul>
+<p>Переданы файлы приборов №2 и №4. Исходных файлов приборов №1 и №3 нет, их данные в отчёте не используются.</p>
+<p>Какие серии вошли в общую подгонку, а какие служат для проверки, указано в <a href="../chapters/10_joint_fit.html">главе «Совместный анализ»</a>.</p>
+<p>Тест <code>tests/test_tables.py</code> сравнивает каждый отсчёт таблиц с исходным файлом.</p>
+</section>
+<section id="таблицы" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="таблицы"><span class="header-section-number">2.2</span> Таблицы</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 30%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>файл</th>
+<th>содержание</th>
+<th style="text-align: right;">серий</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>series.csv</code></td>
+<td>каталог: дата, прибор, длина волны, глубина, фон</td>
+<td style="text-align: right;">31</td>
+</tr>
+<tr class="even">
+<td><code>absorption.csv</code></td>
+<td>счёт при разных расстояниях до приёмника</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr class="odd">
+<td><code>screens.csv</code></td>
+<td>прохождение четырёх экранов через луч</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td><code>narrow_beam.csv</code></td>
+<td>поворот узкого луча</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td><code>rotating_emitter.csv</code></td>
+<td>поворот излучателя, прибор №4</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr class="even">
+<td><code>spectrum.csv</code></td>
+<td>счёт при перестройке длины волны на двух расстояниях</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+<p>Общие столбцы таблиц:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>столбец</th>
+<th>содержание</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>series</code></td>
+<td>имя серии, ключ к <code>series.csv</code></td>
+</tr>
+<tr class="even">
+<td><code>R_m</code></td>
+<td>расстояние от источника до приёмника, м, вместе с окном 25 мм</td>
+</tr>
+<tr class="odd">
+<td><code>current_percent</code></td>
+<td>ток светодиодов, % от номинального</td>
+</tr>
+<tr class="even">
+<td><code>moving</code></td>
+<td>1, если отсчёт записан при движении привода</td>
+</tr>
+<tr class="odd">
+<td><code>drive_step</code>, <code>drive_angle_deg</code></td>
+<td>шаг привода и соответствующий угол</td>
+</tr>
+<tr class="even">
+<td><code>rate_hz</code></td>
+<td>скорость счёта ФЭУ <strong>вместе с фоном</strong>, Гц</td>
+</tr>
+<tr class="odd">
+<td><code>flag</code></td>
+<td><code>outlier</code> для выброса</td>
+</tr>
+</tbody>
+</table>
+<p>Пример чтения серии:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> baikal5d.tables <span class="im">import</span> read_series, background_hz</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>scan <span class="op">=</span> read_series(<span class="st">"screens"</span>, <span class="st">"screens-2025-06-460"</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>net <span class="op">=</span> scan[<span class="st">"rate_hz"</span>] <span class="op">-</span> background_hz(<span class="st">"screens-2025-06-460"</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="вид-исходных-файлов" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="вид-исходных-файлов"><span class="header-section-number">2.3</span> Вид исходных файлов</h2>
+<p>Файлы не содержат названий столбцов, единиц и времени отсчёта. Ниже показано начало скана с экранами, значения счёта скрыты.</p>
+<pre class="text"><code>959 959 959 959 959 959 959 959 959 959 959 959;
+1 7510 4600 0 100 ••• ••• 0 0 0 0 9000;
+2 7510 4600 0 100 ••• ••• 0 0 0 0 9000;
+3 7510 4600 0 100 ••• ••• 1034 0 0 0 8;</code></pre>
+<p>В первой строке указано число отсчётов. Далее в каждой строке: номер отсчёта, расстояние в миллиметрах, длина волны в ангстремах, ток в процентах (столбец 5), счёт (столбцы 6 и 7), код движения (столбец 8), шаг привода (столбец 12).</p>
+</section>
+<section id="длина-волны" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="длина-волны"><span class="header-section-number">2.4</span> Длина волны</h2>
+<p>Узкий луч и прибор №4 используют светодиоды 468, 521 и около 620 нм. Столбец длины волны в этих исходных файлах относится к монохроматору и не используется. В таблицах указана длина волны светодиода.</p>
+</section>
+<section id="фон" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="фон"><span class="header-section-number">2.5</span> Фон</h2>
+<p>Фон измерен с выключенным источником: 88 и 93 Гц в 2023 году, 66 Гц в июне 2025 года, 64 Гц в июне 2026 года. В марте 2026 года фон был выше и зависел от глубины:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">глубина, м</th>
+<th style="text-align: right;">фон, Гц</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">700</td>
+<td style="text-align: right;">265</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1000</td>
+<td style="text-align: right;">130</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1200</td>
+<td style="text-align: right;">113</td>
+</tr>
+</tbody>
+</table>
+<p>Наиболее чувствительны к фону измерения с широким экраном при 405 нм, где полезный счёт равен 60–80 Гц. Ошибка фона 2 Гц изменяет его на 3 %. На столько же изменяется <span class="math inline">\(L_b^{meas}\)</span> за этим экраном.</p>
+</section>
+<section id="sec-monitors" class="level2" data-number="2.6">
+<h2 data-number="2.6" class="anchored" data-anchor-id="sec-monitors"><span class="header-section-number">2.6</span> Стабильность отсчётов</h2>
+<p>Проверено, меняется ли сигнал со временем сам по себе. Для этого взяты ряды отсчётов, в которых он должен быть постоянным: фон, сигнал без экрана на оси и десять отсчётов подряд при одном расстоянии.</p>
+<p>Счёт разделён на среднее своего ряда, в скане показан каждый пятый отсчёт. Время в файлах не записано, его заменяет номер отсчёта.</p>
+<div id="fig-monitors" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-monitors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/monitors.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-monitors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;2.1: Вверху слева фон, вверху справа сигнал без экрана в скане, внизу слева скан с четырьмя экранами, внизу справа разброс десяти отсчётов при измерении поглощения.
+</figcaption>
+</figure>
+</div>
+<div id="tbl-monitors" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-monitors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;2.1: Разброс отсчётов и линейное изменение за ряд. Скрипт <code>13_monitors.py</code>.
+</figcaption>
+<div aria-describedby="tbl-monitors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ряд</th>
+<th style="text-align: right;">отсчётов</th>
+<th style="text-align: right;">разброс, %</th>
+<th style="text-align: right;">по номеру отсчёта, %</th>
+<th style="text-align: right;">при отводе экранов, %</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>фон, июнь 2025</td>
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">15.1</td>
+<td style="text-align: right;">0.3 ± 5.2</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td>фон, июнь 2026</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">13.4</td>
+<td style="text-align: right;">2.7 ± 5.9</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(N_{open}\)</span>, 405 нм, июнь 2025</td>
+<td style="text-align: right;">579</td>
+<td style="text-align: right;">2.9</td>
+<td style="text-align: right;">−2.4 ± 0.4</td>
+<td style="text-align: right;">2.4 ± 0.4</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(N_{open}\)</span>, 460 нм, июнь 2025</td>
+<td style="text-align: right;">588</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">2.7 ± 0.2</td>
+<td style="text-align: right;">2.7 ± 0.2</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(N_{open}\)</span>, 532 нм, июнь 2025</td>
+<td style="text-align: right;">606</td>
+<td style="text-align: right;">1.8</td>
+<td style="text-align: right;">−2.2 ± 0.2</td>
+<td style="text-align: right;">2.2 ± 0.2</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(N_{open}\)</span>, 405 нм, июнь 2026</td>
+<td style="text-align: right;">389</td>
+<td style="text-align: right;">3.0</td>
+<td style="text-align: right;">−1.5 ± 0.5</td>
+<td style="text-align: right;">1.5 ± 0.5</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(N_{open}\)</span>, 460 нм, июнь 2026</td>
+<td style="text-align: right;">417</td>
+<td style="text-align: right;">1.7</td>
+<td style="text-align: right;">2.7 ± 0.2</td>
+<td style="text-align: right;">2.7 ± 0.2</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(N_{open}\)</span>, 532 нм, июнь 2026</td>
+<td style="text-align: right;">613</td>
+<td style="text-align: right;">2.0</td>
+<td style="text-align: right;">−2.1 ± 0.2</td>
+<td style="text-align: right;">2.1 ± 0.2</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<ul>
+<li>Фон в пределах ошибки постоянен. Файлы фона одного дня отличаются на 1–2 Гц, в анализе принята ошибка 2 Гц.</li>
+<li>Между провалами, когда ни один экран не стоит на оси, сигнал должен быть постоянным. Он меняется за скан на 1.5–2.7 %. Возможны две причины: яркость источника меняется со временем или на сигнал влияют сами экраны, стоящие рядом с осью.</li>
+<li>Причины различаются по направлению хода. При 460 нм экраны за время скана уходили от оси, при 405 и 532 нм двигались к ней. В первом случае сигнал со временем рос, во втором уменьшался. Во всех шести сканах он больше, когда экраны дальше от оси. Значит, на сигнал влияет положение экранов.</li>
+<li>Объяснение: экран рядом с осью не закрывает прямой свет, но закрывает часть рассеянного, который идёт к приёмнику сбоку. Чем дальше экран, тем меньше эта потеря. Это ожидаемое свойство схемы измерения, на неисправность прибора оно не указывает. Расчёт воспроизводит знак и порядок величины эффекта, он использован для измерения индикатрисы (<a href="../chapters/06_screens.html#sec-moving">глава «Экраны»</a>).</li>
+<li>Если брать <span class="math inline">\(N_{open}\)</span> при полностью отведённых экранах, длина <span class="math inline">\(L_b^{meas}\)</span> возрастёт меньше чем на 3 %.</li>
+<li>Разброс десяти отсчётов при измерении поглощения растёт с расстоянием, от 0.2–0.5 % при 1.5 м до 1.7–3.3 % при 7.3 м.</li>
+</ul>
+</section>
+<section id="выбросы" class="level2" data-number="2.7">
+<h2 data-number="2.7" class="anchored" data-anchor-id="выбросы"><span class="header-section-number">2.7</span> Выбросы</h2>
+<p>Отсчёты не удаляются. Выбросы отмечены в столбце <code>flag</code> и в анализ не входят. Всего отмечено десять отсчётов:</p>
+<ul>
+<li>два в поглощении при 460 нм, завышенные примерно в 10 и почти в 60 раз;</li>
+<li>восемь почти нулевых отсчётов в сканах, для которых счёт не записан.</li>
+</ul>
+</section>
+<section id="отсутствующие-сведения" class="level2" data-number="2.8">
+<h2 data-number="2.8" class="anchored" data-anchor-id="отсутствующие-сведения"><span class="header-section-number">2.8</span> Отсутствующие сведения</h2>
+<ul>
+<li>Глубина в файлах 2023 года, июня 2025 года и июня 2026 года. По докладу Е. В. Рябова прибор №2 установлен на глубине 1180 м.</li>
+<li>Время отсчётов. По письму Е. В. Рябова измерения одного дня занимают около пяти часов, фон за это время измеряется два–три раза.</li>
+<li>Ошибки расстояния <span class="math inline">\(R\)</span>, размеров и положения экранов, углов поворота. Что принято вместо них, указано в <a href="../chapters/03_uncertainties.html">главе «Неопределённости»</a>.</li>
+<li>Масштаб привода экранов. Он получен по ширине провалов: 206–223, 411–441 и 779–821 шагов. Отношение ширин близко к 8 : 14 : 28 мм, масштаб около 28.5 шага на миллиметр. Порядок экранов 12×6 см, 2°, 1°, 28×8 мм совпадает с описанием файлов.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+// Explanations of the elements with the class "tip": on hover, on keyboard focus and on touch.
+// Without the script the browser shows the attribute title itself.
+document.addEventListener("DOMContentLoaded", function () {
+  if (typeof window.tippy !== "function") return;
+  document.querySelectorAll(".tip[title]").forEach(function (element) {
+    const text = element.getAttribute("title");
+    element.removeAttribute("title");
+    window.tippy(element, {
+      content: text,
+      appendTo: document.body,
+      maxWidth: 340,
+      placement: "top-start",
+      trigger: "mouseenter focus click",
+      theme: "light-border tip-note"
+    });
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Скопировано");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Скопировано");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/01_instruments.html" class="pagination-link" aria-label="Приборы и измеряемые величины">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Приборы и измеряемые величины</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/03_uncertainties.html" class="pagination-link" aria-label="Неопределённости">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Неопределённости</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© Дмитрий В. Наумов, Даниил Кучеров</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>NeutrinoHit</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
