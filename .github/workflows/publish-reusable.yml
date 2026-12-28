@@ -53,6 +53,21 @@ jobs:
       - name: Build site
         run: make site
 
+      # Quarto loads MathJax from cdn.jsdelivr.net, which is closed in some networks. Serve the same version
+      # from the site itself; if a step fails, the pages keep the public address and are published anyway.
+      - name: Fetch vendor_mathjax.py
+        uses: actions/checkout@v6
+        continue-on-error: true
+        with:
+          repository: NeutrinoHit/NeutrinoHit.github.io
+          path: .nh-site-tools
+          sparse-checkout: scripts/vendor_mathjax.py
+          sparse-checkout-cone-mode: false
+
+      - name: Serve MathJax from the site
+        continue-on-error: true
+        run: python3 .nh-site-tools/scripts/vendor_mathjax.py _site
+
       - name: Validate site
         shell: bash
         run: |
