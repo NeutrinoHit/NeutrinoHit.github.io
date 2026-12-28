@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Поймай нейтрино | NeutrinoHit</title>
+<meta name="description" content="Игра на минуту: нерпа ловит снежинки на ночном Байкале, а нейтрино летят сквозь неё. Вдруг повезёт?">
+<meta property="og:title" content="Поймай нейтрино">
+<meta property="og:description" content="Игра на минуту: нерпа ловит снежинки на ночном Байкале, а нейтрино летят сквозь неё. Вдруг повезёт?">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://neutrinohit.github.io/games/nerpa/">
+<meta property="og:image" content="https://neutrinohit.github.io/games/nerpa/preview.jpg">
+<link rel="canonical" href="https://neutrinohit.github.io/games/nerpa/">
+<link rel="alternate" hreflang="en" href="https://neutrinohit.github.io/games/nerpa/en.html">
+<link rel="icon" href="../../assets/site/neutrinohit-logo.png">
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="hud" id="hud" hidden>
+  <span>Снежинки <b id="snow">0</b></span>
+  <span class="nu">Нейтрино <b id="nu">0</b></span>
+  <span class="time"><b id="time">1:00</b></span>
+</div>
+<main>
+  <section class="panel" id="intro">
+    <div class="card">
+      <h1>Поймай нейтрино</h1>
+      <p>Нерпа плывёт за мышкой или пальцем и ловит снежинки. Время от времени сквозь неё пролетает нейтрино. Поймать его почти невозможно, но вдруг повезёт? У вас одна минута.</p>
+      <div class="buttons"><button id="start" type="button">Играть</button></div>
+      <p class="links"><a href="../../ru/index.html">На сайт NeutrinoHit</a><a href="en.html" lang="en">English</a></p>
+    </div>
+  </section>
+  <section class="panel" id="result" hidden aria-live="polite">
+    <div class="card">
+      <p class="score">Снежинки: <b id="r-snow">0</b><br>Нейтрино: <b id="r-nu">0</b></p>
+      <p id="r-words"></p>
+      <p>За эту минуту сквозь ваш ноготь пролетело около 3.6&nbsp;триллиона нейтрино от Солнца.</p>
+      <p id="r-best"></p>
+      <div class="buttons"><button id="again" type="button">Ещё раз</button><button id="share" class="second" type="button">Поделиться</button></div>
+      <p class="links"><a href="../../talks/neutrino-telescopes-ru-2026/lecture.html">Как поймать нейтрино из далёкой галактики</a><a href="../../ru/index.html">На сайт NeutrinoHit</a></p>
+    </div>
+  </section>
+</main>
+<script src="../../assets/nerpa/nerpa-canvas.js"></script>
+<script src="../../assets/nerpa/winter-scene.js"></script>
+<script src="game.js"></script>
+<script defer src="https://neutrinohit.github.io/assets/analytics/cloudflare-web-analytics.js"></script>
+</body>
+</html>

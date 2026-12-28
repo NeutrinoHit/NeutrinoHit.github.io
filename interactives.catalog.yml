@@ -807,6 +807,26 @@ interactives:
           ru: В слайдах
           en: In the slides
         href: /talks/neutrino-telescopes-2026/lecture.html#/event-reconstruction
+    - id: game-nerpa
+      title:
+        ru: Поймай нейтрино
+        en: Catch a neutrino
+      note:
+        ru: 'Игра на минуту: нерпа ловит снежинки на ночном Байкале, а нейтрино летят сквозь неё. Вдруг повезёт?'
+        en: 'A one-minute game: a Baikal seal pup catches snowflakes while neutrinos fly right through it. Will you be lucky?'
+      links:
+      - kind: applet
+        label:
+          ru: Играть
+          en: Play
+        href: /games/nerpa/
+        href_en: /games/nerpa/en.html
+      - kind: applet
+        label:
+          ru: EN
+          en: RU
+        href: /games/nerpa/en.html
+        href_en: /games/nerpa/
   - id: statistics
     title:
       ru: Статистика и фиты

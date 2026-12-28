@@ -7,6 +7,7 @@ toc: false
 ---
 
 ```{=html}
+<link rel="stylesheet" href="../assets/nerpa/strip.css">
 <style>
   .quarto-title-block {
     display: none;
@@ -45,6 +46,12 @@ toc: false
         </p>
     </div>
   </header>
+
+  <a class="nerpa-strip" href="../games/nerpa/en.html">
+    <canvas aria-hidden="true"></canvas>
+    <span class="nerpa-strip-text"><strong>Catch a neutrino</strong><span>The seal pup catches snowflakes, and neutrinos fly right through it. A one-minute game.</span></span>
+    <span class="nerpa-strip-play">Play</span>
+  </a>
 
   <section class="profile-intro">
     <p>
@@ -89,4 +96,7 @@ toc: false
 </div>
 
 <script src="../assets/inspire-stats.js"></script>
+<script defer src="../assets/nerpa/nerpa-canvas.js"></script>
+<script defer src="../assets/nerpa/winter-scene.js"></script>
+<script defer src="../assets/nerpa/strip.js"></script>
 ```

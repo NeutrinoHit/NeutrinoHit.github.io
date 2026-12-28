@@ -1,0 +1,83 @@
+.nerpa-strip {
+  position: relative;
+  display: block;
+  height: 168px;
+  margin: 1.4rem 0 1.5rem;
+  overflow: hidden;
+  border-radius: 8px;
+  background: linear-gradient(#071426, #11304f 55%, #2b5a7d 80%, #0b2c45 81%);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nerpa-strip:hover,
+.nerpa-strip:focus-visible {
+  color: #ffffff;
+}
+
+.nerpa-strip:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 2px;
+}
+
+.nerpa-strip canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.nerpa-strip-text {
+  position: absolute;
+  top: 1.1rem;
+  left: 1.4rem;
+  max-width: 55%;
+  text-shadow: 0 1px 6px rgba(4, 16, 30, 0.8);
+}
+
+.nerpa-strip-text strong {
+  display: block;
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+
+.nerpa-strip-text span {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.nerpa-strip-play {
+  position: absolute;
+  bottom: 0.9rem;
+  left: 1.4rem;
+  padding: 0.32rem 1.05rem;
+  border-radius: 7px;
+  background: #ffd666;
+  color: #10283d;
+  font-weight: 700;
+}
+
+.nerpa-strip:hover .nerpa-strip-play {
+  background: #ffe08a;
+}
+
+@media (max-width: 600px) {
+  .nerpa-strip {
+    height: 216px;
+  }
+
+  .nerpa-strip-text {
+    left: 1rem;
+    max-width: 62%;
+  }
+
+  .nerpa-strip-text strong {
+    font-size: 1.2rem;
+  }
+
+  .nerpa-strip-play {
+    left: 1rem;
+  }
+}

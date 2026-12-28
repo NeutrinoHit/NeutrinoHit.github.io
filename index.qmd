@@ -6,6 +6,7 @@ include-in-header:
 ---
 
 ```{=html}
+<link rel="stylesheet" href="assets/nerpa/strip.css">
 <style>
   .quarto-title-block {
     display: none;
@@ -45,6 +46,12 @@ include-in-header:
     </div>
   </header>
 
+  <a class="nerpa-strip" href="games/nerpa/">
+    <canvas aria-hidden="true"></canvas>
+    <span class="nerpa-strip-text"><strong>Поймай нейтрино</strong><span>Нерпа ловит снежинки, а нейтрино летят сквозь неё. Игра на минуту.</span></span>
+    <span class="nerpa-strip-play">Играть</span>
+  </a>
+
   <!-- digest: scripts/build_digest.py -->
   <section class="digest">
     <h2>Новое на сайте</h2>
@@ -79,4 +86,7 @@ include-in-header:
 </div>
 
 <script src="assets/inspire-stats.js"></script>
+<script defer src="assets/nerpa/nerpa-canvas.js"></script>
+<script defer src="assets/nerpa/winter-scene.js"></script>
+<script defer src="assets/nerpa/strip.js"></script>
 ```

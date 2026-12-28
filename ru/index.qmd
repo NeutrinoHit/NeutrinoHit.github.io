@@ -6,6 +6,7 @@ toc: false
 ---
 
 ```{=html}
+<link rel="stylesheet" href="../assets/nerpa/strip.css">
 <style>
   .quarto-title-block {
     display: none;
@@ -44,6 +45,12 @@ toc: false
         </p>
     </div>
   </header>
+
+  <a class="nerpa-strip" href="../games/nerpa/">
+    <canvas aria-hidden="true"></canvas>
+    <span class="nerpa-strip-text"><strong>Поймай нейтрино</strong><span>Нерпа ловит снежинки, а нейтрино летят сквозь неё. Игра на минуту.</span></span>
+    <span class="nerpa-strip-play">Играть</span>
+  </a>
 
   <section class="profile-intro">
     <p>
@@ -87,4 +94,7 @@ toc: false
 </div>
 
 <script src="../assets/inspire-stats.js"></script>
+<script defer src="../assets/nerpa/nerpa-canvas.js"></script>
+<script defer src="../assets/nerpa/winter-scene.js"></script>
+<script defer src="../assets/nerpa/strip.js"></script>
 ```
