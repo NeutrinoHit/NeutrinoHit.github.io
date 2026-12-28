@@ -459,7 +459,8 @@ def plain(text: str) -> str:
     return re.sub(r"\$([^$]*)\$", math, text).replace('"', "'")
 
 
-MATHJAX = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"
+# The same copy as html-math-method in _quarto.yml.
+MATHJAX = "../assets/vendor/mathjax-3.2.2/tex-chtml-full.js"
 
 
 def html_inline(text: str) -> str:

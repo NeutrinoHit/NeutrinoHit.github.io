@@ -68,6 +68,10 @@ website:
 format:
   html:
     theme: cosmo
+    # MathJax and its fonts are served by the site itself: the public CDN answers 403 in some networks.
+    html-math-method:
+      method: mathjax
+      url: /assets/vendor/mathjax-3.2.2/tex-chtml-full.js
     toc: true
     css:
       - assets/site/neutrinohit-tokens.css

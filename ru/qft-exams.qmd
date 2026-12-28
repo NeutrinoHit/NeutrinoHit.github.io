@@ -4,7 +4,7 @@ lang: ru-RU
 description: "Экзаменационные проекты курса квантовой теории поля Д. В. Наумова: осень и весна, задачи с теорией, расчётом и моделированием."
 toc: false
 include-in-header:
-  text: '<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script>'
+  text: '<script defer src="../assets/vendor/mathjax-3.2.2/tex-chtml-full.js"></script>'
 ---
 
 ```{=html}
