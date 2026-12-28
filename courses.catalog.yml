@@ -603,8 +603,8 @@ courses:
     extra:
     - {label: Апплет «Слой», href: /neutrinophysics/introduction/ru/applets/matter-constant.html}
     - {label: Апплет «MSW-переход», href: /neutrinophysics/introduction/ru/applets/matter-adiabatic.html}
-  - {n: '14', title: Осцилляции в веществе. Интерференция и маятники, slides: /neutrinophysics/introduction/ru/slides/14_matter_interference_pendulums.html}
-  - {n: '15', title: Осцилляции в веществе. Три флэйвора, slides: /neutrinophysics/introduction/ru/slides/15_matter_three_flavors.html}
+  # готовится: - {n: '14', title: Осцилляции в веществе. Интерференция и маятники, slides: /neutrinophysics/introduction/ru/slides/14_matter_interference_pendulums.html}
+  # готовится: - {n: '15', title: Осцилляции в веществе. Три флэйвора, slides: /neutrinophysics/introduction/ru/slides/15_matter_three_flavors.html}
   lectures_en:
   - {n: '01', title: Neutrinos. First Contact, slides: /neutrinophysics/introduction/en/slides/01_neutrino_first_contact.html, exercises: /neutrinophysics/introduction/en/exercises/01_neutrino_first_contact_exercises.html}
   - {n: '02', title: Weak Interaction. Parity Violation, slides: /neutrinophysics/introduction/en/slides/02_parity_violation.html, exercises: /neutrinophysics/introduction/en/exercises/02_parity_violation_exercises.html}

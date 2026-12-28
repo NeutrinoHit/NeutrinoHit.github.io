@@ -1,0 +1,221 @@
+---
+title: "Итоги 2026"
+description-meta: "Что получилось в 2026 году, что не получилось и что дальше: книга, курсы, школы, фильмы и ученики."
+lang: ru-RU
+toc: false
+---
+
+```{=html}
+<div class="lecture-catalog outreach-catalog video-catalog">
+  <p class="lecture-catalog-lead">В жиме лёжа всё честно: вес либо взят, либо нет. Подведём итоги года по тем же правилам.</p>
+  <section class="anim-section" id="done">
+    <div class="anim-section-head">
+      <h2>Вес взят</h2>
+      <p>Что получилось.</p>
+    </div>
+    <div class="video-grid is-film">
+      <article class="video-card">
+        <a class="video-cover is-film" href="materials.html#qft-book" aria-label="Вышел двухтомник по квантовой теории поля"><img src="../assets/books/qft-cover-front.jpg" alt="" style="object-position: top" loading="lazy"></a>
+        <h3 class="video-title"><a href="materials.html#qft-book">Вышел двухтомник по квантовой теории поля</a></h3>
+        <p class="video-text">Два тома, 1048 страниц и 346 задач. Если вы студент, решайте их сами!</p>
+        <div class="anim-chips"><a class="anim-chip" href="https://youtu.be/IZLWSD9QK1U" rel="noopener">Как печатали книгу</a></div>
+      </article>
+      <article class="video-card">
+        <a class="video-cover is-film" href="education.html#teach-in-program" aria-label="Запустили программу «Физика нейтрино и астрофизика частиц»"><img src="../assets/programs/teach-in-applications-map-poster.jpg" alt="" loading="lazy"></a>
+        <h3 class="video-title"><a href="education.html#teach-in-program">Запустили программу «Физика нейтрино и астрофизика частиц»</a></h3>
+        <p class="video-text">Вместе с Teach-in. За лето пришли 342 заявки из 54 городов.</p>
+        <div class="anim-chips"><a class="anim-chip" href="education.html#teach-in-program">Карта заявок</a><a class="anim-chip" href="https://teach-in.ru/program" rel="noopener">Сайт программы</a></div>
+      </article>
+      <article class="video-card">
+        <a class="video-cover is-film" href="baikal-school-2026.html" aria-label="Прошла Байкальская школа"><img src="../albums/baikal-school-2026/previews/26-obshee-2.jpg" alt="" loading="lazy"></a>
+        <h3 class="video-title"><a href="baikal-school-2026.html">Прошла Байкальская школа</a></h3>
+        <p class="video-text">Большие Коты, 11–18 июля: лекции, проекты, постеры и песни.</p>
+        <div class="anim-chips"><a class="anim-chip" href="../albums/baikal-school-2026/index.html">Фото</a><a class="anim-chip" href="https://youtu.be/2cEr9vtgcxE" rel="noopener">Фильм</a><a class="anim-chip" href="https://teach-in.ru/course/baikal-summer-school-2026" rel="noopener">Лекции</a></div>
+      </article>
+    </div>
+  </section>
+  <section class="anim-section" id="science">
+    <div class="anim-section-head">
+      <h2>Наука</h2>
+      <p>Два больших эксперимента, в которых участвует ОИЯИ.</p>
+    </div>
+    <div class="video-grid is-film">
+      <article class="video-card">
+        <a class="video-cover is-film" href="https://doi.org/10.1038/s41586-026-10538-z" rel="noopener" aria-label="JUNO заработал: первые результаты в Nature"><img src="../assets/digest/juno-2026.jpg" alt="" loading="lazy"></a>
+        <h3 class="video-title"><a href="https://doi.org/10.1038/s41586-026-10538-z" rel="noopener">JUNO заработал: первые результаты в Nature</a></h3>
+        <p class="video-text">Больше десяти лет работы! Детектор набирает данные с августа 2025 года. Первых 59 дней хватило, чтобы измерить sin²θ<sub>12</sub> и Δm²<sub>21</sub> в 1.6 раза точнее, чем все прежние эксперименты вместе. 10 июня статья вышла на обложке Nature.</p>
+        <div class="anim-chips"><a class="anim-chip" href="https://youtu.be/u1pYxhfvLfE" rel="noopener">Фильм</a><a class="anim-chip" href="https://youtu.be/6pxkvSfKOUE" rel="noopener">Песня</a><a class="anim-chip" href="https://t.me/NeutrinoHit/281" rel="noopener">Что нового</a></div>
+      </article>
+      <article class="video-card">
+        <a class="video-cover is-film" href="https://baikal-gvd.jinr.ru/telescope" rel="noopener" aria-label="Baikal-GVD вырос до 0.8 км³"><img src="../assets/digest/baikal-gvd-2026.jpg" alt="" loading="lazy"></a>
+        <h3 class="video-title"><a href="https://baikal-gvd.jinr.ru/telescope" rel="noopener">Baikal-GVD вырос до 0.8 км³</a></h3>
+        <p class="video-text">Зимой со льда поставили 15-й и 16-й кластеры. За один сезон в воду ушли 756 оптических модулей, это рекорд. Всего их уже почти 4900, а к 2028 году телескоп должен дорасти до кубического километра.</p>
+        <div class="anim-chips"><a class="anim-chip" href="https://youtu.be/x--KvzTlvL0" rel="noopener">Фильм</a><a class="anim-chip" href="https://t.me/NeutrinoHit/80" rel="noopener">Пост в Telegram</a><a class="anim-chip" href="https://dlnp.jinr.ru/en/news/3779" rel="noopener">Новость ОИЯИ</a></div>
+      </article>
+      <article class="video-card">
+        <a class="video-cover is-film" href="https://arxiv.org/abs/2507.01893" rel="noopener" aria-label="Что уже увидел Baikal-GVD"><img src="../assets/digest/baikal-gvd-sky-2026.jpg" alt="" loading="lazy"></a>
+        <h3 class="video-title"><a href="https://arxiv.org/abs/2507.01893" rel="noopener">Что уже увидел Baikal-GVD</a></h3>
+        <p class="video-text">Поток нейтрино из далёкого космоса виден на уровне 5.1σ: это первое независимое подтверждение открытия IceCube. А выше 200 ТэВ есть указание на нейтрино из нашей Галактики.</p>
+        <div class="anim-chips"><a class="anim-chip" href="https://arxiv.org/abs/2507.01893" rel="noopener">Космический поток</a><a class="anim-chip" href="https://arxiv.org/abs/2411.05608" rel="noopener">Галактика</a></div>
+      </article>
+    </div>
+  </section>
+  <section class="anim-section" id="films">
+    <div class="anim-section-head">
+      <h2>Новые фильмы</h2>
+      <p>Их можно смотреть всей семьёй. А всего на канале уже 130 видео.</p>
+    </div>
+    <div class="video-grid is-film">
+      <article class="video-card">
+        <a class="video-cover is-film" href="https://youtu.be/x--KvzTlvL0" rel="noopener" aria-label="Вселенная в нейтринном телескопе"><img src="../assets/videos/universe-neutrino-telescope.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">25:38</span></a>
+        <h3 class="video-title"><a href="https://youtu.be/x--KvzTlvL0" rel="noopener">Вселенная в нейтринном телескопе</a></h3>
+        <p class="video-text">Фильм о том, как ловят нейтрино на Байкале.</p>
+        <div class="anim-chips"></div>
+      </article>
+      <article class="video-card">
+        <a class="video-cover is-film" href="https://youtu.be/u1pYxhfvLfE" rel="noopener" aria-label="JUNO: от грандиозной стройки к первым результатам"><img src="../assets/videos/juno.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">13:14</span></a>
+        <h3 class="video-title"><a href="https://youtu.be/u1pYxhfvLfE" rel="noopener">JUNO: от грандиозной стройки к первым результатам</a></h3>
+        <p class="video-text">Как построили детектор и что он уже измерил?</p>
+        <div class="anim-chips"></div>
+      </article>
+      <article class="video-card">
+        <a class="video-cover is-film" href="https://youtu.be/HRb0bG2E_zU" rel="noopener" aria-label="Как возникает радуга?"><img src="../assets/videos/rainbow.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">8:04</span></a>
+        <h3 class="video-title"><a href="https://youtu.be/HRb0bG2E_zU" rel="noopener">Как возникает радуга?</a></h3>
+        <p class="video-text">Почему красный цвет сверху, а фиолетовый снизу?</p>
+        <div class="anim-chips"></div>
+      </article>
+      <article class="video-card">
+        <a class="video-cover is-film" href="https://youtu.be/KWBIm3r0AlE" rel="noopener" aria-label="Природа молнии"><img src="../assets/videos/lightning.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">8:20</span></a>
+        <h3 class="video-title"><a href="https://youtu.be/KWBIm3r0AlE" rel="noopener">Природа молнии</a></h3>
+        <p class="video-text">Откуда в туче заряд и в какую сторону бьёт молния?</p>
+        <div class="anim-chips"></div>
+      </article>
+      <article class="video-card">
+        <a class="video-cover is-film" href="https://youtu.be/0wWgSioIozk" rel="noopener" aria-label="Камера у кротовой норы"><img src="../assets/videos/wormhole.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">2:51</span></a>
+        <h3 class="video-title"><a href="https://youtu.be/0wWgSioIozk" rel="noopener">Камера у кротовой норы</a></h3>
+        <p class="video-text">Что увидит камера, пролетая сквозь неё? Фильм на английском.</p>
+        <div class="anim-chips"></div>
+      </article>
+      <article class="video-card">
+        <a class="video-cover is-film" href="https://youtu.be/WRAEhMhGPew" rel="noopener" aria-label="Как увеличить напряжение без трансформатора?"><img src="../assets/videos/cockcroft-walton.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">5:17</span></a>
+        <h3 class="video-title"><a href="https://youtu.be/WRAEhMhGPew" rel="noopener">Как увеличить напряжение без трансформатора?</a></h3>
+        <p class="video-text">Схема, с которой начиналась ускорительная физика.</p>
+        <div class="anim-chips"></div>
+      </article>
+    </div>
+    <p><a href="videos.html">Все фильмы и шортсы</a>, <a href="https://www.youtube.com/@NeutrinoHit/videos" rel="noopener">канал на YouTube</a></p>
+  </section>
+  <div class="outreach-list">
+    <div class="outreach-group" id="students">
+      <div class="outreach-group-head">
+        <span class="course-tile-status is-ready">Ученики</span>
+        <h2 class="outreach-group-name">Защиты</h2>
+      </div>
+      <ul class="outreach-entries is-stacked">
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="../media-students/theses/allaxwerdian-v1.pdf">Владимир Аллахвердян</a><span class="outreach-entry-note">Кандидатская диссертация, 30 апреля. Перенос света и нейтрино в моделировании нейтринного телескопа</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="../media-students/theses/borodin-dissertation-v1.pdf">Никита Бородин</a><span class="outreach-entry-note">Магистерская диссертация. Спин-орбитальные эффекты в распадах и дифракция закрученных квантовых состояний</span></span></li>
+      </ul>
+    </div>
+    <div class="outreach-group" id="courses">
+      <div class="outreach-group-head">
+        <span class="course-tile-status is-ready">Лекции</span>
+        <h2 class="outreach-group-name">Курсы</h2>
+        <p class="outreach-group-text">К курсам готовятся учебники.</p>
+      </div>
+      <ul class="outreach-entries is-stacked">
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="courses/neutrino-introduction.html">Введение в физику нейтрино</a><span class="outreach-entry-note">13 лекций, видео появляются по мере записи</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="courses/statistical-analysis.html">Статистический анализ данных</a><span class="outreach-entry-note">13 лекций, все с видео</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="courses/quantum-field-theory.html">Квантовая теория поля</a><span class="outreach-entry-note">26 лекций, видео на YouTube</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="courses/standard-model.html">Стандартная модель</a><span class="outreach-entry-note">23 лекции, видео на YouTube</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="courses/qft-renormalization.html">Ренормировка в квантовой теории поля</a><span class="outreach-entry-note">20 лекций, видео на YouTube</span></span></li>
+      </ul>
+    </div>
+    <div class="outreach-group" id="popular">
+      <div class="outreach-group-head">
+        <span class="course-tile-status is-ready">Для всех</span>
+        <h2 class="outreach-group-name">Научно-популярные лекции</h2>
+      </div>
+      <ul class="outreach-entries is-stacked">
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="outreach.html#modern-physics-without-formulas">Современная физика без формул</a><span class="outreach-entry-note">Мини-курс, 4 лекции</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/A2sHEkQ0Uww" rel="noopener">Тёмная материя</a></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/c9BkAFfZHC8" rel="noopener">Чёрные дыры: удивительные объекты во Вселенной</a></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://t.me/NeutrinoHit/307" rel="noopener">Рождение и жизнь одной Вселенной</a><span class="outreach-entry-note">Иркутский планетарий, июль</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="outreach.html#astrofest-neutrino-telescopes">Зачем нужны нейтринные телескопы?</a><span class="outreach-entry-note">Лекция для Астрофеста</span></span></li>
+      </ul>
+    </div>
+    <div class="outreach-group" id="talks">
+      <div class="outreach-group-head">
+        <span class="course-tile-status is-ready">Доклады</span>
+        <h2 class="outreach-group-name">Конференции и школы</h2>
+      </div>
+      <ul class="outreach-entries is-stacked">
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="talks.html#talk-neutrino-telescopes-2026">Neutrino Telescopes: Principles, Results, and Prospects</a><span class="outreach-entry-note">Пленарный доклад, на английском</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="talks.html#lecture-oscillations-zhuhai-2026">Осцилляции нейтрино: от вакуума до ядра Земли</a><span class="outreach-entry-note">Осенняя школа в Чжухае, на английском</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="talks.html#talk-protvino-2026">Статус и перспективы физики нейтрино</a><span class="outreach-entry-note">Протвино, июнь</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="talks.html">Все доклады и лекции</a></span></li>
+      </ul>
+    </div>
+    <div class="outreach-group" id="interviews">
+      <div class="outreach-group-head">
+        <span class="course-tile-status is-ready">Разговоры</span>
+        <h2 class="outreach-group-name">Интервью</h2>
+      </div>
+      <ul class="outreach-entries is-stacked">
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://scientificrussia.ru/articles/vselennaa-okean-zapolnennyj-volnami-intervu-s-fizikom-dmitriem-naumovym" rel="noopener">Вселенная — океан, заполненный волнами</a><span class="outreach-entry-note">«Научная Россия», декабрь</span></span><span class="outreach-formats" aria-label="Форматы"><a class="outreach-format is-video" href="https://youtu.be/y3cPmERS5i4" rel="noopener">Видео</a></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="interviews/schrodingers-cat.html">Кот Шрёдингера: как поймать нейтрино?</a><span class="outreach-entry-note">Первый канал, март</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://youtu.be/QULgZZTssPY" rel="noopener">Александр Ольшевский о школе, МГУ, Дубне и ЦЕРН</a><span class="outreach-entry-note">Две беседы</span></span><span class="outreach-formats" aria-label="Форматы"><a class="outreach-format is-page" href="https://youtu.be/sFl2deF_2Ao" rel="noopener">Часть 2</a></span></li>
+      </ul>
+    </div>
+    <div class="outreach-group" id="software">
+      <div class="outreach-group-head">
+        <span class="course-tile-status is-ready">Наука</span>
+        <h2 class="outreach-group-name">Программы в открытом доступе</h2>
+      </div>
+      <ul class="outreach-entries is-stacked">
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="research.html#lighthit">LightHit</a><span class="outreach-entry-note">Быстрый расчёт света в нейтринных телескопах</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="research.html#lighthit-g4">lighthit-g4</a><span class="outreach-entry-note">Частицы в воде на Geant4 для LightHit</span></span></li>
+      </ul>
+    </div>
+    <div class="outreach-group" id="telegram">
+      <div class="outreach-group-head">
+        <span class="course-tile-status is-ready">Telegram</span>
+        <h2 class="outreach-group-name">Каналу NeutrinoHit год</h2>
+        <p class="outreach-group-text">Первый пост вышел 21 декабря 2025 года.</p>
+      </div>
+      <ul class="outreach-entries is-stacked">
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://t.me/NeutrinoHit/422" rel="noopener">Нейтринные телескопы</a><span class="outreach-entry-note">Восемь постов из двенадцати</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://t.me/NeutrinoHit/401" rel="noopener">Барионное число</a><span class="outreach-entry-note">Четыре поста</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://t.me/NeutrinoHit/394" rel="noopener">Магнитное зеркало</a><span class="outreach-entry-note">Пять постов из четырёх</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://t.me/NeutrinoHit/428" rel="noopener">Сказка про голубой свет</a><span class="outreach-entry-note">История Черенкова в стихах</span></span></li>
+      </ul>
+    </div>
+    <div class="outreach-group" id="not-done">
+      <div class="outreach-group-head">
+        <span class="course-tile-status is-ready">Что не получилось. Пока</span>
+        <h2 class="outreach-group-name">Вес не взят</h2>
+      </div>
+      <ul class="outreach-entries is-stacked">
+        <li class="outreach-entry"><span class="outreach-entry-main"><span class="outreach-entry-title">Приготовить два курса за август</span><span class="outreach-entry-note">Таков был наивный план на отпуск. Перфекционизм решил иначе: ушли и отпуск, и выходные</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><span class="outreach-entry-title">Начать лекции по физике элементарных частиц</span><span class="outreach-entry-note">Буду работать над ними в 2027 году</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><span class="outreach-entry-title">Издать учебник по КТП на английском</span><span class="outreach-entry-note">Перевод готов, идут переговоры с издательством</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><span class="outreach-entry-title">Закончить серию про нейтринные телескопы</span><span class="outreach-entry-note">Последний пост должен был выйти в декабре, а вышли восемь из двенадцати</span></span></li>
+      </ul>
+    </div>
+    <div class="outreach-group" id="next">
+      <div class="outreach-group-head">
+        <span class="course-tile-status is-ready">2027</span>
+        <h2 class="outreach-group-name">Следующий подход</h2>
+      </div>
+      <ul class="outreach-entries is-stacked">
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://teach-in.ru/program" rel="noopener">Второй семестр программы «Физика нейтрино и астрофизика частиц»</a></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><span class="outreach-entry-title">Курс физики элементарных частиц</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="school.html#baikal-school">Байкальская школа</a></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="school.html#baksan-school">Баксанская школа</a><span class="outreach-entry-note">ОИЯИ вместе с ИЯИ РАН и Teach-in</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><span class="outreach-entry-title">Третий том «Квантовой теории поля»</span><span class="outreach-entry-note">Решения задач, вместе с Владимиром Аллахвердяном</span></span></li>
+        <li class="outreach-entry"><span class="outreach-entry-main"><a class="outreach-entry-title" href="https://t.me/NeutrinoHit" rel="noopener">Ещё четыре поста о нейтринных телескопах</a></span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="lecture-catalog-lead">Спасибо ученикам, коллегам и всем, кто читал, смотрел, спорил и задавал вопросы. С Новым годом! Счастья, здоровья и мира вам и вашим близким.</p>
+</div>
+```
