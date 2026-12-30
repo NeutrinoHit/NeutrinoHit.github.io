@@ -13,6 +13,13 @@
 title: {ru: Новое на сайте, en: New on the site}
 records:
 - kind: lecture
+  added: 2026-12-30
+  course: neutrino-introduction/02
+  title: {ru: Нарушение пространственной чётности}
+  text: {ru: 'Опыт Ву и вопрос на засыпку: как объяснить инопланетянам, где лево?'}
+  lang: ru
+  cover: digest/neutrino-introduction-02.jpg
+- kind: lecture
   added: 2026-12-22
   course: neutrino-introduction/01
   text: {ru: 'Из чего состоит материя, что мы знаем о нейтрино и чего пока не знаем.'}

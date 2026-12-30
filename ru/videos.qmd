@@ -12,12 +12,12 @@ toc: false
 <div class="lecture-catalog video-catalog">
   <p class="lecture-catalog-lead">Короткие фильмы и шортсы о том, как устроен мир: молния, радуга, чёрные дыры, нейтрино. Кадр открывает видео на YouTube.</p>
   <section class="video-new is-short">
-    <a class="video-cover is-short" href="https://www.youtube.com/shorts/NIP1cv2pVxs" rel="noopener" aria-label="Смотреть: Северное сияние: зелёное с красным"><img src="../assets/videos/aurora-short.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">1:21</span></a>
+    <a class="video-cover is-short" href="https://www.youtube.com/shorts/5ehoV7hWhwQ" rel="noopener" aria-label="Смотреть: Белый пион"><img src="../assets/videos/white-pion.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">2:22</span></a>
     <div class="video-new-body">
       <span class="course-tile-status is-ready">Новое видео</span>
-      <h2 class="video-title"><a href="https://www.youtube.com/shorts/NIP1cv2pVxs" rel="noopener">Северное сияние: зелёное с красным</a></h2>
-      <p class="video-text">Почему внизу оно зелёное, а вверху красное? Светит ведь один и тот же атом!</p>
-      <div class="anim-chips"><a class="anim-chip" href="https://t.me/NeutrinoHit/439" rel="noopener">Пост в Telegram</a></div>
+      <h2 class="video-title"><a href="https://www.youtube.com/shorts/5ehoV7hWhwQ" rel="noopener">Белый пион</a></h2>
+      <p class="video-text">Кварки цветные, а пион белый. Куда девается цвет?</p>
+      
     </div>
   </section>
   <section class="anim-section" id="films">
@@ -80,11 +80,16 @@ toc: false
   </section>
   <section class="anim-section" id="shorts">
     <div class="anim-section-head">
-      <span class="course-tile-status is-ready">14 роликов</span>
+      <span class="course-tile-status is-ready">15 роликов</span>
       <h2>Шортсы</h2>
       <p>Около минуты, один вопрос.</p>
     </div>
     <div class="video-grid is-short">
+      <article class="video-card" id="white-pion">
+        <a class="video-cover is-short" href="https://www.youtube.com/shorts/5ehoV7hWhwQ" rel="noopener" aria-label="Смотреть: Белый пион"><img src="../assets/videos/white-pion.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">2:22</span></a>
+        <h3 class="video-title"><a href="https://www.youtube.com/shorts/5ehoV7hWhwQ" rel="noopener">Белый пион</a></h3>
+        <p class="video-text">Кварки цветные, а пион белый. Куда девается цвет?</p>
+      </article>
       <article class="video-card" id="aurora-short">
         <a class="video-cover is-short" href="https://www.youtube.com/shorts/NIP1cv2pVxs" rel="noopener" aria-label="Смотреть: Северное сияние: зелёное с красным"><img src="../assets/videos/aurora-short.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">1:21</span></a>
         <h3 class="video-title"><a href="https://www.youtube.com/shorts/NIP1cv2pVxs" rel="noopener">Северное сияние: зелёное с красным</a></h3>

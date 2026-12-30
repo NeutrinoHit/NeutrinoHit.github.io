@@ -538,7 +538,7 @@ courses:
   - {label: Russian lecture videos, href: 'https://www.youtube.com/playlist?list=PLN9frDIWbEc4'}
   lectures:
   - {n: '01', title: Нейтрино. Первое знакомство, slides: /neutrinophysics/introduction/ru/slides/01_neutrino_first_contact.html, exercises: /neutrinophysics/introduction/ru/exercises/01_neutrino_first_contact_exercises.html, video: 4TQwshB0-40, seconds: 4872}
-  - {n: '02', title: Слабое взаимодействие. Нарушение пространственной чётности, slides: /neutrinophysics/introduction/ru/slides/02_parity_violation.html, exercises: /neutrinophysics/introduction/ru/exercises/02_parity_violation_exercises.html}
+  - {n: '02', title: Слабое взаимодействие. Нарушение пространственной чётности, slides: /neutrinophysics/introduction/ru/slides/02_parity_violation.html, exercises: /neutrinophysics/introduction/ru/exercises/02_parity_violation_exercises.html, video: 2Wx8F9_TaxM, seconds: 3358}
   - n: '03'
     title: Спин нейтрино. Спиральность и поляризация
     slides: /neutrinophysics/introduction/ru/slides/03_neutrino_spin.html

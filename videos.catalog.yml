@@ -14,6 +14,13 @@ lead:
   en: 'Short films and vertical videos on how the world works: lightning, rainbows, black holes, neutrinos. A frame opens the video on YouTube.'
 channel: https://www.youtube.com/@NeutrinoHit
 videos:
+- id: white-pion
+  kind: short
+  title: {ru: Белый пион, en: The white pion}
+  text: {ru: 'Кварки цветные, а пион белый. Куда девается цвет?', en: 'Quarks are coloured, the pion is white. Where does the colour go?'}
+  youtube: {ru: 5ehoV7hWhwQ}
+  published: 2026-12-30
+  seconds: 142
 - id: aurora-short
   kind: short
   title: {ru: 'Северное сияние: зелёное с красным', en: 'Northern lights: green with red'}

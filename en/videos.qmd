@@ -80,11 +80,16 @@ toc: false
   </section>
   <section class="anim-section" id="shorts">
     <div class="anim-section-head">
-      <span class="course-tile-status is-ready">14 shorts</span>
+      <span class="course-tile-status is-ready">15 shorts</span>
       <h2>Shorts</h2>
       <p>About a minute, one question.</p>
     </div>
     <div class="video-grid is-short">
+      <article class="video-card" id="white-pion">
+        <a class="video-cover is-short" href="https://www.youtube.com/shorts/5ehoV7hWhwQ" rel="noopener" aria-label="Watch: The white pion"><img src="../assets/videos/white-pion.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">2:22</span></a>
+        <h3 class="video-title"><a href="https://www.youtube.com/shorts/5ehoV7hWhwQ" rel="noopener">The white pion</a><span class="outreach-lang">in Russian</span></h3>
+        <p class="video-text">Quarks are coloured, the pion is white. Where does the colour go?</p>
+      </article>
       <article class="video-card" id="aurora-short">
         <a class="video-cover is-short" href="https://www.youtube.com/shorts/NIP1cv2pVxs" rel="noopener" aria-label="Watch: Northern lights: green with red"><img src="../assets/videos/aurora-short.jpg" alt="" loading="lazy"><span class="anim-play" aria-hidden="true"></span><span class="video-time">1:21</span></a>
         <h3 class="video-title"><a href="https://www.youtube.com/shorts/NIP1cv2pVxs" rel="noopener">Northern lights: green with red</a><span class="outreach-lang">in Russian</span></h3>
