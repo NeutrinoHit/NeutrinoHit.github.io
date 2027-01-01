@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.37">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3&nbsp; Вклад отдельных эффектов – Оптический модуль Baikal-GVD</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/04_tank.html" rel="next">
+<link href="../chapters/02_geometry.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-423ae21ba5af73dc1e3264310e67f544.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Поиск не дал результатов",
+    "search-matching-documents-text": "Результаты поиска",
+    "search-copy-link-title": "Скопировать ссылку",
+    "search-hide-matches-text": "Скрыть дополнительные результаты",
+    "search-more-match-text": "дополнительный результат в этом документе",
+    "search-more-matches-text": "дополнительных результата(-ов) в этом документе",
+    "search-clear-button-title": "Очистить",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Отменить",
+    "search-submit-button-title": "Найти",
+    "search-label": "Поиск"
+  }
+}</script>
+<meta name="robots" content="noindex">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml-full.min.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../shared/site/book.css">
+<link rel="stylesheet" href="../shared/site/local.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/03_effects.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Вклад отдельных эффектов</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Поиск" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Оптический модуль Baikal-GVD</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Поиск"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Введение</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01_response.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Определения</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02_geometry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Геометрия</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03_effects.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Вклад отдельных эффектов</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04_tank.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Измерения в баке</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05_point.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Точка приёма света</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06_programs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Ошибки в NTSim, bgvd-model и LightHit</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07_open.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Открытые вопросы</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../notebooks/module.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Учебный ноутбук</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10_repeat.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Повторение расчёта</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Источники</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Содержание</h2>
+   
+  <ul class="collapse">
+  <li><a href="#метод" id="toc-метод" class="nav-link active" data-scroll-target="#метод"><span class="header-section-number">3.1</span> Метод</a></li>
+  <li><a href="#sec-refraction" id="toc-sec-refraction" class="nav-link" data-scroll-target="#sec-refraction"><span class="header-section-number">3.2</span> Преломление</a></li>
+  <li><a href="#sec-reflection" id="toc-sec-reflection" class="nav-link" data-scroll-target="#sec-reflection"><span class="header-section-number">3.3</span> Отражение от поверхностей</a></li>
+  <li><a href="#sec-film" id="toc-sec-film" class="nav-link" data-scroll-target="#sec-film"><span class="header-section-number">3.4</span> Тонкая плёнка фотокатода</a></li>
+  <li><a href="#sec-collection" id="toc-sec-collection" class="nav-link" data-scroll-target="#sec-collection"><span class="header-section-number">3.5</span> Край фотокатода и сбор электронов</a></li>
+  <li><a href="#sec-returns" id="toc-sec-returns" class="nav-link" data-scroll-target="#sec-returns"><span class="header-section-number">3.6</span> Возврат света внутри ФЭУ</a></li>
+  <li><a href="#sec-tape" id="toc-sec-tape" class="nav-link" data-scroll-target="#sec-tape"><span class="header-section-number">3.7</span> Чёрная лента</a></li>
+  <li><a href="#sec-absorption" id="toc-sec-absorption" class="nav-link" data-scroll-target="#sec-absorption"><span class="header-section-number">3.8</span> Поглощение в стекле и геле</a></li>
+  <li><a href="#sec-summary" id="toc-sec-summary" class="nav-link" data-scroll-target="#sec-summary"><span class="header-section-number">3.9</span> Сводка</a></li>
+  <li><a href="#sec-wavelength" id="toc-sec-wavelength" class="nav-link" data-scroll-target="#sec-wavelength"><span class="header-section-number">3.10</span> Зависимость от длины волны</a></li>
+  <li><a href="#sec-error" id="toc-sec-error" class="nav-link" data-scroll-target="#sec-error"><span class="header-section-number">3.11</span> Площадь модуля и её неопределённость</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Вклад отдельных эффектов</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="метод" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="метод"><span class="header-section-number">3.1</span> Метод</h2>
+<p>Траектории фотонов прослеживаются методом Монте-Карло от воды до фотокатода. На поверхностях учитываются преломление и отражение, в стекле и геле поглощение, в плёнке фотокатода поглощение, пропускание и отражение. Каждый процесс включается отдельно.</p>
+<ol type="1">
+<li>Начальное приближение: геометрия <a href="../chapters/02_geometry.html">главы 2</a>.</li>
+<li>На каждом шаге добавляется один эффект. Расчёт выполняется для 37 углов, <span class="math inline">\(4\times10^5\)</span> фотонов на угол.</li>
+<li>С тем же набором эффектов вычисляется <span class="math inline">\(p_0\)</span> для ФЭУ в воздухе, формула (<a href="01_response.html#eq-area" class="quarto-xref"><span>1.2</span></a>).</li>
+</ol>
+<p>Длина волны 450 нм. Статистическая ошибка площади около 0.3 %.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> optical_module <span class="im">import</span> steps</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> step <span class="kw">in</span> steps.ladder():</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    result <span class="op">=</span> steps.run(step, [<span class="dv">0</span>, <span class="dv">60</span>, <span class="dv">90</span>])</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(step.name, result.area_cm2.<span class="bu">round</span>())</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="sec-refraction" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="sec-refraction"><span class="header-section-number">3.2</span> Преломление</h2>
+<p><strong>Эффект.</strong> При переходе в более плотную среду лучи отклоняются к нормали, и площадь пучка, собираемого фотокатодом, увеличивается.</p>
+<p><strong>Формула.</strong> <span class="math inline">\(n_1\sin\theta_1=n_2\sin\theta_2\)</span>. Показатели преломления: вода 1.341 при 450 нм, стекло сферы 1.472, гель 1.404 <span class="citation" data-cites="antares2001">(<a href="references.html#ref-antares2001" role="doc-biblioref"><span class="nocase">ANTARES Collaboration и др.</span> 2001 г.</a>)</span>, стекло колбы 1.51 (предположение).</p>
+<div id="fig-rays" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-rays-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/rays.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-rays-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;3.1: Лучи в плоскости оси. Синие попадают на фотокатод, серые не попадают. Скрипт <code>05_parts.py</code>.
+</figcaption>
+</figure>
+</div>
+<p><strong>Результат.</strong> <span class="math inline">\(S(0)\)</span> увеличивается с 380 до 392 см², отклик при <span class="math inline">\(90°\)</span> на 20 %. <span class="math inline">\(\Delta\)</span> уменьшается с 0.063 до 0.031.</p>
+<p><strong>Проверка.</strong> Средняя по направлениям площадь увеличивается в 1.13 раза. Верхний предел следует из сохранения отношения яркости к <span class="math inline">\(n^2\)</span> при переходе из воды в стекло, на которое нанесён фотокатод: <span class="math inline">\((1.51/1.341)^2=1.27\)</span>.</p>
+</section>
+<section id="sec-reflection" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="sec-reflection"><span class="header-section-number">3.3</span> Отражение от поверхностей</h2>
+<p><strong>Эффект.</strong> Отражение уменьшает поглощение в модуле и в ФЭУ в воздухе в разной степени.</p>
+<p><strong>Формула.</strong> Используются формулы Френеля для двух поляризаций. При нормальном падении коэффициент отражения</p>
+<p><span class="math display">\[
+R=\left(\frac{n_1-n_2}{n_1+n_2}\right)^2 .
+\]</span></p>
+<p><strong>Результат.</strong> Три поверхности модуля (вода, стекло сферы, гель, стекло колбы) отражают вместе 0.4 %, стекло колбы в воздухе 4.1 %. Потеря в воздухе входит в <span class="math inline">\(\varepsilon\)</span>, поэтому <span class="math inline">\(S(0)\)</span> увеличивается до 408 см² (+4.1 %). Отклик при <span class="math inline">\(90°\)</span> уменьшается на 5 %: доля отражённого света растёт с углом падения.</p>
+</section>
+<section id="sec-film" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="sec-film"><span class="header-section-number">3.4</span> Тонкая плёнка фотокатода</h2>
+<p><strong>Эффект.</strong> Толщина фотокатода около 20 нм, что меньше длины волны. Поглощение определяется интерференцией и зависит от угла падения.</p>
+<p><strong>Формула.</strong> Для слоя с комплексным показателем преломления <span class="math inline">\(n+ik\)</span> и толщиной <span class="math inline">\(d\)</span> поля на двух границах связаны матрицей</p>
+<p><span id="eq-matrix"><span class="math display">\[
+M=\begin{pmatrix}\cos\beta&amp;-\dfrac{i}{q}\sin\beta\\-iq\sin\beta&amp;\cos\beta\end{pmatrix},\qquad
+\beta=\frac{2\pi (n+ik)d\cos\theta}{\lambda} ,
+\tag{3.1}\]</span></span></p>
+<p>где <span class="math inline">\(q=(n+ik)\cos\theta\)</span> для <span class="math inline">\(s\)</span>-поляризации и <span class="math inline">\(q=(n+ik)/\cos\theta\)</span> для <span class="math inline">\(p\)</span>-поляризации. Матрицы слоёв перемножаются. По произведению вычисляются отражение, пропускание и поглощение.</p>
+<p><strong>Данные.</strong> Измерения плёнки R7081-100 не найдены. Использованы параметры R12860 того же изготовителя: просветляющее покрытие 36.5 нм, фотокатод 21.1 нм <span class="citation" data-cites="wang2022">(<a href="references.html#ref-wang2022" role="doc-biblioref">Wang и др. 2022 г.</a>)</span>. Для оценки неопределённости использована плёнка KCsSb без покрытия, 20 нм <span class="citation" data-cites="motta2004">(<a href="references.html#ref-motta2004" role="doc-biblioref">Motta и Schönert 2004 г.</a>)</span>.</p>
+<div id="fig-film" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-film-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/film.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-film-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;3.2: Слева отражение, пропускание и поглощение света, падающего на плёнку из стекла колбы. Справа поглощение двух плёнок относительно нормального падения. Скрипт <code>05_parts.py</code>.
+</figcaption>
+</figure>
+</div>
+<p><strong>Результат.</strong> При нормальном падении поглощается 61 % света, проходит в вакуум 32 %, отражается 7 %. При углах падения больше 41° наступает полное внутреннее отражение, пропускание равно нулю. При <span class="math inline">\(60°\)</span> поглощение в 1.45 раза больше, чем при нормальном падении. Отклик модуля при <span class="math inline">\(90°\)</span> увеличивается на 29 %, <span class="math inline">\(S(0)\)</span> изменяется на −0.4 %.</p>
+</section>
+<section id="sec-collection" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="sec-collection"><span class="header-section-number">3.5</span> Край фотокатода и сбор электронов</h2>
+<p><strong>Эффект.</strong> Сбор электронов на первый динод уменьшается к краю фотокатода. Фотокатод продолжается за диаметр 220 мм, который изготовитель указывает как наименьший.</p>
+<p><strong>Данные.</strong> Отклик трёх ФЭУ R7081-02 измерен вдоль колбы световым пятном диаметром 1 мм при 370 нм <span class="citation" data-cites="icecube2010">(<a href="references.html#ref-icecube2010" role="doc-biblioref"><span class="nocase">IceCube Collaboration и др.</span> 2010 г.</a>)</span>.</p>
+<div id="fig-collection" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-collection-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/collection.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-collection-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;3.3: Отклик вдоль колбы относительно центра, среднее по трём ФЭУ. Вертикальные отрезки показывают разброс между ними. Скрипт <code>05_parts.py</code>.
+</figcaption>
+</figure>
+</div>
+<p><strong>Метод.</strong> Фотокатод продолжен до диаметра 243 мм, где кончаются данные. Каждому поглощённому фотону присвоен вес <span class="math inline">\(w\)</span> по рисунку <a href="#fig-collection" class="quarto-xref"><span>3.3</span></a>.</p>
+<p><strong>Результат.</strong> При диаметре 220 мм <span class="math inline">\(w=\)</span> 0.75. Уменьшение сбора у края компенсируется увеличением размера фотокатода: <span class="math inline">\(S(0)\)</span> возрастает до 439 см² (+7.9 %).</p>
+</section>
+<section id="sec-returns" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="sec-returns"><span class="header-section-number">3.6</span> Возврат света внутри ФЭУ</h2>
+<p><strong>Эффект.</strong> Свет, прошедший фотокатод, отражается внутри ФЭУ и повторно попадает на фотокатод со стороны вакуума.</p>
+<p><strong>Данные.</strong> Коэффициент отражения алюминия на стенке колбы 0.92, стальных электродов 0.65 <span class="citation" data-cites="wang2022">(<a href="references.html#ref-wang2022" role="doc-biblioref">Wang и др. 2022 г.</a>)</span>.</p>
+<p><strong>Результат.</strong> Возврат увеличивает поглощение ФЭУ в воздухе на 15 %, модуля на 12 % при <span class="math inline">\(\eta=0\)</span> и на 5 % при <span class="math inline">\(\eta=90°\)</span>. Вклад для ФЭУ в воздухе входит в <span class="math inline">\(\varepsilon\)</span>, поэтому <span class="math inline">\(S(0)\)</span> уменьшается на 1.8 %, отклик при <span class="math inline">\(90°\)</span> на 6 %.</p>
+</section>
+<section id="sec-tape" class="level2" data-number="3.7">
+<h2 data-number="3.7" class="anchored" data-anchor-id="sec-tape"><span class="header-section-number">3.7</span> Чёрная лента</h2>
+<p>Лента закрывает стык полусфер по экватору. Свет, попавший на неё, поглощается. <span class="math inline">\(S(0)\)</span> не меняется в пределах статистической ошибки, отклик при <span class="math inline">\(90°\)</span> уменьшается на 0 %.</p>
+</section>
+<section id="sec-absorption" class="level2" data-number="3.8">
+<h2 data-number="3.8" class="anchored" data-anchor-id="sec-absorption"><span class="header-section-number">3.8</span> Поглощение в стекле и геле</h2>
+<p><strong>Формула.</strong> Доля света, прошедшая путь <span class="math inline">\(\ell\)</span>, равна <span class="math inline">\(e^{-\ell/L}\)</span>.</p>
+<p><strong>Данные.</strong> Длины поглощения <span class="math inline">\(L\)</span> стекла VITROVEX и геля SilGel 612 <span class="citation" data-cites="antares2001">(<a href="references.html#ref-antares2001" role="doc-biblioref"><span class="nocase">ANTARES Collaboration и др.</span> 2001 г.</a>)</span>. При 450 нм 35 см в стекле и 68 см в геле.</p>
+<div id="fig-absorption" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-absorption-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/absorption.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-absorption-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;3.4: Длина поглощения стекла сферы и геля по рисунку 6 работы <span class="citation" data-cites="antares2001">(<a href="references.html#ref-antares2001" role="doc-biblioref"><span class="nocase">ANTARES Collaboration и др.</span> 2001 г.</a>)</span>. Скрипт <code>05_parts.py</code>.
+</figcaption>
+</figure>
+</div>
+<p><strong>Результат.</strong> При <span class="math inline">\(\eta=0\)</span> пропускание <span class="math inline">\(T=\)</span> 0.93. В формуле (<a href="01_response.html#eq-response" class="quarto-xref"><span>1.1</span></a>) оно входит отдельным множителем и в <span class="math inline">\(A\)</span> не включено. При <span class="math inline">\(90°\)</span> путь света в геле больше, отклик уменьшается ещё на 5 %.</p>
+</section>
+<section id="sec-summary" class="level2" data-number="3.9">
+<h2 data-number="3.9" class="anchored" data-anchor-id="sec-summary"><span class="header-section-number">3.9</span> Сводка</h2>
+<div id="tbl-effects" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[34,10,13,8,8,8,8,11]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-effects-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;3.1: Последовательное включение эффектов, 450 нм. Угловые столбцы содержат отклик относительно <span class="math inline">\(\eta=0\)</span>, <span class="math inline">\(\Delta\)</span> определено формулой (<a href="01_response.html#eq-difference" class="quarto-xref"><span>1.5</span></a>). Поглощение в стекле и геле входит множителем <span class="math inline">\(T=\)</span> 0.93 и площадь <span class="math inline">\(A\)</span> не меняет. Первая строка вычислена по формуле (<a href="02_geometry.html#eq-seen" class="quarto-xref"><span>2.1</span></a>). Скрипт <code>02_effects.py</code>.
+</figcaption>
+<div aria-describedby="tbl-effects-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 34%">
+<col style="width: 10%">
+<col style="width: 13%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 8%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>что учтено</th>
+<th style="text-align: right;"><span class="math inline">\(A\)</span>, см²</th>
+<th style="text-align: right;">изменение <span class="math inline">\(A\)</span>, %</th>
+<th style="text-align: right;">45°</th>
+<th style="text-align: right;">60°</th>
+<th style="text-align: right;">90°</th>
+<th style="text-align: right;">120°</th>
+<th style="text-align: right;"><span class="math inline">\(\Delta\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>чистая геометрия, край 220 мм</td>
+<td style="text-align: right;">380</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.54</td>
+<td style="text-align: right;">0.23</td>
+<td style="text-align: right;">0.04</td>
+<td style="text-align: right;">0.063</td>
+</tr>
+<tr class="even">
+<td>+ преломление</td>
+<td style="text-align: right;">392</td>
+<td style="text-align: right;">+3.2</td>
+<td style="text-align: right;">0.74</td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;">0.28</td>
+<td style="text-align: right;">0.06</td>
+<td style="text-align: right;">0.031</td>
+</tr>
+<tr class="odd">
+<td>+ отражение от поверхностей</td>
+<td style="text-align: right;">408</td>
+<td style="text-align: right;">+4.1</td>
+<td style="text-align: right;">0.74</td>
+<td style="text-align: right;">0.57</td>
+<td style="text-align: right;">0.27</td>
+<td style="text-align: right;">0.06</td>
+<td style="text-align: right;">0.039</td>
+</tr>
+<tr class="even">
+<td>+ тонкая плёнка фотокатода</td>
+<td style="text-align: right;">407</td>
+<td style="text-align: right;">−0.4</td>
+<td style="text-align: right;">0.83</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">0.35</td>
+<td style="text-align: right;">0.08</td>
+<td style="text-align: right;">0.040</td>
+</tr>
+<tr class="odd">
+<td>+ край фотокатода, сбор электронов</td>
+<td style="text-align: right;">439</td>
+<td style="text-align: right;">+7.9</td>
+<td style="text-align: right;">0.82</td>
+<td style="text-align: right;">0.68</td>
+<td style="text-align: right;">0.35</td>
+<td style="text-align: right;">0.08</td>
+<td style="text-align: right;">0.041</td>
+</tr>
+<tr class="even">
+<td>+ возврат света внутри ФЭУ</td>
+<td style="text-align: right;">431</td>
+<td style="text-align: right;">−1.8</td>
+<td style="text-align: right;">0.81</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">0.33</td>
+<td style="text-align: right;">0.07</td>
+<td style="text-align: right;">0.031</td>
+</tr>
+<tr class="odd">
+<td>+ чёрная лента</td>
+<td style="text-align: right;">430</td>
+<td style="text-align: right;">−0.1</td>
+<td style="text-align: right;">0.81</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">0.33</td>
+<td style="text-align: right;">0.07</td>
+<td style="text-align: right;">0.032</td>
+</tr>
+<tr class="even">
+<td>+ поглощение в стекле и геле</td>
+<td style="text-align: right;">430</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0.80</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.32</td>
+<td style="text-align: right;">0.07</td>
+<td style="text-align: right;">0.027</td>
+</tr>
+<tr class="odd">
+<td>официальная кривая</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0.77</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.31</td>
+<td style="text-align: right;">0.09</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div id="fig-effects-curves" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-effects-curves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/effects_curves.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-effects-curves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;3.5: Угловой отклик после каждого шага. В углу указана площадь <span class="math inline">\(A\)</span>. Скрипт <code>02_effects.py</code>.
+</figcaption>
+</figure>
+</div>
+<div id="fig-effects-area" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-effects-area-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/effects_area.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-effects-area-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;3.6: Площадь <span class="math inline">\(A\)</span> после каждого шага. Серая полоса: принятое значение <span class="math inline">\(A\)</span>. Скрипт <code>02_effects.py</code>.
+</figcaption>
+</figure>
+</div>
+<ul>
+<li><strong>Площадь.</strong> <span class="math inline">\(A\)</span> увеличивается с 380 до 430 см², на 13 %.</li>
+<li><strong>Угловой отклик.</strong> Значение при <span class="math inline">\(90°\)</span> увеличивается с 0.23 до 0.32, среднее по направлениям с 0.316 до 0.378. Для официальной кривой эти величины равны 0.31 и 0.374. Подгонка не выполнялась.</li>
+<li><strong>Углы больше <span class="math inline">\(130°\)</span>.</strong> Расчётный отклик при 135, 150 и <span class="math inline">\(180°\)</span> равен 0.003, 0.002 и 0.002, официальная кривая даёт 0.042, 0.020 и 0.014. Расхождение не объяснено (<a href="../chapters/04_tank.html">глава 4</a>).</li>
+</ul>
+</section>
+<section id="sec-wavelength" class="level2" data-number="3.10">
+<h2 data-number="3.10" class="anchored" data-anchor-id="sec-wavelength"><span class="header-section-number">3.10</span> Зависимость от длины волны</h2>
+<div id="fig-spectrum" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-spectrum-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../results/figures/spectrum.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-spectrum-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;3.7: Слева площадь <span class="math inline">\(A\)</span> для двух плёнок. Справа угловой отклик с учётом поглощения. Скрипт <code>03_spectrum.py</code>.
+</figcaption>
+</figure>
+</div>
+<div id="tbl-spectrum" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-spectrum-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;3.2: Характеристики модуля при разных длинах волн, плёнка KCsSb <span class="citation" data-cites="motta2004">(<a href="references.html#ref-motta2004" role="doc-biblioref">Motta и Schönert 2004 г.</a>)</span>. Скрипт <code>03_spectrum.py</code>.
+</figcaption>
+<div aria-describedby="tbl-spectrum-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>длина волны</th>
+<th style="text-align: right;">квантовая эффективность</th>
+<th style="text-align: right;">пропускание <span class="math inline">\(T\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(A\)</span>, см²</th>
+<th style="text-align: right;"><span class="math inline">\(a(60°)\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(a(90°)\)</span></th>
+<th style="text-align: right;">среднее <span class="math inline">\(a\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(\Delta\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>380 нм</td>
+<td style="text-align: right;">0.346</td>
+<td style="text-align: right;">0.92</td>
+<td style="text-align: right;">434</td>
+<td style="text-align: right;">0.63</td>
+<td style="text-align: right;">0.30</td>
+<td style="text-align: right;">0.365</td>
+<td style="text-align: right;">0.025</td>
+</tr>
+<tr class="even">
+<td>400 нм</td>
+<td style="text-align: right;">0.337</td>
+<td style="text-align: right;">0.94</td>
+<td style="text-align: right;">432</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.31</td>
+<td style="text-align: right;">0.370</td>
+<td style="text-align: right;">0.025</td>
+</tr>
+<tr class="odd">
+<td>425 нм</td>
+<td style="text-align: right;">0.311</td>
+<td style="text-align: right;">0.93</td>
+<td style="text-align: right;">433</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.31</td>
+<td style="text-align: right;">0.371</td>
+<td style="text-align: right;">0.024</td>
+</tr>
+<tr class="even">
+<td>450 нм</td>
+<td style="text-align: right;">0.272</td>
+<td style="text-align: right;">0.93</td>
+<td style="text-align: right;">431</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.31</td>
+<td style="text-align: right;">0.374</td>
+<td style="text-align: right;">0.025</td>
+</tr>
+<tr class="odd">
+<td>475 нм</td>
+<td style="text-align: right;">0.228</td>
+<td style="text-align: right;">0.94</td>
+<td style="text-align: right;">429</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">0.32</td>
+<td style="text-align: right;">0.380</td>
+<td style="text-align: right;">0.029</td>
+</tr>
+<tr class="even">
+<td>500 нм</td>
+<td style="text-align: right;">0.188</td>
+<td style="text-align: right;">0.95</td>
+<td style="text-align: right;">430</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.33</td>
+<td style="text-align: right;">0.388</td>
+<td style="text-align: right;">0.035</td>
+</tr>
+<tr class="odd">
+<td>532 нм</td>
+<td style="text-align: right;">0.129</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">427</td>
+<td style="text-align: right;">0.68</td>
+<td style="text-align: right;">0.34</td>
+<td style="text-align: right;">0.393</td>
+<td style="text-align: right;">0.039</td>
+</tr>
+<tr class="even">
+<td>560 нм</td>
+<td style="text-align: right;">0.069</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">432</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.36</td>
+<td style="text-align: right;">0.410</td>
+<td style="text-align: right;">0.055</td>
+</tr>
+<tr class="odd">
+<td>600 нм</td>
+<td style="text-align: right;">0.035</td>
+<td style="text-align: right;">0.95</td>
+<td style="text-align: right;">439</td>
+<td style="text-align: right;">0.73</td>
+<td style="text-align: right;">0.39</td>
+<td style="text-align: right;">0.429</td>
+<td style="text-align: right;">0.076</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<ul>
+<li>Площадь <span class="math inline">\(A\)</span> от 380 до 600 нм изменяется в пределах 427–439 см².</li>
+<li>Средний отклик возрастает с 0.370 при 400 нм до 0.429 при 600 нм. С уменьшением поглощения в плёнке усиливается его зависимость от угла падения.</li>
+<li>После 20 м воды 71 % фотоэлектронов от черенковского света образованы фотонами 400–500 нм. В этом диапазоне отличие от официальной кривой <span class="math inline">\(\Delta\)</span> составляет от 0.024 до 0.041.</li>
+</ul>
+</section>
+<section id="sec-error" class="level2" data-number="3.11">
+<h2 data-number="3.11" class="anchored" data-anchor-id="sec-error"><span class="header-section-number">3.11</span> Площадь модуля и её неопределённость</h2>
+<section id="свойства-модуля" class="level3" data-number="3.11.1">
+<h3 data-number="3.11.1" class="anchored" data-anchor-id="свойства-модуля"><span class="header-section-number">3.11.1</span> Свойства модуля</h3>
+<div id="tbl-variants" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-variants-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;3.3: Площадь <span class="math inline">\(A\)</span> при 450 нм при изменении одного параметра. Скрипт <code>04_variants.py</code>.
+</figcaption>
+<div aria-describedby="tbl-variants-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>что изменено</th>
+<th style="text-align: right;"><span class="math inline">\(A\)</span>, см²</th>
+<th style="text-align: right;">изменение, %</th>
+<th style="text-align: right;"><span class="math inline">\(a(60°)\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(a(90°)\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>основной вариант</td>
+<td style="text-align: right;">433</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">0.33</td>
+</tr>
+<tr class="even">
+<td>фотокатод ровный, край 220 мм</td>
+<td style="text-align: right;">403</td>
+<td style="text-align: right;">−7</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.32</td>
+</tr>
+<tr class="odd">
+<td>фотокатод ровный, край 229 мм</td>
+<td style="text-align: right;">438</td>
+<td style="text-align: right;">+1</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.33</td>
+</tr>
+<tr class="even">
+<td>плёнка KCsSb без покрытия, 20 нм</td>
+<td style="text-align: right;">432</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.33</td>
+</tr>
+<tr class="odd">
+<td>плёнка фотокатода 17 нм вместо 21.1</td>
+<td style="text-align: right;">433</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.68</td>
+<td style="text-align: right;">0.34</td>
+</tr>
+<tr class="even">
+<td>плёнка фотокатода 30 нм вместо 21.1</td>
+<td style="text-align: right;">438</td>
+<td style="text-align: right;">+1</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.30</td>
+</tr>
+<tr class="odd">
+<td>диноды отражают 0.2 вместо 0.65</td>
+<td style="text-align: right;">465</td>
+<td style="text-align: right;">+7</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.34</td>
+</tr>
+<tr class="even">
+<td>алюминий отражает 0.8 вместо 0.92</td>
+<td style="text-align: right;">423</td>
+<td style="text-align: right;">−3</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">0.34</td>
+</tr>
+<tr class="odd">
+<td>зазор геля 2 мм вместо 5</td>
+<td style="text-align: right;">433</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.33</td>
+</tr>
+<tr class="even">
+<td>зазор геля 12 мм вместо 5</td>
+<td style="text-align: right;">433</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.33</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Параметры плёнки изменяют <span class="math inline">\(A\)</span> не более чем на 1 %, толщина слоя геля не более чем на 0.2 %. Наибольшее влияние оказывают край фотокатода и отражение от динодов.</p>
+</section>
+<section id="измерения-фотокатода" class="level3" data-number="3.11.2">
+<h3 data-number="3.11.2" class="anchored" data-anchor-id="измерения-фотокатода"><span class="header-section-number">3.11.2</span> Измерения фотокатода</h3>
+<p>Отклик фотокатода R7081 измерен в трёх работах узким пучком, направленным по нормали к стеклу. Каждая работа даёт функцию <span class="math inline">\(w\)</span>. По ней вычислены две площади:</p>
+<ul>
+<li>площадь ФЭУ в воздухе в геометрическом приближении, <span class="math inline">\(\int dA\,w\,\mathbf n\cdot\mathbf s\)</span> при <span class="math inline">\(\eta=0\)</span>;</li>
+<li>площадь модуля <span class="math inline">\(A\)</span> со всеми эффектами раздела <a href="#sec-summary" class="quarto-xref"><span>3.9</span></a>.</li>
+</ul>
+<div id="tbl-scans" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[34,20,14,14,9,9]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-scans-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;3.4: Площадь по измеренному отклику фотокатода. В работе <span class="citation" data-cites="leonora2012">(<a href="references.html#ref-leonora2012" role="doc-biblioref">Leonora 2013 г.</a>)</span> не указано, от какой точки отсчитан угол, поэтому приведены два варианта. Скрипт <code>06_scans.py</code>.
+</figcaption>
+<div aria-describedby="tbl-scans-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 34%">
+<col style="width: 20%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 9%">
+<col style="width: 9%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ФЭУ и источник</th>
+<th>измерение</th>
+<th style="text-align: right;">ФЭУ в воздухе, см²</th>
+<th style="text-align: right;">модуль, <span class="math inline">\(A\)</span>, см²</th>
+<th style="text-align: right;"><span class="math inline">\(a(60°)\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(a(90°)\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R7081-02, три ФЭУ <span class="citation" data-cites="icecube2010">(<a href="references.html#ref-icecube2010" role="doc-biblioref"><span class="nocase">IceCube Collaboration и др.</span> 2010 г.</a>)</span></td>
+<td>370 нм, фотоэлектроны</td>
+<td style="text-align: right;">398</td>
+<td style="text-align: right;">431</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">0.33</td>
+</tr>
+<tr class="even">
+<td>R7081 <span class="citation" data-cites="doublechooz2011">(<a href="references.html#ref-doublechooz2011" role="doc-biblioref"><span class="nocase">Matsubara и др.</span> 2011 г.</a>)</span></td>
+<td>430 нм, заряд</td>
+<td style="text-align: right;">377</td>
+<td style="text-align: right;">403</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.32</td>
+</tr>
+<tr class="odd">
+<td>R7081, super bialkali <span class="citation" data-cites="leonora2012">(<a href="references.html#ref-leonora2012" role="doc-biblioref">Leonora 2013 г.</a>)</span>, угол от центра колбы</td>
+<td>410 нм, фотоэлектроны</td>
+<td style="text-align: right;">352</td>
+<td style="text-align: right;">379</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.32</td>
+</tr>
+<tr class="even">
+<td>то же, угол нормали</td>
+<td>410 нм, фотоэлектроны</td>
+<td style="text-align: right;">421</td>
+<td style="text-align: right;">458</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.33</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Измеренный отклик даёт <span class="math inline">\(A\)</span> от 379 до 458 см², среднее 418 см². ФЭУ с фотокатодом super bialkali и обычный R7081 имеют одинаковый относительный отклик с точностью 2 % <span class="citation" data-cites="leonora2012">(<a href="references.html#ref-leonora2012" role="doc-biblioref">Leonora 2013 г.</a>)</span>, поэтому измерения обычных R7081 применимы к R7081-100.</p>
+</section>
+<section id="принятое-значение" class="level3" data-number="3.11.3">
+<h3 data-number="3.11.3" class="anchored" data-anchor-id="принятое-значение"><span class="header-section-number">3.11.3</span> Принятое значение</h3>
+<p>За центральное значение принят расчёт с откликом трёх ФЭУ <span class="citation" data-cites="icecube2010">(<a href="references.html#ref-icecube2010" role="doc-biblioref"><span class="nocase">IceCube Collaboration и др.</span> 2010 г.</a>)</span>: 430 см². Это единственная работа, в которой отклик измерен у нескольких ФЭУ по фотоэлектронам и с известной координатой пятна. Составляющие неопределённости:</p>
+<div id="tbl-error" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[42,14,44]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-error-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;3.5: Неопределённость площади <span class="math inline">\(A\)</span>. Скрипт <code>06_scans.py</code>.
+</figcaption>
+<div aria-describedby="tbl-error-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 42%">
+<col style="width: 14%">
+<col style="width: 44%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>источник</th>
+<th style="text-align: right;">вклад, см²</th>
+<th>способ оценки</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>отклик фотокатода</td>
+<td style="text-align: right;"><p>40</p></td>
+<td>половина размаха в таблице <a href="#tbl-scans" class="quarto-xref"><span>3.4</span></a></td>
+</tr>
+<tr class="even">
+<td>свойства плёнки, динодов, алюминия, геля</td>
+<td style="text-align: right;"><p>21</p></td>
+<td>половина размаха в таблице <a href="#tbl-variants" class="quarto-xref"><span>3.3</span></a></td>
+</tr>
+<tr class="odd">
+<td>длина волны 380–600 нм</td>
+<td style="text-align: right;"><p>6</p></td>
+<td>половина размаха в таблице <a href="#tbl-spectrum" class="quarto-xref"><span>3.2</span></a></td>
+</tr>
+<tr class="even">
+<td>сетка магнитного экрана, в расчёт не входит</td>
+<td style="text-align: right;"><p>17</p></td>
+<td>4 % от <span class="math inline">\(A\)</span>, верхняя граница для модуля ANTARES <span class="citation" data-cites="antares2001">(<a href="references.html#ref-antares2001" role="doc-biblioref"><span class="nocase">ANTARES Collaboration и др.</span> 2001 г.</a>)</span></td>
+</tr>
+<tr class="odd">
+<td>сумма в квадратуре</td>
+<td style="text-align: right;"><p>48</p></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>После округления</p>
+<p><span id="eq-area-value"><span class="math display">\[
+A=430\pm50\ \text{см}^2 .
+\tag{3.2}\]</span></span></p>
+<p>Ограничения:</p>
+<ul>
+<li>Полный размах не является стандартным отклонением. Величина 50 см² есть оценка, статистического смысла она не имеет.</li>
+<li>Разброс чувствительности между экземплярами ФЭУ, около 10 % <span class="citation" data-cites="icecube2010">(<a href="references.html#ref-icecube2010" role="doc-biblioref"><span class="nocase">IceCube Collaboration и др.</span> 2010 г.</a>)</span>, в неё не включён.</li>
+<li>Абсолютный сбор электронов из центра фотокатода принят равным 1. Изготовитель сообщает 0.9 <span class="citation" data-cites="bauer2011">(<a href="references.html#ref-bauer2011" role="doc-biblioref"><span class="nocase">Bauer и др.</span> 2011 г.</a>)</span>.</li>
+<li>Не учтены кольца крепления сферы и блок электроники.</li>
+<li>Прямые измерения эффективной площади R7081-100 в составе модуля не найдены.</li>
+</ul>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-antares2001" class="csl-entry" role="listitem">
+<span class="nocase">ANTARES Collaboration, P. Amram, и др.</span> 2001 г. <span>«The ANTARES Optical Module»</span>. <em>arXiv:astro-ph/0112172</em>. <a href="https://arxiv.org/abs/astro-ph/0112172">https://arxiv.org/abs/astro-ph/0112172</a>.
+</div>
+<div id="ref-bauer2011" class="csl-entry" role="listitem">
+<span class="nocase">Bauer, C., E. Borger, R. Hofacker, и др.</span> 2011 г. <span>«Qualification Tests of 474 Photomultiplier Tubes for the Inner Detector of the Double Chooz Experiment»</span>. <em>JINST</em> 6: P06008. <a href="https://arxiv.org/abs/1104.0758">https://arxiv.org/abs/1104.0758</a>.
+</div>
+<div id="ref-icecube2010" class="csl-entry" role="listitem">
+<span class="nocase">IceCube Collaboration, R. Abbasi, и др.</span> 2010 г. <span>«Calibration and Characterization of the IceCube Photomultiplier Tube»</span>. <em>arXiv:1002.2442</em>. <a href="https://arxiv.org/abs/1002.2442">https://arxiv.org/abs/1002.2442</a>.
+</div>
+<div id="ref-leonora2012" class="csl-entry" role="listitem">
+Leonora, E. 2013 г. <span>«Study on large area photomultipliers with super bialkali photocathode»</span>. <em>PoS(PhotoDet 2012)</em>, 010. <a href="https://doi.org/10.22323/1.158.0010">https://doi.org/10.22323/1.158.0010</a>.
+</div>
+<div id="ref-doublechooz2011" class="csl-entry" role="listitem">
+<span class="nocase">Matsubara, T., T. Haruna, T. Konno, и др.</span> 2011 г. <span>«Development and evaluation of 10-inch Photo-Multiplier Tubes for the Double Chooz experiment»</span>. <em>arXiv:1104.0786</em>. <a href="https://arxiv.org/abs/1104.0786">https://arxiv.org/abs/1104.0786</a>.
+</div>
+<div id="ref-motta2004" class="csl-entry" role="listitem">
+Motta, D., и S. Schönert. 2004 г. <span>«Optical Properties of Bialkali Photocathodes»</span>. <em>arXiv:physics/0408075</em>. <a href="https://arxiv.org/abs/physics/0408075">https://arxiv.org/abs/physics/0408075</a>.
+</div>
+<div id="ref-wang2022" class="csl-entry" role="listitem">
+Wang, Yaoguang, Guofu Cao, Liangjian Wen, и Yifang Wang. 2022 г. <span>«A New Optical Model for Photomultiplier Tubes»</span>. <em>arXiv:2204.02703</em>. <a href="https://arxiv.org/abs/2204.02703">https://arxiv.org/abs/2204.02703</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Explanations of the elements with the class "tip": on hover, on keyboard focus and on touch.
+// Without the script the browser shows the attribute title itself.
+document.addEventListener("DOMContentLoaded", function () {
+  if (typeof window.tippy !== "function") return;
+  document.querySelectorAll(".tip[title]").forEach(function (element) {
+    const text = element.getAttribute("title");
+    element.removeAttribute("title");
+    window.tippy(element, {
+      content: text,
+      appendTo: document.body,
+      maxWidth: 340,
+      placement: "top-start",
+      trigger: "mouseenter focus click",
+      theme: "light-border tip-note"
+    });
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Скопировано");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Скопировано");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/02_geometry.html" class="pagination-link" aria-label="Геометрия">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Геометрия</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/04_tank.html" class="pagination-link" aria-label="Измерения в баке">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Измерения в баке</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© Дмитрий В. Наумов</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>NeutrinoHit</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
