@@ -369,6 +369,7 @@ M=\begin{pmatrix}\cos\beta&amp;-\dfrac{i}{q}\sin\beta\\-iq\sin\beta&amp;\cos\bet
 </figcaption>
 </figure>
 </div>
+<p><strong>Проверка.</strong> Для одного слоя коэффициенты отражения и пропускания сравнены с формулами Эйри, выведенными в работе <span class="citation" data-cites="antoshkina">(<a href="references.html#ref-antoshkina" role="doc-biblioref">Антошкина, б. д.</a>)</span>, для 400 случайных наборов показателей, толщин и углов. Различие не превышает <span class="math inline">\(10^{-12}\)</span>. Поглощение, найденное интегрированием <span class="math inline">\(|\mathbf E|^2\)</span> по толщине слоя, совпадает с <span class="math inline">\(1-R-T\)</span> с той же точностью. Проверка записана в <code>tests/test_films.py</code>.</p>
 <p><strong>Результат.</strong> При нормальном падении поглощается 61 % света, проходит в вакуум 32 %, отражается 7 %. При углах падения больше 41° наступает полное внутреннее отражение, пропускание равно нулю. При <span class="math inline">\(60°\)</span> поглощение в 1.45 раза больше, чем при нормальном падении. Отклик модуля при <span class="math inline">\(90°\)</span> увеличивается на 29 %, <span class="math inline">\(S(0)\)</span> изменяется на −0.4 %.</p>
 </section>
 <section id="sec-collection" class="level2" data-number="3.5">
@@ -391,12 +392,13 @@ M=\begin{pmatrix}\cos\beta&amp;-\dfrac{i}{q}\sin\beta\\-iq\sin\beta&amp;\cos\bet
 <section id="sec-returns" class="level2" data-number="3.6">
 <h2 data-number="3.6" class="anchored" data-anchor-id="sec-returns"><span class="header-section-number">3.6</span> Возврат света внутри ФЭУ</h2>
 <p><strong>Эффект.</strong> Свет, прошедший фотокатод, отражается внутри ФЭУ и повторно попадает на фотокатод со стороны вакуума.</p>
-<p><strong>Данные.</strong> Коэффициент отражения алюминия на стенке колбы 0.92, стальных электродов 0.65 <span class="citation" data-cites="wang2022">(<a href="references.html#ref-wang2022" role="doc-biblioref">Wang и др. 2022 г.</a>)</span>.</p>
+<p><strong>Данные.</strong> Алюминий нанесён изготовителем ФЭУ изнутри на заднюю часть колбы. Отражателем модуля он не является, на стеклянной сфере покрытия нет. Для R7081-20 алюминиевое покрытие упомянуто в описании модуля ANTARES <span class="citation" data-cites="antares2001">(<a href="references.html#ref-antares2001" role="doc-biblioref"><span class="nocase">ANTARES Collaboration и др.</span> 2001 г., разд. 3.1.6</a>)</span>: светодиод, приклеенный к ФЭУ сзади, освещает фотокатод сквозь него. Для R7081-100 наличие и границы покрытия приняты такими же (предположение). Коэффициент отражения алюминия 0.92, стальных электродов 0.65 <span class="citation" data-cites="wang2022">(<a href="references.html#ref-wang2022" role="doc-biblioref">Wang и др. 2022 г.</a>)</span>, эти значения получены для ФЭУ детектора JUNO.</p>
 <p><strong>Результат.</strong> Возврат увеличивает поглощение ФЭУ в воздухе на 15 %, модуля на 12 % при <span class="math inline">\(\eta=0\)</span> и на 5 % при <span class="math inline">\(\eta=90°\)</span>. Вклад для ФЭУ в воздухе входит в <span class="math inline">\(\varepsilon\)</span>, поэтому <span class="math inline">\(S(0)\)</span> уменьшается на 1.8 %, отклик при <span class="math inline">\(90°\)</span> на 6 %.</p>
+<p>Если алюминий не отражает, <span class="math inline">\(A\)</span> изменяется на −11 %, отклик при <span class="math inline">\(90°\)</span> с 0.33 до 0.36.</p>
 </section>
 <section id="sec-tape" class="level2" data-number="3.7">
 <h2 data-number="3.7" class="anchored" data-anchor-id="sec-tape"><span class="header-section-number">3.7</span> Чёрная лента</h2>
-<p>Лента закрывает стык полусфер по экватору. Свет, попавший на неё, поглощается. <span class="math inline">\(S(0)\)</span> не меняется в пределах статистической ошибки, отклик при <span class="math inline">\(90°\)</span> уменьшается на 0 %.</p>
+<p>Лента закрывает стык полусфер по экватору. Свет, попавший на неё, поглощается. При ширине 45 мм <span class="math inline">\(S(0)\)</span> и отклик при <span class="math inline">\(90°\)</span> не меняются в пределах статистической ошибки: фотокатод расположен впереди экватора, и лучи к нему проходят выше ленты.</p>
 </section>
 <section id="sec-absorption" class="level2" data-number="3.8">
 <h2 data-number="3.8" class="anchored" data-anchor-id="sec-absorption"><span class="header-section-number">3.8</span> Поглощение в стекле и геле</h2>
@@ -968,6 +970,9 @@ Motta, D., и S. Schönert. 2004 г. <span>«Optical Properties of Bialkali Phot
 </div>
 <div id="ref-wang2022" class="csl-entry" role="listitem">
 Wang, Yaoguang, Guofu Cao, Liangjian Wen, и Yifang Wang. 2022 г. <span>«A New Optical Model for Photomultiplier Tubes»</span>. <em>arXiv:2204.02703</em>. <a href="https://arxiv.org/abs/2204.02703">https://arxiv.org/abs/2204.02703</a>.
+</div>
+<div id="ref-antoshkina" class="csl-entry" role="listitem">
+Антошкина, Т. б. д. <span>«Поглощение внутри фотокатода»</span>. Manuscript.
 </div>
 </div>
 </section>

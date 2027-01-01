@@ -7061,6 +7061,27 @@
    "source": "D. V. Naumov"
   },
   {
+   "id": "optical-module-turning",
+   "variant": "film-ru",
+   "version": 1,
+   "home": "media-research",
+   "status": "prepared",
+   "sha256": "5e552d0f51bf98ed54d52371bc61760993cc790b571d2ed6ff031cd7df2221de",
+   "bytes": 229715,
+   "duration_s": 11.6,
+   "width": 1280,
+   "height": 540,
+   "video_codec": "h264",
+   "audio": false,
+   "footer": false,
+   "faststart": true,
+   "replaces": [],
+   "title": {
+    "ru": "Поворот ФЭУ в параллельном пучке",
+    "en": "A photomultiplier turned in a parallel beam"
+   }
+  },
+  {
    "id": "bbn-nucleosynthesis",
    "variant": "film-manim",
    "version": 1,

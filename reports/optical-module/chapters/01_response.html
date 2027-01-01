@@ -240,6 +240,7 @@ window.Quarto = {
   <li><a href="#число-фотоэлектронов" id="toc-число-фотоэлектронов" class="nav-link active" data-scroll-target="#число-фотоэлектронов"><span class="header-section-number">1.1</span> Число фотоэлектронов</a></li>
   <li><a href="#sec-area" id="toc-sec-area" class="nav-link" data-scroll-target="#sec-area"><span class="header-section-number">1.2</span> Эффективная площадь</a></li>
   <li><a href="#официальная-кривая" id="toc-официальная-кривая" class="nav-link" data-scroll-target="#официальная-кривая"><span class="header-section-number">1.3</span> Официальная кривая</a></li>
+  <li><a href="#sec-stretched" id="toc-sec-stretched" class="nav-link" data-scroll-target="#sec-stretched"><span class="header-section-number">1.4</span> Растянутая кривая</a></li>
   </ul>
 </nav>
     </div>
@@ -362,13 +363,94 @@ A=S(0),\qquad a(\eta)=\frac{S(\eta)\,T(\lambda,\eta)}{A\,T(\lambda)} ,
 <p><span id="eq-official"><span class="math display">\[
 a(x)=0.3082+0.54192\,x+0.19831\,x^2-0.04912\,x^3,\qquad x=\cos\eta .
 \tag{1.4}\]</span></span></p>
-<p>При <span class="math inline">\(\eta=0\)</span> многочлен равен 0.9993. Далее эта зависимость называется официальной кривой. Коэффициенты записаны в файле <code>bgvd_model/OpticalModule.py</code> пакета bgvd-model, а до 18 ноября 2024 года были записаны в самом NTSim, файл <code>BGVDSensitiveDetector.py</code>. Аргументом там служит косинус угла между направлением полёта фотона и осью ФЭУ, поэтому нечётные коэффициенты имеют обратный знак. Источник коэффициентов в программах не указан, публикация с их выводом не найдена.</p>
-<p>В работе <span class="citation" data-cites="baikal2021">(<a href="references.html#ref-baikal2021" role="doc-biblioref"><span class="nocase">Baikal-GVD Collaboration и др.</span> 2021 г.</a>)</span> угловой отклик взят из лабораторного измерения <span class="citation" data-cites="avrorin2016">(<a href="references.html#ref-avrorin2016" role="doc-biblioref"><span class="nocase">Avrorin и др.</span> 2016 г.</a>)</span> и растянут по углу, <span class="math inline">\(f(x)\to f(0.9\,x)\)</span> при <span class="math inline">\(x=\cos\eta-1\)</span>. Многочлен в обеих работах не приведён. С измерением <span class="citation" data-cites="avrorin2016">(<a href="references.html#ref-avrorin2016" role="doc-biblioref"><span class="nocase">Avrorin и др.</span> 2016 г.</a>)</span> официальная кривая сопоставлена в <a href="../chapters/04_tank.html">главе 4</a>.</p>
+<p>При <span class="math inline">\(\eta=0\)</span> многочлен равен 0.9993. Этой кривой пользуется коллаборация Baikal-GVD, далее она называется официальной. Коэффициенты получены ДН от И. А. Белолаптикова. Коэффициенты записаны в файле <code>bgvd_model/OpticalModule.py</code> пакета bgvd-model, а до 18 ноября 2024 года были записаны в самом NTSim, файл <code>BGVDSensitiveDetector.py</code>. Аргументом там служит косинус угла между направлением полёта фотона и осью ФЭУ, поэтому нечётные коэффициенты имеют обратный знак. Публикация с выводом коэффициентов не найдена.</p>
+<p>С измерением <span class="citation" data-cites="avrorin2016">(<a href="references.html#ref-avrorin2016" role="doc-biblioref"><span class="nocase">Avrorin и др.</span> 2016 г.</a>)</span> официальная кривая сопоставлена в <a href="../chapters/04_tank.html">главе 4</a>.</p>
 <p>Отличие двух кривых <span class="math inline">\(a_1\)</span> и <span class="math inline">\(a_2\)</span> характеризуется среднеквадратичной разностью по всем направлениям:</p>
 <p><span id="eq-difference"><span class="math display">\[
 \Delta=\left[\frac12\int_0^\pi d\eta\,\sin\eta\,\bigl(a_1-a_2\bigr)^2\right]^{1/2} .
 \tag{1.5}\]</span></span></p>
 <p>Величина <span class="math inline">\(\Delta\)</span> выражена в долях отклика при <span class="math inline">\(\eta=0\)</span>.</p>
+</section>
+<section id="sec-stretched" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="sec-stretched"><span class="header-section-number">1.4</span> Растянутая кривая</h2>
+<p>В моделировании атмосферных мюонов <span class="citation" data-cites="baikal2021">(<a href="references.html#ref-baikal2021" role="doc-biblioref"><span class="nocase">Baikal-GVD Collaboration и др.</span> 2021 г.</a>)</span> угловой отклик из лабораторного измерения растянут по углу: <span class="math inline">\(f(x)\to f(0.9\,x)\)</span> при <span class="math inline">\(x=\cos\eta-1\)</span>. Множитель 0.9 подобран. По утверждению авторов, он улучшает описание наблюдаемого распределения мюонов по зенитному углу и сближает отклик с более новыми лабораторными измерениями. Рассеяние света в воде в этом моделировании не учитывалось.</p>
+<p>Та же замена в официальной кривой (<a href="#eq-official" class="quarto-xref"><span>1.4</span></a>) даёт</p>
+<p><span id="eq-stretched"><span class="math display">\[
+a_{0.9}(\eta)=a\bigl(1+0.9\,(\cos\eta-1)\bigr) .
+\tag{1.6}\]</span></span></p>
+<div id="tbl-stretched" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-stretched-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;1.2: Официальная и растянутая кривые. Скрипт <code>01_geometry.py</code>.
+</figcaption>
+<div aria-describedby="tbl-stretched-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>кривая</th>
+<th style="text-align: right;">0°</th>
+<th style="text-align: right;">30°</th>
+<th style="text-align: right;">60°</th>
+<th style="text-align: right;">90°</th>
+<th style="text-align: right;">120°</th>
+<th style="text-align: right;">150°</th>
+<th style="text-align: right;">180°</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>официальная <span class="math inline">\(a\)</span></td>
+<td style="text-align: right;">0.999</td>
+<td style="text-align: right;">0.894</td>
+<td style="text-align: right;">0.623</td>
+<td style="text-align: right;">0.308</td>
+<td style="text-align: right;">0.093</td>
+<td style="text-align: right;">0.020</td>
+<td style="text-align: right;">0.014</td>
+</tr>
+<tr class="even">
+<td>растянутая <span class="math inline">\(a_{0.9}\)</span></td>
+<td style="text-align: right;">0.999</td>
+<td style="text-align: right;">0.905</td>
+<td style="text-align: right;">0.658</td>
+<td style="text-align: right;">0.364</td>
+<td style="text-align: right;">0.145</td>
+<td style="text-align: right;">0.047</td>
+<td style="text-align: right;">0.027</td>
+</tr>
+<tr class="odd">
+<td>отношение</td>
+<td style="text-align: right;">1.00</td>
+<td style="text-align: right;">1.01</td>
+<td style="text-align: right;">1.06</td>
+<td style="text-align: right;">1.18</td>
+<td style="text-align: right;">1.56</td>
+<td style="text-align: right;">2.41</td>
+<td style="text-align: right;">1.95</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Следствия для числа фотоэлектронов:</p>
+<ul>
+<li><strong>Свет со всех сторон.</strong> Среднее по направлениям возрастает с 0.374 до 0.414, на 11 %.</li>
+<li><strong>Свет сбоку.</strong> При <span class="math inline">\(\eta=90°\)</span> сигнал возрастает на 18 %.</li>
+<li><strong>Вертикальный мюон снизу.</strong> Модуль направлен вниз, прямой черенковский свет падает под углом <span class="math inline">\(\eta=\)</span> 42°. Сигнал возрастает на 2 %.</li>
+<li><strong>Вертикальный мюон сверху.</strong> Прямой свет падает под углом 138°, сигнал возрастает в 2.1 раза.</li>
+</ul>
+<p>Поправка почти не меняет сигнал мюонов, идущих снизу, и удваивает прямой свет мюонов, идущих сверху. Рассеянный свет также увеличивает сигнал модуля, направленного от источника. Поэтому множитель, подобранный при моделировании без рассеяния, может заменять собой отсутствующее рассеяние. В этом случае его применение вместе с рассеянием привело бы к двойному учёту. Измерения в баке официальную и растянутую кривые не различают (<a href="../chapters/04_tank.html">глава 4</a>). В дальнейших расчётах растянутая кривая не используется.</p>
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">

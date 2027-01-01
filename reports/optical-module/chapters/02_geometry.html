@@ -388,6 +388,7 @@ window.Quarto = {
 </div>
 </figure>
 </div>
+<p>Размеры с пометкой «предположение» известны сборщикам модуля и должны быть заменены их данными. При изменении зазора геля от 2 до 12 мм площадь изменяется не более чем на 0.2 % (таблица <a href="03_effects.html#tbl-variants" class="quarto-xref"><span>3.3</span></a>). Положение точки приёма света сдвигается вместе с ФЭУ (<a href="../chapters/05_point.html">глава 5</a>).</p>
 <p>Контур колбы снят с чертежа изготовителя и описан гладкой кривой: квадрат радиуса <span class="math inline">\(r^2(z)\)</span> составлен из парабол с общей производной в точках соединения. Направление нормали поэтому непрерывно. Передняя часть выпукла: угол между нормалью и осью монотонно растёт от 0 на вершине до <span class="math inline">\(90°\)</span> в самом широком месте. Отличие от чертежа, измеренное поперёк контура, не превышает 0.4 мм.</p>
 <p>Фотокатод смещён относительно центра сферы: расстояние вдоль оси от центра сферы до края фотокатода 13.6 см, до вершины колбы 19.7 см. Для удалённого источника смещение несущественно. Для близкого источника поток света и угол <span class="math inline">\(\eta\)</span> в центре сферы и на фотокатоде различаются. На рисунке <a href="#fig-section" class="quarto-xref"><span>2.1</span></a> отмечена точка приёма света на оси, в 13 см перед центром сферы. Если поток и угол вычислены в этой точке, для углов 0–105° ошибка не превышает 2 % при расстоянии 3 м и 3 % при 1.5 м (<a href="../chapters/05_point.html">глава 5</a>).</p>
 </section>
@@ -407,13 +408,30 @@ S(\eta)=\int dA\;\max(\mathbf n\cdot\mathbf s,\,0) .
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>dome <span class="op">=</span> dome_rings(cathode_edge_z())</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>seen_area(dome, [<span class="dv">0</span>, <span class="dv">60</span>, <span class="dv">90</span>])        <span class="co"># 380, 204, 89 см²</span></span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Площадь <span class="math inline">\(S(\eta)\)</span> равна площади проекции освещённой части фотокатода на плоскость, перпендикулярную лучам. Это площадь оранжевой области, видимой из удалённого источника. При повороте ФЭУ она уменьшается по двум причинам:</p>
+<ul>
+<li>поверхность наклоняется к лучам, и проекция каждого её элемента уменьшается как <span class="math inline">\(\mathbf n\cdot\mathbf s\)</span>;</li>
+<li>нормаль у края фотокатода составляет с осью 46°, поэтому при <span class="math inline">\(\eta&gt;\)</span> 44° его дальняя часть отворачивается от источника, а при <span class="math inline">\(\eta&gt;\)</span> 136° не освещена вся поверхность.</li>
+</ul>
+<div id="fig-turning" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-turning-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<video controls="" loop="" muted="" playsinline="" preload="metadata" poster="../results/figures/turning.png" style="width:100%">
+<source src="https://neutrinohit.github.io/media-research/optical-module-turning/film-ru-v1.mp4" type="video/mp4">
+</video>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-turning-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Рисунок&nbsp;2.2: Поворот ФЭУ в параллельном пучке. Слева сечение: оранжевые лучи попадают на фотокатод, серые не попадают. В середине вид от источника: оранжевая область есть видимая часть фотокатода. Справа её площадь. Скрипт <code>01_turning.py</code>.
+</figcaption>
+</figure>
+</div>
 <div id="fig-views" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-views-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="../results/figures/views.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-views-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Рисунок&nbsp;2.2: Проекция ФЭУ на плоскость, перпендикулярную направлению света, при разных углах. Оранжевым показан фотокатод. Скрипт <code>01_geometry.py</code>.
+Рисунок&nbsp;2.3: Вид ФЭУ от источника при разных углах <span class="math inline">\(\eta\)</span> и площадь видимой части фотокатода (оранжевая). Скрипт <code>01_geometry.py</code>.
 </figcaption>
 </figure>
 </div>
@@ -438,7 +456,7 @@ S(\eta)=\int dA\;\max(\mathbf n\cdot\mathbf s,\,0) .
 <img src="../results/figures/geometry_curve.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-geometry-curve-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Рисунок&nbsp;2.3: Слева отклик в геометрическом приближении и официальная кривая (<a href="01_response.html#eq-official" class="quarto-xref"><span>1.4</span></a>), справа их разность. Диаметр 243 мм соответствует границе измеренного отклика фотокатода (раздел <a href="03_effects.html#sec-collection" class="quarto-xref"><span>3.5</span></a>). Скрипт <code>01_geometry.py</code>.
+Рисунок&nbsp;2.4: Слева отклик в геометрическом приближении и официальная кривая (<a href="01_response.html#eq-official" class="quarto-xref"><span>1.4</span></a>), справа их разность. Диаметр 243 мм соответствует границе измеренного отклика фотокатода (раздел <a href="03_effects.html#sec-collection" class="quarto-xref"><span>3.5</span></a>). Скрипт <code>01_geometry.py</code>.
 </figcaption>
 </figure>
 </div>

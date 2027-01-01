@@ -284,7 +284,7 @@ window.Quarto = {
 
 <section id="команды" class="level2" data-number="9.1">
 <h2 data-number="9.1" class="anchored" data-anchor-id="команды"><span class="header-section-number">9.1</span> Команды</h2>
-<p>Требуются Python 3.11 или новее и Quarto.</p>
+<p>Требуются Python 3.11 или новее, Quarto и ffmpeg (для анимации в <a href="../chapters/02_geometry.html">главе 2</a>).</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> pip install <span class="at">-e</span> <span class="st">'.[test]'</span></span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span> all</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Команда <code>make all</code> выполняет по порядку:</p>
@@ -408,41 +408,46 @@ window.Quarto = {
 <td>размеры, видимая площадь фотокатода</td>
 </tr>
 <tr class="even">
+<td><code>01_turning.py</code></td>
+<td>2</td>
+<td>анимация поворота ФЭУ</td>
+</tr>
+<tr class="odd">
 <td><code>02_effects.py</code></td>
 <td>3</td>
 <td>последовательное включение эффектов</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>03_spectrum.py</code></td>
 <td>1, 3</td>
 <td>зависимость от длины волны</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>04_variants.py</code></td>
 <td>3</td>
 <td>изменение одного параметра</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>05_parts.py</code></td>
 <td>3</td>
 <td>плёнка, поверхности, сбор электронов, поглощение</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>06_scans.py</code></td>
 <td>3</td>
 <td>площадь по измеренному отклику фотокатода</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>07_tank.py</code></td>
 <td>4</td>
 <td>измерения в баке, пересчёт к параллельному пучку</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>08_point.py</code></td>
 <td>5</td>
 <td>точка приёма</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>09_programs.py</code></td>
 <td>6</td>
 <td>изменение света в программах</td>
@@ -457,11 +462,12 @@ window.Quarto = {
 <h2 data-number="9.4" class="anchored" data-anchor-id="проверки"><span class="header-section-number">9.4</span> Проверки</h2>
 <ul>
 <li>Видимая площадь купола при <span class="math inline">\(\eta=0\)</span> равна площади круга; для выпуклой замкнутой поверхности средняя по направлениям площадь равна четверти поверхности.</li>
-<li>Для плёнки нулевой толщины получаются формулы Френеля; отражение, пропускание и поглощение в сумме равны 1.</li>
+<li>Для плёнки нулевой толщины получаются формулы Френеля; отражение, пропускание и поглощение в сумме равны 1. Для одного слоя результат совпадает с формулами Эйри и с интегралом поглощения по толщине.</li>
 <li>При равных показателях преломления трассировка совпадает с видимой площадью.</li>
 <li>Контур колбы отличается от чертежа менее чем на 0.5 мм, нормаль меняется монотонно.</li>
-<li>Отклик, из которого вычислены точки измерения в баке, восстанавливается формулой (<a href="04_tank.html#eq-tank" class="quarto-xref"><span>4.1</span></a>) с точностью <span class="math inline">\(10^{-6}\)</span>; для точек со случайными ошибками среднее <span class="math inline">\(\chi^2\)</span> равно числу точек в пределах статистической погрешности.</li>
-<li>При удалении источника и точки приёма формулы <a href="../chapters/05_point.html">главы 5</a> переходят в параллельный пучок.</li>
+<li>Отклик, из которого вычислены точки измерения в баке, восстанавливается формулой (<a href="04_tank.html#eq-tank" class="quarto-xref"><span>4.2</span></a>) с точностью <span class="math inline">\(10^{-6}\)</span>; для точек со случайными ошибками среднее <span class="math inline">\(\chi^2\)</span> равно числу точек в пределах статистической погрешности.</li>
+<li>При удалении источника и точки приёма формулы <a href="../chapters/05_point.html">главы 5</a> переходят в параллельный пучок. Первая поправка к параллельному пучку совпадает с прямым суммированием света удалённого источника.</li>
+<li>Свет, рассеянный в тонком слое воды вперёд, равен свету, потерянному пучком.</li>
 <li>Числа в тексте совпадают с файлами <code>results/words</code>.</li>
 </ul>
 

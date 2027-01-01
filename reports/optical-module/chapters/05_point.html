@@ -219,11 +219,12 @@ window.Quarto = {
    
   <ul class="collapse">
   <li><a href="#постановка" id="toc-постановка" class="nav-link active" data-scroll-target="#постановка"><span class="header-section-number">5.1</span> Постановка</a></li>
-  <li><a href="#метод" id="toc-метод" class="nav-link" data-scroll-target="#метод"><span class="header-section-number">5.2</span> Метод</a></li>
-  <li><a href="#результат" id="toc-результат" class="nav-link" data-scroll-target="#результат"><span class="header-section-number">5.3</span> Результат</a></li>
-  <li><a href="#прямой-свет-мюона" id="toc-прямой-свет-мюона" class="nav-link" data-scroll-target="#прямой-свет-мюона"><span class="header-section-number">5.4</span> Прямой свет мюона</a></li>
-  <li><a href="#радиус-приёма" id="toc-радиус-приёма" class="nav-link" data-scroll-target="#радиус-приёма"><span class="header-section-number">5.5</span> Радиус приёма</a></li>
-  <li><a href="#область-применимости" id="toc-область-применимости" class="nav-link" data-scroll-target="#область-применимости"><span class="header-section-number">5.6</span> Область применимости</a></li>
+  <li><a href="#sec-point-choice" id="toc-sec-point-choice" class="nav-link" data-scroll-target="#sec-point-choice"><span class="header-section-number">5.2</span> Выбор точки</a></li>
+  <li><a href="#проверка-трассировкой" id="toc-проверка-трассировкой" class="nav-link" data-scroll-target="#проверка-трассировкой"><span class="header-section-number">5.3</span> Проверка трассировкой</a></li>
+  <li><a href="#результат" id="toc-результат" class="nav-link" data-scroll-target="#результат"><span class="header-section-number">5.4</span> Результат</a></li>
+  <li><a href="#прямой-свет-мюона" id="toc-прямой-свет-мюона" class="nav-link" data-scroll-target="#прямой-свет-мюона"><span class="header-section-number">5.5</span> Прямой свет мюона</a></li>
+  <li><a href="#радиус-приёма" id="toc-радиус-приёма" class="nav-link" data-scroll-target="#радиус-приёма"><span class="header-section-number">5.6</span> Радиус приёма</a></li>
+  <li><a href="#область-применимости" id="toc-область-применимости" class="nav-link" data-scroll-target="#область-применимости"><span class="header-section-number">5.7</span> Область применимости</a></li>
   </ul>
 </nav>
     </div>
@@ -261,16 +262,109 @@ window.Quarto = {
 N=\int d\lambda\;\Phi(\lambda,\mathbf c)\,A\,\varepsilon(\lambda)\,T(\lambda)\,a\bigl(\eta(\mathbf c)\bigr) .
 \tag{5.2}\]</span></span></p>
 </section>
-<section id="метод" class="level2" data-number="5.2">
-<h2 data-number="5.2" class="anchored" data-anchor-id="метод"><span class="header-section-number">5.2</span> Метод</h2>
+<section id="sec-point-choice" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="sec-point-choice"><span class="header-section-number">5.2</span> Выбор точки</h2>
+<p>Удалённый источник создаёт параллельный пучок, и положение точки приёма несущественно. Для источника на расстоянии <span class="math inline">\(D\)</span> от центра сферы сигнал разлагается по степеням <span class="math inline">\(1/D\)</span>. В геометрическом приближении элемент фотокатода в точке <span class="math inline">\(\boldsymbol\rho\)</span>, отсчитанной от центра сферы, получает свет</p>
+<p><span class="math display">\[
+\frac{\mathbf n\cdot(D\mathbf s-\boldsymbol\rho)}{|D\mathbf s-\boldsymbol\rho|^3}\,dA .
+\]</span></p>
+<p>Интегрирование по освещённой части с точностью до первого порядка даёт</p>
+<p><span id="eq-first-order"><span class="math display">\[
+N\propto\frac{1}{D^2}\left[S(\eta)+\frac{M(\eta)}{D}\right],\qquad
+M=\int w\,\bigl[3(\mathbf n\cdot\mathbf s)(\mathbf s\cdot\boldsymbol\rho)-\mathbf n\cdot\boldsymbol\rho\bigr]\,dA .
+\tag{5.3}\]</span></span></p>
+<p>Формула (<a href="#eq-point-signal" class="quarto-xref"><span>5.2</span></a>), в которой поток и угол вычислены в точке <span class="math inline">\(\mathbf c\)</span>, даёт такое же выражение с заменой <span class="math inline">\(\boldsymbol\rho\)</span> на <span class="math inline">\(d\,\mathbf o\)</span>:</p>
+<p><span id="eq-shift-order"><span class="math display">\[
+M\to d\,G(\eta),\qquad G=3\,S\cos\eta-\int w\,(\mathbf n\cdot\mathbf o)\,dA .
+\tag{5.4}\]</span></span></p>
+<p>Если <span class="math inline">\(M(\eta)=d\,G(\eta)\)</span> при всех углах, первая поправка исчезает и остаётся ошибка порядка <span class="math inline">\((\rho/D)^2\)</span>. Для плоского диска, перпендикулярного оси, равенство точное, и <span class="math inline">\(d\)</span> есть расстояние до диска. Для выпуклого фотокатода одного числа <span class="math inline">\(d\)</span> для всех углов нет, и оно определяется методом наименьших квадратов по отношениям <span class="math inline">\(M/S\)</span> и <span class="math inline">\(G/S\)</span> для углов 0–105°. Для фотокатода с краем 220 мм <span class="math inline">\(d=\)</span> 14.5 см, с краем 243 мм <span class="math inline">\(d=\)</span> 13.0 см.</p>
+<div id="tbl-point-first" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-point-first-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Таблица&nbsp;5.1: Первая поправка в геометрическом приближении, край 243 мм. Скрипт <code>08_point.py</code>.
+</figcaption>
+<div aria-describedby="tbl-point-first-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>величина</th>
+<th style="text-align: right;">0°</th>
+<th style="text-align: right;">20°</th>
+<th style="text-align: right;">40°</th>
+<th style="text-align: right;">60°</th>
+<th style="text-align: right;">75°</th>
+<th style="text-align: right;">90°</th>
+<th style="text-align: right;">105°</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(M/S\)</span>, см</td>
+<td style="text-align: right;">+24.1</td>
+<td style="text-align: right;">+21.2</td>
+<td style="text-align: right;">+12.8</td>
+<td style="text-align: right;">+3.9</td>
+<td style="text-align: right;">−7.1</td>
+<td style="text-align: right;">−22.5</td>
+<td style="text-align: right;">−45.2</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(13\,G/S\)</span>, см</td>
+<td style="text-align: right;">+26.0</td>
+<td style="text-align: right;">+22.8</td>
+<td style="text-align: right;">+13.3</td>
+<td style="text-align: right;">+1.2</td>
+<td style="text-align: right;">−10.5</td>
+<td style="text-align: right;">−24.2</td>
+<td style="text-align: right;">−40.9</td>
+</tr>
+<tr class="odd">
+<td>ошибка при 3 м в центре сферы, %</td>
+<td style="text-align: right;">+8.0</td>
+<td style="text-align: right;">+7.1</td>
+<td style="text-align: right;">+4.3</td>
+<td style="text-align: right;">+1.3</td>
+<td style="text-align: right;">−2.4</td>
+<td style="text-align: right;">−7.5</td>
+<td style="text-align: right;">−15.1</td>
+</tr>
+<tr class="even">
+<td>ошибка при 3 м в точке 13 см, %</td>
+<td style="text-align: right;">−0.6</td>
+<td style="text-align: right;">−0.5</td>
+<td style="text-align: right;">−0.2</td>
+<td style="text-align: right;">+0.9</td>
+<td style="text-align: right;">+1.1</td>
+<td style="text-align: right;">+0.6</td>
+<td style="text-align: right;">−1.5</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Выбор точки аналогичен выбору начала координат в центре масс, при котором исчезает дипольный член разложения. Неопределённость отклика <span class="math inline">\(a(\eta)\)</span> при этом не уменьшается. Исчезает другая ошибка: зависимость отклика от расстояния до источника. Один и тот же отклик параллельного пучка становится применим к близким источникам.</p>
+</section>
+<section id="проверка-трассировкой" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="проверка-трассировкой"><span class="header-section-number">5.3</span> Проверка трассировкой</h2>
 <p>Точечный изотропный источник помещён на расстоянии <span class="math inline">\(D\)</span> от точки <span class="math inline">\(\mathbf c\)</span> под углом <span class="math inline">\(\eta\)</span> к оси. Сигнал вычислен трассировкой всех лучей с эффектами <a href="../chapters/03_effects.html">главы 3</a> и разделён на значение по формуле (<a href="#eq-point-signal" class="quarto-xref"><span>5.2</span></a>). Отношение равно 1, если формула точна. Статистическая ошибка отношения около 0.5 %, при 120° около 1 %.</p>
 </section>
-<section id="результат" class="level2" data-number="5.3">
-<h2 data-number="5.3" class="anchored" data-anchor-id="результат"><span class="header-section-number">5.3</span> Результат</h2>
+<section id="результат" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="результат"><span class="header-section-number">5.4</span> Результат</h2>
 <div id="tbl-point" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-point-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Таблица&nbsp;5.1: Отношение трассировки к формуле (<a href="#eq-point-signal" class="quarto-xref"><span>5.2</span></a>) при <span class="math inline">\(d=0\)</span> и <span class="math inline">\(d=13\)</span> см, 450 нм. Скрипт <code>08_point.py</code>.
+Таблица&nbsp;5.2: Отношение трассировки к формуле (<a href="#eq-point-signal" class="quarto-xref"><span>5.2</span></a>) при <span class="math inline">\(d=0\)</span> и <span class="math inline">\(d=13\)</span> см, 450 нм. Скрипт <code>08_point.py</code>.
 </figcaption>
 <div aria-describedby="tbl-point-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -388,11 +482,11 @@ N=\int d\lambda\;\Phi(\lambda,\mathbf c)\,A\,\varepsilon(\lambda)\,T(\lambda)\,a
 </figcaption>
 </figure>
 </div>
-<p>Величина <span class="math inline">\(d\)</span> выбрана по источнику в 3 м, углы 0–105°:</p>
+<p>Величина <span class="math inline">\(d\)</span> со всеми эффектами проверена для источника в 3 м, углы 0–105°:</p>
 <div id="tbl-point-place" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-point-place-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Таблица&nbsp;5.2: Ошибка формулы (<a href="#eq-point-signal" class="quarto-xref"><span>5.2</span></a>) при разных <span class="math inline">\(d\)</span>. Скрипт <code>08_point.py</code>.
+Таблица&nbsp;5.3: Ошибка формулы (<a href="#eq-point-signal" class="quarto-xref"><span>5.2</span></a>) при разных <span class="math inline">\(d\)</span>. Скрипт <code>08_point.py</code>.
 </figcaption>
 <div aria-describedby="tbl-point-place-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -442,13 +536,13 @@ N=\int d\lambda\;\Phi(\lambda,\mathbf c)\,A\,\varepsilon(\lambda)\,T(\lambda)\,a
 </ul>
 <p>Точность <span class="math inline">\(d\)</span> около 2 см достаточна: сдвиг на 1 см изменяет поток при <span class="math inline">\(\eta=0\)</span> на долю <span class="math inline">\(2\,\text{см}/D\)</span>, то есть на 0.7 % для 3 м.</p>
 </section>
-<section id="прямой-свет-мюона" class="level2" data-number="5.4">
-<h2 data-number="5.4" class="anchored" data-anchor-id="прямой-свет-мюона"><span class="header-section-number">5.4</span> Прямой свет мюона</h2>
+<section id="прямой-свет-мюона" class="level2" data-number="5.5">
+<h2 data-number="5.5" class="anchored" data-anchor-id="прямой-свет-мюона"><span class="header-section-number">5.5</span> Прямой свет мюона</h2>
 <p>Вычислен прямой черенковский свет длинного горизонтального трека для модуля, направленного вниз. Поток на расстоянии <span class="math inline">\(r\)</span> от трека пропорционален <span class="math inline">\(e^{-r/(L\sin\theta_c)}/r\)</span>, где <span class="math inline">\(\theta_c\)</span> есть черенковский угол, <span class="math inline">\(L\)</span> длина поглощения воды. Угловой отклик взят по официальной кривой.</p>
 <div id="tbl-point-muon" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-point-muon-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Таблица&nbsp;5.3: Изменение сигнала одного модуля при замене центра сферы на точку 13 см. Крайние значения по положению модуля вокруг трека. Скрипт <code>08_point.py</code>.
+Таблица&nbsp;5.4: Изменение сигнала одного модуля при замене центра сферы на точку 13 см. Крайние значения по положению модуля вокруг трека. Скрипт <code>08_point.py</code>.
 </figcaption>
 <div aria-describedby="tbl-point-muon-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -492,12 +586,12 @@ N=\int d\lambda\;\Phi(\lambda,\mathbf c)\,A\,\varepsilon(\lambda)\,T(\lambda)\,a
 </div>
 <p>Все модули телескопа направлены вниз. Перенос точки приёма эквивалентен сдвигу всей установки на 13 см вниз. Для вертикального трека сигнал не меняется.</p>
 </section>
-<section id="радиус-приёма" class="level2" data-number="5.5">
-<h2 data-number="5.5" class="anchored" data-anchor-id="радиус-приёма"><span class="header-section-number">5.5</span> Радиус приёма</h2>
+<section id="радиус-приёма" class="level2" data-number="5.6">
+<h2 data-number="5.6" class="anchored" data-anchor-id="радиус-приёма"><span class="header-section-number">5.6</span> Радиус приёма</h2>
 <p>LightHit усредняет свет по кругу радиусом 21.6 см, равным радиусу сферы. Круг площадью 430 см² имеет радиус 11.7 см. Замена радиуса изменяет суммарный прямой свет горизонтального мюона не более чем на 0.03 % на расстояниях от 1.5 до 50 м. Изменять радиус приёма для этой задачи не требуется.</p>
 </section>
-<section id="область-применимости" class="level2" data-number="5.6">
-<h2 data-number="5.6" class="anchored" data-anchor-id="область-применимости"><span class="header-section-number">5.6</span> Область применимости</h2>
+<section id="область-применимости" class="level2" data-number="5.7">
+<h2 data-number="5.7" class="anchored" data-anchor-id="область-применимости"><span class="header-section-number">5.7</span> Область применимости</h2>
 <ul>
 <li>Проверены точечный источник от 1.5 до 10 м и углы 0–105°.</li>
 <li>Рассеянный свет и тонкое черенковское кольцо вблизи модуля не проверялись.</li>

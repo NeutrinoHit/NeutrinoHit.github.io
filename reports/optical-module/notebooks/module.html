@@ -547,7 +547,7 @@ R7081, super bialkali: A = 456 см²</code></pre>
 </section>
 <section id="измерение-в-баке" class="level2" data-number="8.7">
 <h2 data-number="8.7" class="anchored" data-anchor-id="измерение-в-баке"><span class="header-section-number">8.7</span> Измерение в баке</h2>
-<p>Отклик в параллельном пучке восстанавливается из измеренной кривой по формуле (<a href="../chapters/04_tank.html#eq-tank" class="quarto-xref"><span>4.1</span></a>). Источник виден из воды на расстоянии <span class="math inline">\(D=n\,l+t\)</span>. Параметры: путь света в воздухе <span class="math inline">\(l\)</span>, длина поглощения воды <span class="math inline">\(L\)</span>, коэффициент отражения дальней стенки <span class="math inline">\(\rho\)</span>, число фотоэлектронов <span class="math inline">\(N\)</span> при <span class="math inline">\(\eta=0\)</span>.</p>
+<p>Отклик в параллельном пучке восстанавливается из измеренной кривой по формуле (<a href="../chapters/04_tank.html#eq-tank" class="quarto-xref"><span>4.2</span></a>). Источник виден из воды на расстоянии <span class="math inline">\(D=n\,l+t\)</span>. Параметры: путь света в воздухе <span class="math inline">\(l\)</span>, длина поглощения воды <span class="math inline">\(L\)</span>, коэффициент отражения дальней стенки <span class="math inline">\(\rho\)</span>, число фотоэлектронов <span class="math inline">\(N\)</span> при <span class="math inline">\(\eta=0\)</span>.</p>
 <div id="cell-16" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>conditions <span class="op">=</span> tank.TYPICAL._replace(</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    air_m<span class="op">=</span><span class="fl">2.8</span>,                         <span class="co"># путь света в воздухе, от 2.6 до 3.0 м</span></span>
@@ -595,7 +595,7 @@ R7081, super bialkali: A = 456 см²</code></pre>
 </div>
 </div>
 <div class="cell-output cell-output-stdout">
-<pre><code>отклик при 90°: измерено 0.33, в параллельном пучке 0.38, официальная кривая 0.31</code></pre>
+<pre><code>отклик при 90°: измерено 0.33, в параллельном пучке 0.37, официальная кривая 0.31</code></pre>
 </div>
 </div>
 </section>
@@ -665,7 +665,7 @@ R7081, super bialkali: A = 456 см²</code></pre>
 <li>Построить <span class="math inline">\(a(90°)\)</span> в зависимости от диаметра однородного фотокатода от 200 до 250 мм. Определить диаметр, при котором геометрический расчёт даёт значение официальной кривой.</li>
 <li>Вычислить <span class="math inline">\(A\)</span> при толщине плёнки 15, 21.1 и 30 нм. Объяснить слабую зависимость, используя нормировку (<a href="../chapters/01_response.html#eq-area" class="quarto-xref"><span>1.2</span></a>).</li>
 <li>Определить отклик при 90° для длин волн 400, 450 и 500 нм и сравнить с таблицей <a href="../chapters/03_effects.html#tbl-spectrum" class="quarto-xref"><span>3.2</span></a>.</li>
-<li>Найти число фотоэлектронов <span class="math inline">\(N\)</span>, при котором насыщение канала компенсирует множитель <span class="math inline">\(F\)</span> (<a href="../chapters/04_tank.html#eq-factor" class="quarto-xref"><span>4.3</span></a>) при 90°.</li>
+<li>Найти число фотоэлектронов <span class="math inline">\(N\)</span>, при котором насыщение канала компенсирует множитель <span class="math inline">\(F\)</span> (<a href="../chapters/04_tank.html#eq-factor" class="quarto-xref"><span>4.4</span></a>) при 90°.</li>
 <li>Найти положение точки приёма, при котором ошибка для источника в 1.5 м наименьшая.</li>
 <li>Вычислить изменение числа фотоэлектронов при 400 нм после замены сетки 350–650 нм на 325–650 нм.</li>
 </ol>
